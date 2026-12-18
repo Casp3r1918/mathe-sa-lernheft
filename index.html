@@ -916,12 +916,12 @@ function check(t){
   const mc=t.querySelector("ul.mc");let mcBad=false;
   if(mc){total++;const li=[...mc.children],sel=li.filter(l=>l.querySelector("input").checked);if(sel.length)empty=false;
     const ok=li.every(l=>l.querySelector("input").checked===l.hasAttribute("data-c"));right+=ok;mcBad=!ok;
-    li.forEach(l=>{l.classList.remove("good","bad");if(l.querySelector("input").checked)l.classList.add(ok?"good":"")});
+    li.forEach(l=>{l.classList.remove("good","bad");if(ok&&l.querySelector("input").checked)l.classList.add("good")});
     if(!ok&&sel.length!==2){fb.className="fb n";fb.textContent="Es sind genau zwei Aussagen anzukreuzen.";return}}
   if(empty){t.querySelectorAll(".good,.bad").forEach(e=>e.classList.remove("good","bad"));fb.className="fb n";fb.textContent="Zuerst etwas eingeben.";return}
   const ok=right===total;S.ok[t.id]=ok;save();progress();
   fb.className="fb "+(ok?"y":"n");
-  fb.textContent=ok?"✓ Richtig.":mc?(total>1?"Noch nicht alles richtig.":"Noch nicht – mindestens ein Kreuz stimmt nicht. Schau in den Ansatz."):total>1?right+" von "+total+" stimmen – die roten Felder nochmal ansehen.":"Noch nicht richtig – schau in den Ansatz.";
+  fb.textContent=ok?"✓ Richtig.":mc?(total>1?"Noch nicht alles richtig.":(t.querySelectorAll("ul.mc li[data-c] input:checked").length?"Noch nicht – eines deiner Kreuze stimmt, das andere nicht.":"Noch nicht – keines deiner Kreuze stimmt.")):total>1?right+" von "+total+" stimmen – die roten Felder nochmal ansehen.":"Noch nicht richtig – schau in den Ansatz.";
 }
 document.addEventListener("DOMContentLoaded",()=>{
   for(const id in PLOTS)plot(id,PLOTS[id]);

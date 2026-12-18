@@ -115,6 +115,41 @@ body.notoc #toc{display:none}
 body.notoc main{margin:0 auto!important}
 @media(max-width:980px){#toc{position:static;width:auto;border-right:0;border-bottom:1px solid var(--line);columns:2;padding:12px 16px}#toc h4{break-after:avoid}#toc a{break-inside:avoid}main{margin:0 auto;padding:14px 16px 80px}header b small{display:none}}
 @media print{header,#toc,.ck{display:none}main{margin:0}body{background:#fff}details>div{display:block}}
+.as{font-weight:600;margin:10px 0 4px!important}
+.as::before{content:"Aufgabenstellung";display:block;font-size:11px;font-weight:700;letter-spacing:.09em;text-transform:uppercase;color:var(--mut)}
+.gkh{list-style:none;margin:30px 0 -4px;padding:0 2px 3px;font-size:14px;color:var(--mut);display:flex;gap:9px;align-items:baseline;border-bottom:1px solid var(--line)}
+.gkh b{color:var(--c);white-space:nowrap}
+.ctx{list-style:none;background:var(--card);border:1px solid var(--line);border-top:4px solid var(--c);border-radius:10px;padding:12px 20px;margin:30px 0 14px}
+.ctx h3{margin:0 0 6px;font-size:18px}.ctx p{margin:6px 0}
+div.in{line-height:2.4;margin:8px 0 2px}.in table{line-height:1.5}
+.tb.vt{width:auto;margin:6px 0;font-size:14.5px}.tb.vt td{text-align:center;min-width:2.7em;padding:3px 8px}.tb.vt th{padding:3px 10px}
+.plot.mini{max-width:none;margin:4px 0 0}.plot.mini text{font-size:10px}.plot.mini .ax{font-size:10.5px}.plot.mini .cv{stroke-width:1.8}
+.plot .bar{fill:var(--c);fill-opacity:.16;stroke:var(--c);stroke-width:1}
+.plot .cv.c2{stroke:#3d4650}
+ul.mc.gr{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;counter-reset:g}
+ul.mc.gr li{margin:0;counter-increment:g}
+ul.mc.gr label{display:block;padding:6px 8px 8px}
+ul.mc.gr label>input{vertical-align:middle;margin-right:6px}
+ul.mc.gr label>span::before{content:counter(g,upper-alpha);font-weight:700;font-size:13px;color:var(--mut)}
+.zu{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:8px 22px;margin:8px 0;align-items:start}
+.zl,.zr{list-style:none;padding:0;margin:0}
+.zl li{display:flex;gap:10px;align-items:center;justify-content:space-between;border:1px solid var(--line);border-radius:7px;padding:5px 10px;margin:0 0 6px}
+.zl select{width:3.8em;flex:none}
+.zr{counter-reset:z}
+.zr li{counter-increment:z;display:flex;gap:10px;align-items:baseline;border:1px solid var(--line);border-radius:7px;padding:5px 10px;margin:0 0 6px;background:#faf9f5}
+.zr li::before{content:counter(z,upper-alpha);font-weight:700;color:var(--mut);font-size:13px}
+.zu.gr{grid-template-columns:minmax(0,1fr)}
+.zu.gr .zl{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}
+.zu.gr .zl li{flex-direction:column;align-items:stretch;margin:0;gap:6px;text-align:center}
+.zu.gr .zl select{width:100%}
+.zu.gr .zr{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+.zu.gr .zr li{display:block;margin:0;padding:6px 8px 8px}
+.open{margin:8px 0}
+.open textarea{display:block;width:100%;font:inherit;font-size:15px;line-height:1.45;border:1px solid #b9b3a3;border-radius:5px;background:var(--inp);color:var(--ink);padding:5px 8px;resize:vertical}
+.open .osol,.open .self{display:none}
+.open.show .osol{display:block;background:#eaf6f0;border-left:4px solid var(--ok);border-radius:0 6px 6px 0;padding:6px 10px;margin:6px 0;font-size:15px}
+.open.show .self{display:flex;gap:8px;align-items:baseline;font-size:14.5px;margin:4px 0;cursor:pointer}
+@media(max-width:700px){ul.mc.gr,.zu.gr .zr{grid-template-columns:repeat(2,minmax(0,1fr))}.zu{grid-template-columns:minmax(0,1fr)}.zu.gr .zl{grid-template-columns:repeat(2,minmax(0,1fr))}}
 </style>
 </head>
 <body>
@@ -133,6 +168,8 @@ body.notoc main{margin:0 auto!important}
 <a href="#AN2" data-k="AN2" style="--c:#7a3b5e"><b>AN 2</b><span>Ableitungsregeln</span><i></i></a>
 <a href="#AN3" data-k="AN3" style="--c:#7a3b5e"><b>AN 3</b><span>f, f′, f″ &amp; Kurvendiskussion</span><i></i></a>
 <a href="#AN4" data-k="AN4" style="--c:#4a5560"><b>AN 4</b><span>Integralrechnung</span><i></i></a>
+<h4>Typ 2</h4>
+<a href="#T2" data-k="T2" style="--c:#6b5640"><b>T 2</b><span>Kontextaufgaben</span><i></i></a>
 <h4>Werkzeug</h4>
 <a href="#CP" style="--c:#17352e"><b>CP</b><span>ClassPad-Handgriffe</span></a>
 </nav>
@@ -149,6 +186,7 @@ body.notoc main{margin:0 auto!important}
 <li>Kommst du nicht weiter: zuerst <b>Ansatz</b> aufklappen (nur die Idee). Erst danach den <b>ClassPad-Weg</b> mit Ergebnis.</li>
 </ol>
 <p style="margin:8px 0 0"><b>Tag 1:</b> FA 1–4 &nbsp;·&nbsp; <b>Tag 2:</b> FA 5, FA 6, AN 1 &nbsp;·&nbsp; <b>Tag 3:</b> AN 2–4, dann alle Aufgaben wiederholen, die nicht grün sind. Dein Stand bleibt in diesem Browser gespeichert.</p>
+<p style="margin:8px 0 0">Die Aufgaben sind <b>eigene Übungsaufgaben nach dem Muster des offiziellen Aufgabenpools</b> (SRDP Mathematik AHS): geordnet nach denselben Grundkompetenzen (FA 1.1 bis AN 4.3), mit denselben Antwortformaten (2 aus 5, 1 aus 6, Lückentext, Zuordnung A–F, Zahl eingeben, Deutung in einem Satz). Die Aufgabenstellung steht wie bei der Matura in der Sie-Form, Ansatz und Lösungsweg bleiben beim Du.</p>
 <div class="leg"><span style="border-left-color:#2f6b4f">Formel</span><span style="border-left-color:#2f6b4f;background:#eef4f0">Merke = das Wichtigste</span><span style="border-left-color:#c9a227;background:#fbf3d6">Signalwort → Rechenschritt</span><span style="border-left-color:#c23b2a;background:#fdf0ec">Falle</span><span style="border-left-color:#3b7fc4;background:#eaf3fb">Ansatz</span><span style="border-left-color:#17352e;background:#f1f4f1">ClassPad-Weg</span><span style="border-left-color:#0f7b55;background:#eaf6f0">Ergebnis</span></div>
 </div>
 
@@ -184,6 +222,7 @@ body.notoc main{margin:0 auto!important}
 <tr><td>„Schnittpunkt mit der $y$-Achse“</td><td>$f(0)$ ausrechnen</td></tr>
 <tr><td>„streng monoton steigend“</td><td>Graph geht von links nach rechts immer bergauf</td></tr>
 </table></div>
+<p><b>Schnittpunkt zweier Graphen:</b> beide Terme gleichsetzen, $f(x)=g(x)$. <b>Formel mit mehreren Variablen:</b> Alles, was konstant bleibt, ist nur eine Zahl – dann siehst du den Typ ($V=\frac13 r^2\pi h$ ist in $h$ linear, in $r$ quadratisch).</p>
 <p class="mm"><b>Stelle</b> heißt immer nur der $x$-Wert. <b>Punkt</b> heißt $(x\,|\,y)$.</p>
 
 <h3 id="FA2">FA 2 · Lineare Funktion</h3>
@@ -192,7 +231,7 @@ body.notoc main{margin:0 auto!important}
 <li><b>$k$ = Steigung</b>: Wenn $x$ um 1 größer wird, ändert sich $f(x)$ um $k$. Bei $k&lt;0$ fällt die Gerade.</li>
 <li><b>$d$ = Startwert</b>: Wert bei $x=0$, dort schneidet die Gerade die $y$-Achse.</li>
 </ul>
-<p class="mm">Linear heißt: In gleichen Abständen kommt immer <b>gleich viel dazu</b> (oder weg).</p>
+<p class="mm">Linear heißt: In gleichen Abständen kommt immer <b>gleich viel dazu</b> (oder weg): $f(x+1)=f(x)+k$.</p>
 <div class="tw"><table class="tb sig">
 <tr><th>Signalwort</th><th>Bedeutung</th></tr>
 <tr><td>„pro km“, „je Stunde“, „jedes Jahr um 300 mehr“</td><td>das ist $k$</td></tr>
@@ -207,11 +246,57 @@ body.notoc main{margin:0 auto!important}
 </div>
 
 <ol class="tasks">
-<li class="task" data-k="FA1" data-t="Graph ablesen">
+<li class="gkh"><b>FA 1.1</b><span>Entscheiden, ob ein Zusammenhang eine Funktion ist</span></li>
+<li class="task" id="fa11a" data-gk="FA 1.1" data-f="2 aus 5" data-title="Funktion oder nicht?">
+<div class="q"><p>Gegeben sind fünf Zuordnungen.</p>
+<p class="as">Kreuzen Sie die beiden Zuordnungen an, die Funktionen sind.</p></div>
+<ul class="mc" data-n="2"><li data-c>Jeder reellen Zahl $x$ wird ihr Quadrat $x^2$ zugeordnet.</li>
+<li>Jeder Zahl $x\ge 0$ werden alle Zahlen $y$ mit $y^2=x$ zugeordnet.</li>
+<li data-c>Jeder Schülerin und jedem Schüler einer Klasse wird das eigene Geburtsdatum zugeordnet.</li>
+<li>Jedem Datum werden alle Schüler/innen der Schule zugeordnet, die an diesem Tag Geburtstag haben.</li>
+<li>Jedem $x$ zwischen $-2$ und $2$ werden die $y$-Werte der Punkte auf dem Kreis $x^2+y^2=4$ zugeordnet.</li></ul>
+<details class="hint"><summary>Ansatz</summary><div><p>Frag dich bei jeder Zeile: Bekommt jedes $x$ <b>genau einen</b> Wert? Sobald irgendein $x$ zwei Werte (oder gar keinen) bekommt, ist es keine Funktion.</p></div></details>
+<details class="cp"><summary>Lösung (kein ClassPad nötig)</summary><div>
+<p class="res"><b>Richtig sind 1 und 3.</b> Bei 2: zu $x=4$ gehören $y=2$ und $y=-2$. Bei 4: an einem Tag können mehrere oder gar keine Personen Geburtstag haben. Bei 5: zu $x=0$ gehören $y=2$ und $y=-2$ (ein Kreis ist nie ein Funktionsgraph).</p></div></details>
+</li>
+
+<li class="task" id="fa11b" data-gk="FA 1.1" data-f="2 aus 5" data-title="Funktionsgraphen erkennen">
+<div class="q"><p>Die fünf Abbildungen zeigen Kurven in einem Koordinatensystem.</p>
+<p class="as">Kreuzen Sie die beiden Abbildungen an, die den Graphen einer Funktion $f\colon x\mapsto f(x)$ zeigen.</p></div>
+<ul class="mc gr" data-n="2"><li data-c><figure class="plot mini" data-r="-3,3,-3,3" data-o="nolab" data-yl="y" data-f="0.5*x*x-2"></figure></li>
+<li><figure class="plot mini" data-r="-3,3,-3,3" data-o="nolab" data-yl="y" data-par="2*cos(t);2*sin(t);0;6.2832"></figure></li>
+<li><figure class="plot mini" data-r="-3,3,-3,3" data-o="nolab" data-yl="y" data-par="t*t-2;t;-2.3;2.3"></figure></li>
+<li data-c><figure class="plot mini" data-r="-3,3,-3,3" data-o="nolab" data-yl="y" data-f="0.2*x*x*x-x"></figure></li>
+<li><figure class="plot mini" data-r="-3,3,-3,3" data-o="nolab" data-yl="y" data-par="0.5*t*t*t-1.5*t;t;-2.4;2.4"></figure></li></ul>
+<details class="hint"><summary>Ansatz</summary><div><p>Schieb in Gedanken eine senkrechte Gerade von links nach rechts über das Bild. Trifft sie die Kurve irgendwo zweimal oder öfter, gehören zu einem $x$ mehrere $y$ – dann ist es keine Funktion.</p></div></details>
+<details class="cp"><summary>Lösung</summary><div><p class="res"><b>Richtig sind A und D.</b> Beim Kreis (B), bei der liegenden Parabel (C) und bei der Schlangenlinie (E) gibt es senkrechte Geraden, die die Kurve mehrfach schneiden.</p></div></details>
+</li>
+
+<li class="gkh"><b>FA 1.2</b><span>Formeln als Funktionen deuten und dem Funktionstyp zuordnen</span></li>
+<li class="task" id="fa12a" data-gk="FA 1.2" data-f="Lückentext" data-title="Zentripetalkraft">
+<div class="q"><p>Auf einen Körper der Masse $m$, der sich mit der Geschwindigkeit $v$ auf einer Kreisbahn mit dem Radius $r$ bewegt, wirkt die Kraft $F=\dfrac{m\cdot v^2}{r}$.</p>
+<p class="as">Ergänzen Sie die Textlücken so, dass eine richtige Aussage entsteht.</p></div>
+<div class="in">Bei konstantem $m$ und $r$ ist $F$ in Abhängigkeit von $v$ eine <select data-a="quadratische"><option></option><option>lineare</option><option>quadratische</option><option>exponentielle</option></select> Funktion. Bei konstantem $m$ und $v$ ist $F$ <select data-a="indirekt proportional zu r"><option></option><option>direkt proportional zu r</option><option>indirekt proportional zu r</option><option>unabhängig von r</option></select>.</div>
+<details class="hint"><summary>Ansatz</summary><div><p>Alles, was konstant gehalten wird, ist nur eine Zahl. Übrig bleibt $F=\text{Zahl}\cdot v^2$ bzw. $F=\dfrac{\text{Zahl}}{r}$ – welcher Funktionstyp ist das jeweils?</p></div></details>
+<details class="cp"><summary>Lösung</summary><div><p class="res"><b>Ergebnis:</b> $F(v)=\frac{m}{r}\cdot v^2$ ist quadratisch (Typ $a\cdot x^2$). $F(r)=\frac{m\cdot v^2}{r}$ hat den Typ $\frac{a}{x}$, also indirekt proportional zu $r$.</p></div></details>
+</li>
+
+<li class="gkh"><b>FA 1.3</b><span>Zwischen Tabelle und Graph wechseln</span></li>
+<li class="task" id="fa13a" data-gk="FA 1.3" data-f="halboffen" data-title="Radausflug">
+<div class="q"><p>Das Diagramm zeigt den bei einem Radausflug zurückgelegten Weg $s$ (in km) in Abhängigkeit von der Zeit $t$ (in h).</p>
+<figure class="plot" data-r="0,7,0,8" data-h="330" data-ym="20" data-xl="t in h" data-yl="s(t) in km" data-f="2*x@0,2;4@2,3;4+(x-3)@3,6" data-lab="5.2,6.75,s"></figure>
+<p class="as">Ergänzen Sie die Wertetabelle.</p></div>
+<div class="in"><table class="tb vt"><tr><th>$t$ in h</th><td>1</td><td>2,5</td><td>4</td><td>6</td></tr><tr><th>$s(t)$ in km</th><td><input type="text" data-a="40" style="width:3.6em"></td><td><input type="text" data-a="80" style="width:3.6em"></td><td><input type="text" data-a="100" style="width:3.6em"></td><td><input type="text" data-a="140" style="width:3.6em"></td></tr></table></div>
+<details class="hint"><summary>Ansatz</summary><div><p>Geh bei jedem $t$-Wert senkrecht hinauf bis zum Graphen und lies links die Höhe ab. Ein Kästchen nach oben sind 20 km. Bei $t=2{,}5$ ist der Graph waagrecht (Pause).</p></div></details>
+<details class="cp"><summary>Lösung</summary><div><p class="res"><b>Ergebnis:</b> 40 km, 80 km, 100 km, 140 km. Zuerst 40 km/h, dann eine Stunde Pause, dann 20 km/h.</p></div></details>
+</li>
+
+<li class="gkh"><b>FA 1.4</b><span>Werte ermitteln und im Kontext deuten</span></li>
+<li class="task" id="fa14a" data-gk="FA 1.4" data-f="halboffen" data-title="Werte ablesen">
 <div class="q"><p>Die Abbildung zeigt den Graphen einer Funktion $f$. Die gesuchten Werte sind ganzzahlig ablesbar.</p>
-<figure class="plot" id="p1"></figure>
-<p>Lies ab: den Funktionswert $f(3)$ und jene Stelle $x&gt;0$, für die $f(x)=-1{,}5$ gilt.</p></div>
-<p class="in"><label>$f(3)=$ <input type="text" data-a="1"></label><label>$x=$ <input type="text" data-a="4"></label></p>
+<figure class="plot" data-r="-3,5,-5,4" data-h="340" data-f="-0.5*x*x+x+2.5" data-lab="2.1,3.2,f"></figure>
+<p class="as">Geben Sie den Funktionswert $f(3)$ und jene Stelle $x&gt;0$ an, für die $f(x)=-1{,}5$ gilt.</p></div>
+<div class="in"><label>$f(3)=$ <input type="text" data-a="1"></label><label>$x=$ <input type="text" data-a="4"></label></div>
 <details class="hint"><summary>Ansatz</summary><div><p>$f(3)$: Bei $x=3$ senkrecht zum Graphen gehen, dann nach links zur $y$-Achse.<br>$f(x)=-1{,}5$: Auf der Höhe $y=-1{,}5$ waagrecht zum Graphen gehen, dann hinunter zur $x$-Achse. Es gibt zwei solche Stellen – gefragt ist die positive.</p></div></details>
 <details class="cp"><summary>Lösungsweg ClassPad</summary><div>
 <p>In der Schularbeit liest du hier nur ab. Zum Kontrollieren (der Graph gehört zu $f(x)=-0{,}5x^2+x+2{,}5$):</p>
@@ -221,24 +306,86 @@ body.notoc main{margin:0 auto!important}
 <p class="res"><b>Ergebnis:</b> $f(3)=1$ und $x=4$.</p></div></details>
 </li>
 
-<li class="task" data-k="FA1" data-t="2 aus 5">
-<div class="q"><p>Welche Zuordnungen sind <b>Funktionen</b>? Kreuze die beiden zutreffenden an.</p></div>
-<ul class="mc">
-<li data-c>Jeder reellen Zahl $x$ wird ihr Quadrat $x^2$ zugeordnet.</li>
-<li>Jeder Zahl $x\ge 0$ werden alle Zahlen $y$ mit $y^2=x$ zugeordnet.</li>
-<li data-c>Jeder Schülerin und jedem Schüler einer Klasse wird das eigene Geburtsdatum zugeordnet.</li>
-<li>Jedem Datum werden alle Schüler/innen der Schule zugeordnet, die an diesem Tag Geburtstag haben.</li>
-<li>Jedem $x$ zwischen $-2$ und $2$ werden die $y$-Werte der Punkte auf dem Kreis $x^2+y^2=4$ zugeordnet.</li>
-</ul>
-<details class="hint"><summary>Ansatz</summary><div><p>Frag dich bei jeder Zeile: Bekommt jedes $x$ <b>genau einen</b> Wert? Sobald irgendein $x$ zwei Werte (oder gar keinen) bekommt, ist es keine Funktion.</p></div></details>
-<details class="cp"><summary>Lösung (kein ClassPad nötig)</summary><div>
-<p class="res"><b>Richtig sind 1 und 3.</b> Bei 2: zu $x=4$ gehören $y=2$ und $y=-2$. Bei 4: an einem Tag können mehrere oder gar keine Personen Geburtstag haben. Bei 5: zu $x=0$ gehören $y=2$ und $y=-2$ (ein Kreis ist nie ein Funktionsgraph).</p></div></details>
+<li class="gkh"><b>FA 1.5</b><span>Eigenschaften von Funktionen erkennen und deuten</span></li>
+<li class="task" id="fa15a" data-gk="FA 1.5" data-f="2 aus 5" data-title="Eigenschaften einer Funktion">
+<div class="q"><p>Die Abbildung zeigt den Graphen einer Polynomfunktion $f$ vierten Grades. Alle Null- und Extremstellen liegen im dargestellten Bereich.</p>
+<figure class="plot" data-r="-4,4,-4,5" data-h="330" data-f="0.25*x*x*x*x-2*x*x+1" data-lab="2.6,4.2,f"></figure>
+<p class="as">Kreuzen Sie die beiden zutreffenden Aussagen an.</p></div>
+<ul class="mc" data-n="2"><li data-c>$f$ ist im Intervall $[0;2]$ streng monoton fallend.</li>
+<li>$f$ hat genau zwei lokale Extremstellen.</li>
+<li data-c>Der Graph von $f$ ist symmetrisch bezüglich der $y$-Achse.</li>
+<li>$f$ hat genau zwei Nullstellen.</li>
+<li>$f$ ist im Intervall $[-2;2]$ streng monoton steigend.</li></ul>
+<details class="hint"><summary>Ansatz</summary><div><p>Zähl am Graphen: Wie oft schneidet er die $x$-Achse? Wie viele Hoch- und Tiefpunkte gibt es? Symmetrisch zur $y$-Achse heißt: Die linke Hälfte ist das Spiegelbild der rechten.</p></div></details>
+<details class="cp"><summary>Lösung</summary><div><p class="res"><b>Richtig sind 1 und 3.</b> Es gibt drei Extremstellen ($-2$, $0$, $2$) und vier Nullstellen. Zwischen $-2$ und $0$ steigt der Graph, zwischen $0$ und $2$ fällt er.</p></div></details>
 </li>
 
-<li class="task" data-k="FA2" data-t="Kontext · Zahlen">
+<li class="gkh"><b>FA 1.6</b><span>Schnittpunkte zweier Funktionsgraphen ermitteln und deuten</span></li>
+<li class="task" id="fa16a" data-gk="FA 1.6" data-f="halboffen + Deutung" data-title="Kosten und Erlös">
+<div class="q"><p>Ein Betrieb stellt Trinkflaschen her. Für $x$ Stück betragen die Kosten $K(x)=0{,}8\cdot x+450$ und der Erlös $E(x)=2{,}3\cdot x$ (jeweils in Euro).</p>
+<p class="as">Berechnen Sie die Koordinaten des Schnittpunkts $S$ der beiden Funktionsgraphen und interpretieren Sie die $x$-Koordinate von $S$ im gegebenen Sachzusammenhang.</p></div>
+<div class="in"><label>$S=($ <input type="text" data-a="300" style="width:4em"> $|$ <input type="text" data-a="690" style="width:4em"> $)$</label></div>
+<div class="open"><div class="osol"><b>Musterlösung:</b> Bei 300 Stück sind Kosten und Erlös gleich groß (kein Gewinn, kein Verlust). Bei mehr als 300 Stück ist der Erlös größer als die Kosten – der Betrieb macht Gewinn.</div></div>
+<details class="hint"><summary>Ansatz</summary><div><p>Schnittpunkt heißt: beide Funktionen haben denselben Wert, also $K(x)=E(x)$ lösen. Den $y$-Wert bekommst du durch Einsetzen.</p></div></details>
+<details class="cp"><summary>Lösungsweg ClassPad</summary><div><ol><li><code>Main</code>: <code>solve(0.8x+450=2.3x,x)</code> → $x=300$</li><li><code>2.3×300</code> → 690</li></ol>
+<p>Grafisch: <code>Grafik &amp; Tabelle</code> → <code>y1</code>: <code>0.8x+450</code>, <code>y2</code>: <code>2.3x</code> → beide anhaken → Graph-Symbol → <code>Analyse</code> → <code>Grafische Lösung</code> → <code>Schnittpunkt</code> (vorher das Fenster passend einstellen, z. B. $x$ von 0 bis 500 und $y$ von 0 bis 1200).</p>
+<p class="res"><b>Ergebnis:</b> $0{,}8x+450=2{,}3x$ ergibt $x=300$ und $E(300)=690$, also $S=(300\,|\,690)$.</p></div></details>
+</li>
+
+<li class="gkh"><b>FA 1.7</b><span>Funktionen als Modelle verstehen</span></li>
+<li class="task" id="fa17a" data-gk="FA 1.7" data-f="1 aus 6" data-title="Füllvorgang">
+<div class="q"><p>Ein leeres Gefäß hat die Form eines Kegels, der auf der Spitze steht (unten schmal, oben breit). Pro Sekunde fließt immer gleich viel Wasser zu. Die Funktion $h$ beschreibt die Füllhöhe in Abhängigkeit von der Zeit $t$.</p>
+<p class="as">Kreuzen Sie die Abbildung an, die den Graphen von $h$ zeigen kann.</p></div>
+<ul class="mc gr" data-n="1"><li><figure class="plot mini" data-r="0,6,0,4.6" data-o="nolab nogrid" data-yl="h(t)" data-xl="t" data-f="0.7*x"></figure></li>
+<li><figure class="plot mini" data-r="0,6,0,4.6" data-o="nolab nogrid" data-yl="h(t)" data-xl="t" data-f="0.11*x*x"></figure></li>
+<li data-c><figure class="plot mini" data-r="0,6,0,4.6" data-o="nolab nogrid" data-yl="h(t)" data-xl="t" data-f="2.2*cbrt(x)"></figure></li>
+<li><figure class="plot mini" data-r="0,6,0,4.6" data-o="nolab nogrid" data-yl="h(t)" data-xl="t" data-f="4/(1+exp(-1.5*(x-3)))"></figure></li>
+<li><figure class="plot mini" data-r="0,6,0,4.6" data-o="nolab nogrid" data-yl="h(t)" data-xl="t" data-f="2+0.074*(x-3)*(x-3)*(x-3)"></figure></li>
+<li><figure class="plot mini" data-r="0,6,0,4.6" data-o="nolab nogrid" data-yl="h(t)" data-xl="t" data-f="4-0.65*x"></figure></li></ul>
+<details class="hint"><summary>Ansatz</summary><div><p>Unten ist das Gefäß schmal: Wenig Wasser bringt viel Höhe, der Wasserstand steigt schnell. Oben ist es breit: Dieselbe Wassermenge bringt nur mehr wenig Höhe.</p></div></details>
+<details class="cp"><summary>Lösung</summary><div><p class="res"><b>Richtig ist C.</b> Der Graph steigt immer, zuerst steil und dann immer flacher. A würde zu einem Zylinder passen, B zu einem Gefäß, das nach oben schmäler wird.</p></div></details>
+</li>
+
+<li class="gkh"><b>FA 1.8</b><span>Funktionen mit mehreren Veränderlichen deuten</span></li>
+<li class="task" id="fa18a" data-gk="FA 1.8" data-f="2 aus 5" data-title="Volumen eines Drehkegels">
+<div class="q"><p>Das Volumen eines Drehkegels mit Radius $r$ und Höhe $h$ ist $V(r,h)=\dfrac{1}{3}\cdot r^2\cdot\pi\cdot h$.</p>
+<p class="as">Kreuzen Sie die beiden zutreffenden Aussagen an.</p></div>
+<ul class="mc" data-n="2"><li data-c>Wird $h$ verdoppelt und bleibt $r$ gleich, so verdoppelt sich $V$.</li>
+<li>Wird $r$ verdoppelt und bleibt $h$ gleich, so verdoppelt sich $V$.</li>
+<li>Wird $r$ verdoppelt und $h$ halbiert, so bleibt $V$ gleich.</li>
+<li data-c>Wird $r$ halbiert und $h$ vervierfacht, so bleibt $V$ gleich.</li>
+<li>Bei konstantem $h$ ist $V$ direkt proportional zu $r$.</li></ul>
+<details class="hint"><summary>Ansatz</summary><div><p>Setz die Änderung in die Formel ein und schau, welcher Faktor herauskommt. Achtung: $r$ steht im Quadrat – aus $2r$ wird $(2r)^2=4r^2$.</p></div></details>
+<details class="cp"><summary>Lösung</summary><div><p class="res"><b>Richtig sind 1 und 4.</b> $h$ kommt einfach vor (Faktor 2 bleibt 2), $r$ im Quadrat (Faktor 2 wird 4). Aussage 3: $4\cdot\frac12=2$, das Volumen verdoppelt sich. Aussage 4: $\frac14\cdot4=1$. Aussage 5: $V$ ist proportional zu $r^2$.</p></div></details>
+</li>
+
+<li class="gkh"><b>FA 1.9</b><span>Überblick über die Funktionstypen</span></li>
+<li class="task" id="fa19a" data-gk="FA 1.9" data-f="Zuordnung" data-title="Typische Eigenschaften">
+<div class="q"><p>Gegeben sind vier Eigenschaften, die jeweils für alle $x$ gelten, und sechs Funktionsgleichungen ($a$, $b$, $k$, $d$ sind positive Konstanten, $b\ne1$).</p>
+<p class="as">Ordnen Sie den vier Eigenschaften jeweils die passende Funktionsgleichung (aus A bis F) zu.</p></div>
+<div class="zu"><ul class="zl"><li data-a="C"><span>$f(x+1)=f(x)+k$</span></li><li data-a="E"><span>$f(x+1)=b\cdot f(x)$</span></li><li data-a="A"><span>$f(2\cdot x)=4\cdot f(x)$</span></li><li data-a="F"><span>Es gibt ein $p&gt;0$ mit $f(x+p)=f(x)$.</span></li></ul><ol class="zr"><li>$f(x)=a\cdot x^2$</li><li>$f(x)=\dfrac{a}{x}$</li><li>$f(x)=k\cdot x+d$</li><li>$f(x)=a\cdot\sqrt{x}$</li><li>$f(x)=a\cdot b^x$</li><li>$f(x)=a\cdot\sin(b\cdot x)$</li></ol></div>
+<details class="hint"><summary>Ansatz</summary><div><p>Linear: immer gleich viel dazu. Exponentiell: immer mal gleich viel. Sinus: wiederholt sich. Für die dritte Eigenschaft $2x$ einsetzen und vergleichen.</p></div></details>
+<details class="cp"><summary>Lösung</summary><div><p class="res"><b>Ergebnis: C, E, A, F.</b> Linear: pro Schritt $+k$. Exponentiell: pro Schritt $\cdot b$. Quadratisch: doppeltes $x$ gibt den $2^2=4$-fachen Wert. Sinus: periodisch mit $p=\frac{2\pi}{b}$.</p></div></details>
+</li>
+
+<li class="gkh"><b>FA 2.1</b><span>Lineare Zusammenhänge erkennen</span></li>
+<li class="task" id="fa21a" data-gk="FA 2.1" data-f="2 aus 5" data-title="Lineare Wertetabellen">
+<div class="q"><p>Gegeben sind fünf Wertetabellen von Funktionen.</p>
+<p class="as">Kreuzen Sie die beiden Tabellen an, die zu einer linearen Funktion gehören können.</p></div>
+<ul class="mc" data-n="2"><li data-c><table class="tb vt"><tr><th>$x$</th><td>$0$</td><td>$1$</td><td>$2$</td><td>$3$</td></tr><tr><th>$f(x)$</th><td>$5$</td><td>$8$</td><td>$11$</td><td>$14$</td></tr></table></li>
+<li><table class="tb vt"><tr><th>$x$</th><td>$0$</td><td>$1$</td><td>$2$</td><td>$3$</td></tr><tr><th>$f(x)$</th><td>$1$</td><td>$2$</td><td>$4$</td><td>$8$</td></tr></table></li>
+<li data-c><table class="tb vt"><tr><th>$x$</th><td>$0$</td><td>$2$</td><td>$4$</td><td>$6$</td></tr><tr><th>$f(x)$</th><td>$10$</td><td>$7$</td><td>$4$</td><td>$1$</td></tr></table></li>
+<li><table class="tb vt"><tr><th>$x$</th><td>$1$</td><td>$2$</td><td>$3$</td><td>$4$</td></tr><tr><th>$f(x)$</th><td>$1$</td><td>$4$</td><td>$9$</td><td>$16$</td></tr></table></li>
+<li><table class="tb vt"><tr><th>$x$</th><td>$0$</td><td>$1$</td><td>$3$</td><td>$6$</td></tr><tr><th>$f(x)$</th><td>$2$</td><td>$4$</td><td>$8$</td><td>$12$</td></tr></table></li></ul>
+<details class="hint"><summary>Ansatz</summary><div><p>Linear heißt: $\frac{\Delta y}{\Delta x}$ ist zwischen allen Spalten gleich. Achtung bei Tabellen, in denen $x$ nicht immer um gleich viel wächst.</p></div></details>
+<details class="cp"><summary>Lösung</summary><div><p class="res"><b>Richtig sind 1 und 3.</b> Tabelle 1: immer $+3$ pro 1. Tabelle 3: immer $-3$ pro 2, also $k=-1{,}5$. Tabelle 2 verdoppelt sich, Tabelle 4 sind Quadratzahlen. Tabelle 5: am Ende nur $+4$ bei 3 Schritten – nicht konstant.</p></div></details>
+</li>
+
+<li class="gkh"><b>FA 2.2</b><span>Werte sowie k und d ermitteln und deuten</span></li>
+<li class="task" id="fa22a" data-gk="FA 2.2" data-f="halboffen" data-title="Taxifahrt">
 <div class="q"><p>Ein Taxiunternehmen verrechnet eine Grundgebühr von 4,20 € und 1,60 € pro gefahrenem Kilometer. $K(x)$ sind die Kosten in Euro für $x$ Kilometer.</p>
-<p>a) Berechne die Kosten für 7,5 km. &nbsp; b) Wie viele Kilometer kann man um 25 € fahren?</p></div>
-<p class="in"><label>a) $K(7{,}5)=$ <input type="text" data-a="16.2"> €</label><label>b) $x=$ <input type="text" data-a="13"> km</label></p>
+<p class="as">a) Berechnen Sie die Kosten für 7,5 km. b) Ermitteln Sie, wie viele Kilometer man um 25 € fahren kann.</p></div>
+<div class="in"><label>a) $K(7{,}5)=$ <input type="text" data-a="16.2"> €</label><label>b) $x=$ <input type="text" data-a="13"> km</label></div>
 <details class="hint"><summary>Ansatz</summary><div><p>„Grundgebühr“ ist $d$, „pro Kilometer“ ist $k$: $K(x)=1{,}6\cdot x+4{,}2$. Bei a) setzt du $x$ ein, bei b) ist $K(x)=25$ gegeben und $x$ gesucht.</p></div></details>
 <details class="cp"><summary>Lösungsweg ClassPad</summary><div>
 <ol><li><code>Main</code>: <code>Define f(x)=1.6x+4.2</code></li>
@@ -247,9 +394,10 @@ body.notoc main{margin:0 auto!important}
 <p class="res"><b>Ergebnis:</b> a) 16,20 € &nbsp; b) 13 km. Von Hand: $(25-4{,}2):1{,}6=13$.</p></div></details>
 </li>
 
-<li class="task" data-k="FA2" data-t="Zahlen">
-<div class="q"><p>Der Graph einer linearen Funktion $f(x)=k\cdot x+d$ verläuft durch die Punkte $A=(2\,|\,1)$ und $B=(6\,|\,7)$. Ermittle $k$ und $d$.</p></div>
-<p class="in"><label>$k=$ <input type="text" data-a="1.5"></label><label>$d=$ <input type="text" data-a="-2"></label></p>
+<li class="task" id="fa22b" data-gk="FA 2.2" data-f="halboffen" data-title="Gerade durch zwei Punkte">
+<div class="q"><p>Der Graph einer linearen Funktion $f$ mit $f(x)=k\cdot x+d$ verläuft durch die Punkte $A=(2\,|\,1)$ und $B=(6\,|\,7)$.</p>
+<p class="as">Ermitteln Sie $k$ und $d$.</p></div>
+<div class="in"><label>$k=$ <input type="text" data-a="1.5"></label><label>$d=$ <input type="text" data-a="-2"></label></div>
 <details class="hint"><summary>Ansatz</summary><div><p>$k=\dfrac{y_B-y_A}{x_B-x_A}$. Danach einen der Punkte in $y=k\cdot x+d$ einsetzen und $d$ ausrechnen.</p></div></details>
 <details class="cp"><summary>Lösungsweg ClassPad</summary><div>
 <ol><li><code>Main</code> → <code>Keyboard</code> → <code>Math1</code> → Gleichungssystem-Symbol <code>{</code> antippen.</li>
@@ -258,15 +406,65 @@ body.notoc main{margin:0 auto!important}
 <p class="res"><b>Ergebnis:</b> $k=\frac{7-1}{6-2}=1{,}5$ und $d=1-1{,}5\cdot 2=-2$, also $f(x)=1{,}5x-2$.</p></div></details>
 </li>
 
-<li class="task" data-k="FA2" data-t="Lückentext">
-<div class="q"><p>Der Wasserinhalt eines Tanks wird durch $V(t)=1200-80\cdot t$ beschrieben ($t$ in Minuten, $V(t)$ in Litern). Ergänze so, dass eine richtige Aussage entsteht, und gib an, nach wie vielen Minuten der Tank leer ist.</p></div>
-<p class="in">Zu Beginn sind <select data-a="1200"><option></option><option>80</option><option>1200</option><option>15</option></select> Liter im Tank; pro Minute <select data-a="fließen 80 Liter ab"><option></option><option>fließen 80 Liter zu</option><option>fließen 80 Liter ab</option><option>fließen 1200 Liter ab</option></select>.<br>
-<label>Tank leer nach <input type="text" data-a="15"> Minuten</label></p>
+<li class="task" id="fa22c" data-gk="FA 2.2" data-f="halboffen" data-title="k und d aus dem Graphen">
+<div class="q"><p>Die Abbildung zeigt den Graphen einer linearen Funktion $f$ mit $f(x)=k\cdot x+d$.</p>
+<figure class="plot" data-r="-2,7,-2,5" data-h="300" data-f="-0.5*x+3" data-lab="4.6,1.25,f"></figure>
+<p class="as">Geben Sie $k$ und $d$ an.</p></div>
+<div class="in"><label>$k=$ <input type="text" data-a="-0.5"></label><label>$d=$ <input type="text" data-a="3"></label></div>
+<details class="hint"><summary>Ansatz</summary><div><p>$d$: Wo schneidet die Gerade die $y$-Achse? $k$: Such zwei Gitterpunkte und zähle Kästchen: $\frac{\text{hinauf oder hinunter}}{\text{nach rechts}}$ – geht es hinunter, ist $k$ negativ.</p></div></details>
+<details class="cp"><summary>Lösung</summary><div><p class="res"><b>Ergebnis:</b> $d=3$. Von $(0\,|\,3)$ nach $(2\,|\,2)$: 2 nach rechts, 1 hinunter, also $k=-0{,}5$.</p></div></details>
+</li>
+
+<li class="gkh"><b>FA 2.3</b><span>Wirkung von k und d kennen und deuten</span></li>
+<li class="task" id="fa23a" data-gk="FA 2.3" data-f="Lückentext" data-title="Wassertank">
+<div class="q"><p>Der Wasserinhalt eines Tanks wird durch $V(t)=1200-80\cdot t$ beschrieben ($t$ in Minuten, $V(t)$ in Litern).</p>
+<p class="as">Ergänzen Sie die Textlücken so, dass eine richtige Aussage entsteht, und geben Sie an, nach wie vielen Minuten der Tank leer ist.</p></div>
+<div class="in">Zu Beginn sind <select data-a="1200"><option></option><option>80</option><option>1200</option><option>15</option></select> Liter im Tank; pro Minute <select data-a="fließen 80 Liter ab"><option></option><option>fließen 80 Liter zu</option><option>fließen 80 Liter ab</option><option>fließen 1200 Liter ab</option></select>.<br><label>Tank leer nach <input type="text" data-a="15"> Minuten</label></div>
 <details class="hint"><summary>Ansatz</summary><div><p>Vergleiche mit $k\cdot x+d$: Der Startwert ist die Zahl ohne $t$, die Änderung pro Minute steht vor dem $t$ (Vorzeichen beachten). „Leer“ heißt $V(t)=0$.</p></div></details>
 <details class="cp"><summary>Lösungsweg ClassPad</summary><div>
 <ol><li><code>Main</code>: <code>solve(1200-80x=0,x)</code> → $x=15$</li></ol>
 <p class="res"><b>Ergebnis:</b> 1200 Liter zu Beginn ($d$), pro Minute fließen 80 Liter ab ($k=-80$), leer nach $1200:80=15$ Minuten.</p></div></details>
 </li>
+
+<li class="task" id="fa23b" data-gk="FA 2.3" data-f="Zuordnung" data-title="Vorzeichen von k und d">
+<div class="q"><p>Gegeben sind vier Bedingungen für die Parameter einer linearen Funktion $f$ mit $f(x)=k\cdot x+d$ und sechs Graphen.</p>
+<p class="as">Ordnen Sie den vier Bedingungen jeweils den passenden Graphen (aus A bis F) zu.</p></div>
+<div class="zu gr"><ul class="zl"><li data-a="C"><span>$k&lt;0$ und $d&gt;0$</span></li><li data-a="B"><span>$k&gt;0$ und $d&lt;0$</span></li><li data-a="E"><span>$k=0$ und $d&lt;0$</span></li><li data-a="F"><span>$k&gt;0$ und $d=0$</span></li></ul><ol class="zr"><li><figure class="plot mini" data-r="-3,3,-3,3" data-o="nolab" data-yl="f(x)" data-f="0.6*x+1.5"></figure></li><li><figure class="plot mini" data-r="-3,3,-3,3" data-o="nolab" data-yl="f(x)" data-f="0.8*x-1.5"></figure></li><li><figure class="plot mini" data-r="-3,3,-3,3" data-o="nolab" data-yl="f(x)" data-f="-0.7*x+1.5"></figure></li><li><figure class="plot mini" data-r="-3,3,-3,3" data-o="nolab" data-yl="f(x)" data-f="-0.6*x-1.2"></figure></li><li><figure class="plot mini" data-r="-3,3,-3,3" data-o="nolab" data-yl="f(x)" data-f="-1.5"></figure></li><li><figure class="plot mini" data-r="-3,3,-3,3" data-o="nolab" data-yl="f(x)" data-f="0.7*x"></figure></li></ol></div>
+<details class="hint"><summary>Ansatz</summary><div><p>$d$ sagt, wo die Gerade die $y$-Achse schneidet (oberhalb, unterhalb, im Ursprung). $k$ sagt, ob sie steigt, fällt oder waagrecht ist.</p></div></details>
+<details class="cp"><summary>Lösung</summary><div><p class="res"><b>Ergebnis: C, B, E, F.</b> C fällt und schneidet die $y$-Achse oben. B steigt und schneidet unten. E ist waagrecht unterhalb der $x$-Achse. F steigt durch den Ursprung.</p></div></details>
+</li>
+
+<li class="gkh"><b>FA 2.4</b><span>Charakteristische Eigenschaft f(x+1) = f(x) + k</span></li>
+<li class="task" id="fa24a" data-gk="FA 2.4" data-f="halboffen" data-title="Gleiche Schritte, gleiche Änderung">
+<div class="q"><p>Für eine lineare Funktion $f$ gilt $f(2)=5$ und $f(6)=17$.</p>
+<p class="as">Geben Sie die Werte der beiden Ausdrücke an.</p></div>
+<div class="in"><label>$f(x+1)-f(x)=$ <input type="text" data-a="3"></label><label>$f(9)-f(5)=$ <input type="text" data-a="12"></label></div>
+<details class="hint"><summary>Ansatz</summary><div><p>$f(x+1)-f(x)$ ist die Änderung, wenn $x$ um 1 wächst – also genau $k$. Wächst $x$ um 4, kommt viermal $k$ dazu.</p></div></details>
+<details class="cp"><summary>Lösung</summary><div><p class="res"><b>Ergebnis:</b> $k=\frac{17-5}{6-2}=3$, also $f(x+1)-f(x)=3$ und $f(9)-f(5)=4\cdot3=12$.</p></div></details>
+</li>
+
+<li class="gkh"><b>FA 2.5</b><span>Angemessenheit eines linearen Modells bewerten</span></li>
+<li class="task" id="fa25a" data-gk="FA 2.5" data-f="2 aus 5" data-title="Passt ein lineares Modell?">
+<div class="q"><p>Fünf Vorgänge sollen durch eine Funktion beschrieben werden.</p>
+<p class="as">Kreuzen Sie die beiden Vorgänge an, die sich sinnvoll durch eine lineare Funktion modellieren lassen.</p></div>
+<ul class="mc" data-n="2"><li data-c>Fahrpreis eines Taxis (Grundgebühr und fixer Betrag pro Kilometer) in Abhängigkeit von der Fahrstrecke</li>
+<li>Anzahl der Bakterien in einer Kultur, die sich jede Stunde verdoppelt, in Abhängigkeit von der Zeit</li>
+<li>Fallweg eines frei fallenden Steins in Abhängigkeit von der Fallzeit</li>
+<li data-c>Wassermenge in einem Tank, aus dem pro Minute gleich viel Wasser abfließt, in Abhängigkeit von der Zeit</li>
+<li>Temperatur von heißem Tee, der bei Zimmertemperatur abkühlt, in Abhängigkeit von der Zeit</li></ul>
+<details class="hint"><summary>Ansatz</summary><div><p>Linear passt genau dann, wenn in gleichen Abständen immer derselbe Betrag dazukommt oder wegfällt.</p></div></details>
+<details class="cp"><summary>Lösung</summary><div><p class="res"><b>Richtig sind 1 und 4.</b> Verdoppeln ist exponentiell, der Fallweg wächst mit $t^2$, und Tee kühlt zuerst schnell und dann immer langsamer ab.</p></div></details>
+</li>
+
+<li class="gkh"><b>FA 2.6</b><span>Direkte Proportionalität</span></li>
+<li class="task" id="fa26a" data-gk="FA 2.6" data-f="halboffen" data-title="Wandfarbe">
+<div class="q"><p>Die Fläche $A$ (in m²), die man mit einer Wandfarbe streichen kann, ist direkt proportional zur Farbmenge $V$ (in Litern): $A(V)=k\cdot V$. Mit 5 Litern kann man 40 m² streichen.</p>
+<p class="as">Geben Sie $k$ an und berechnen Sie die Fläche, die man mit 12,5 Litern streichen kann.</p></div>
+<div class="in"><label>$k=$ <input type="text" data-a="8"> m² pro Liter</label><label>$A(12{,}5)=$ <input type="text" data-a="100"> m²</label></div>
+<details class="hint"><summary>Ansatz</summary><div><p>Direkt proportional heißt $A=k\cdot V$ ohne $d$. Bekanntes Wertepaar einsetzen: $40=k\cdot5$.</p></div></details>
+<details class="cp"><summary>Lösung</summary><div><p class="res"><b>Ergebnis:</b> $k=\frac{40}{5}=8$ m² pro Liter und $A(12{,}5)=8\cdot12{,}5=100$ m².</p></div></details>
+</li>
+
 </ol>
 </section>
 
@@ -313,10 +511,20 @@ body.notoc main{margin:0 auto!important}
 </div>
 
 <ol class="tasks">
-<li class="task" data-k="FA3" data-t="Kontext · Zahlen">
+<li class="gkh"><b>FA 3.1</b><span>Potenzfunktionen erkennen, Darstellung wechseln</span></li>
+<li class="task" id="fa31a" data-gk="FA 3.1" data-f="Zuordnung" data-title="Graphen von Potenzfunktionen">
+<div class="q"><p>Gegeben sind vier Funktionsgleichungen und sechs Graphen.</p>
+<p class="as">Ordnen Sie den vier Funktionsgleichungen jeweils den passenden Graphen (aus A bis F) zu.</p></div>
+<div class="zu gr"><ul class="zl"><li data-a="D"><span>$f(x)=x^{-1}$</span></li><li data-a="B"><span>$f(x)=x^{-2}$</span></li><li data-a="E"><span>$f(x)=x^{3}$</span></li><li data-a="C"><span>$f(x)=x^{\frac12}$</span></li></ul><ol class="zr"><li><figure class="plot mini" data-r="-3,3,-3,3" data-o="nolab" data-yl="f(x)" data-f="x*x"></figure></li><li><figure class="plot mini" data-r="-3,3,-3,3" data-o="nolab" data-yl="f(x)" data-f="1/(x*x)"></figure></li><li><figure class="plot mini" data-r="-3,3,-3,3" data-o="nolab" data-yl="f(x)" data-f="sqrt(x)"></figure></li><li><figure class="plot mini" data-r="-3,3,-3,3" data-o="nolab" data-yl="f(x)" data-f="1/x"></figure></li><li><figure class="plot mini" data-r="-3,3,-3,3" data-o="nolab" data-yl="f(x)" data-f="x*x*x"></figure></li><li><figure class="plot mini" data-r="-3,3,-3,3" data-o="nolab" data-yl="f(x)" data-f="-1/x"></figure></li></ol></div>
+<details class="hint"><summary>Ansatz</summary><div><p>Negative Hochzahl heißt Bruch: $x^{-1}=\frac1x$, $x^{-2}=\frac{1}{x^2}$ – Lücke bei $x=0$. Bei $\frac{1}{x^2}$ ist alles positiv. $x^{\frac12}=\sqrt{x}$ gibt es nur für $x\ge0$.</p></div></details>
+<details class="cp"><summary>Lösung</summary><div><p class="res"><b>Ergebnis: D, B, E, C.</b> D: Hyperbel im 1. und 3. Quadranten. B: beide Äste oberhalb der $x$-Achse. E: geht durch den Ursprung, links negativ. C: beginnt im Ursprung und existiert nur rechts.</p></div></details>
+</li>
+
+<li class="gkh"><b>FA 3.2</b><span>Werte sowie a und b ermitteln und deuten</span></li>
+<li class="task" id="fa32a" data-gk="FA 3.2" data-f="halboffen" data-title="Bremsweg">
 <div class="q"><p>Der Bremsweg $s$ eines Autos (in m) ist näherungsweise proportional zum Quadrat der Geschwindigkeit $v$ (in km/h): $s(v)=a\cdot v^2$. Bei 50 km/h beträgt der Bremsweg 14 m.</p>
-<p>a) Auf das Wievielfache wächst der Bremsweg, wenn die Geschwindigkeit verdoppelt wird? &nbsp; b) Berechne den Bremsweg bei 100 km/h.</p></div>
-<p class="in"><label>a) Faktor <input type="text" data-a="4"></label><label>b) $s(100)=$ <input type="text" data-a="56"> m</label></p>
+<p class="as">a) Geben Sie an, auf das Wievielfache der Bremsweg wächst, wenn die Geschwindigkeit verdoppelt wird. b) Berechnen Sie den Bremsweg bei 100 km/h.</p></div>
+<div class="in"><label>a) Faktor <input type="text" data-a="4"></label><label>b) $s(100)=$ <input type="text" data-a="56"> m</label></div>
 <details class="hint"><summary>Ansatz</summary><div><p>a) Setze $2v$ statt $v$ ein: $a\cdot(2v)^2=\ldots\cdot a\cdot v^2$. &nbsp; b) Entweder a) benutzen (100 ist das Doppelte von 50) oder zuerst $a$ aus $s(50)=14$ berechnen.</p></div></details>
 <details class="cp"><summary>Lösungsweg ClassPad</summary><div>
 <ol><li><code>Main</code>: <code>solve(a×50^2=14,a)</code> (<code>a</code> von der Tastatur <code>Var</code>) → $a=0{,}0056$</li>
@@ -324,15 +532,14 @@ body.notoc main{margin:0 auto!important}
 <p class="res"><b>Ergebnis:</b> a) $(2v)^2=4v^2$, also 4-facher Bremsweg. &nbsp; b) $4\cdot 14=56$ m.</p></div></details>
 </li>
 
-<li class="task" data-k="FA3" data-t="2 aus 5">
-<div class="q"><p>Gegeben ist die Funktion $f$ mit $f(x)=\dfrac{8}{x^2}$ für $x&gt;0$. Kreuze die beiden zutreffenden Aussagen an.</p></div>
-<ul class="mc">
-<li data-c>$f(2)=2$</li>
+<li class="task" id="fa32b" data-gk="FA 3.2" data-f="2 aus 5" data-title="Eine Potenzfunktion untersuchen">
+<div class="q"><p>Gegeben ist die Funktion $f$ mit $f(x)=\dfrac{8}{x^2}$ für $x&gt;0$.</p>
+<p class="as">Kreuzen Sie die beiden zutreffenden Aussagen an.</p></div>
+<ul class="mc" data-n="2"><li data-c>$f(2)=2$</li>
 <li>Wird $x$ verdoppelt, so halbiert sich der Funktionswert.</li>
 <li data-c>$f$ ist streng monoton fallend.</li>
 <li>$f$ hat die Nullstelle $x=8$.</li>
-<li>Der Graph von $f$ schneidet die $y$-Achse im Punkt $(0\,|\,8)$.</li>
-</ul>
+<li>Der Graph von $f$ schneidet die $y$-Achse im Punkt $(0\,|\,8)$.</li></ul>
 <details class="hint"><summary>Ansatz</summary><div><p>Einsetzen: $f(2)=\frac{8}{4}$. Für „verdoppeln“: $\frac{8}{(2x)^2}$ vereinfachen. Kann ein Bruch mit Zähler 8 jemals 0 werden? Darf man $x=0$ einsetzen?</p></div></details>
 <details class="cp"><summary>Lösungsweg ClassPad</summary><div>
 <ol><li><code>Main</code>: <code>Define f(x)=8/x^2</code>, dann <code>f(2)</code> → 2</li>
@@ -341,27 +548,95 @@ body.notoc main{margin:0 auto!important}
 <p class="res"><b>Richtig sind 1 und 3.</b> Verdoppeln ergibt $\frac{8}{4x^2}$, also ein <b>Viertel</b>. Keine Nullstelle (Zähler ist nie 0), kein Schnitt mit der $y$-Achse ($x=0$ ist nicht erlaubt).</p></div></details>
 </li>
 
-<li class="task" data-k="FA4" data-t="Graph · Zahlen">
-<div class="q"><p>Die Abbildung zeigt den Graphen der Polynomfunktion $f$ mit $f(x)=0{,}25x^3-0{,}75x^2-1{,}5x+2$.</p>
-<figure class="plot" id="p2"></figure>
-<p>Ermittle die lokale Maximumstelle (auf zwei Dezimalstellen) und die Wendestelle von $f$.</p></div>
-<p class="in"><label>Maximumstelle $x\approx$ <input type="text" data-a="-0.73" data-tol="0.011"></label><label>Wendestelle $x=$ <input type="text" data-a="1"></label></p>
-<details class="hint"><summary>Ansatz</summary><div><p>Maximumstelle: $f'(x)=0$ lösen – das gibt zwei Stellen, am Graphen siehst du, welche der Hochpunkt ist. Wendestelle: $f''(x)=0$. Gefragt sind <b>Stellen</b>, also nur $x$-Werte.</p></div></details>
-<details class="cp"><summary>Lösungsweg ClassPad</summary><div>
-<p><b>Weg 1 – grafisch:</b></p>
-<ol><li><code>Grafik &amp; Tabelle</code> → bei <code>y1</code>: <code>0.25x^3-0.75x^2-1.5x+2</code> → <code>EXE</code> → Kästchen anhaken → Graph-Symbol antippen</li>
-<li><code>Analyse</code> → <code>Grafische Lösung</code> → <code>Maximum</code> → $x\approx-0{,}732$, $y\approx 2{,}598$</li>
-<li><code>Analyse</code> → <code>Grafische Lösung</code> → <code>Wendepunkt</code> → $x=1$, $y=0$</li></ol>
-<p><b>Weg 2 – rechnerisch in</b> <code>Main</code>:</p>
-<ol><li><code>Define f(x)=0.25x^3-0.75x^2-1.5x+2</code></li>
-<li><code>solve(diff(f(x),x)=0,x)</code> → $x=1-\sqrt3$ oder $x=1+\sqrt3$ (auf Dezimal umstellen: $-0{,}732$ und $2{,}732$)</li>
-<li><code>solve(diff(f(x),x,2)=0,x)</code> → $x=1$</li></ol>
-<p class="res"><b>Ergebnis:</b> Maximumstelle $x\approx-0{,}73$ (die andere Lösung $2{,}73$ ist die Minimumstelle), Wendestelle $x=1$.</p></div></details>
+<li class="gkh"><b>FA 3.3</b><span>Wirkung von a und b kennen und deuten</span></li>
+<li class="task" id="fa33a" data-gk="FA 3.3" data-f="2 aus 5" data-title="Parameter von a·x² + b">
+<div class="q"><p>Gegeben ist eine Funktion $f$ mit $f(x)=a\cdot x^2+b$ mit $a\ne0$.</p>
+<p class="as">Kreuzen Sie die beiden zutreffenden Aussagen an.</p></div>
+<ul class="mc" data-n="2"><li data-c>Für $a&lt;0$ ist der Graph von $f$ nach unten geöffnet.</li>
+<li>Für $a&gt;0$ und $b&gt;0$ hat $f$ zwei Nullstellen.</li>
+<li data-c>Der Scheitelpunkt des Graphen ist $(0\,|\,b)$.</li>
+<li>Wird $a$ verdoppelt, so wird der Graph flacher.</li>
+<li>Für $b=0$ hat $f$ keine Nullstelle.</li></ul>
+<details class="hint"><summary>Ansatz</summary><div><p>$a$ steuert Öffnung und Steilheit, $b$ schiebt den ganzen Graphen hinauf oder hinunter. Stell dir $x^2+1$ vor: Berührt dieser Graph die $x$-Achse?</p></div></details>
+<details class="cp"><summary>Lösung</summary><div><p class="res"><b>Richtig sind 1 und 3.</b> Für $a&gt;0$, $b&gt;0$ liegt die Parabel ganz über der $x$-Achse. Größeres $a$ macht den Graphen steiler. Für $b=0$ ist $x=0$ eine Nullstelle.</p></div></details>
 </li>
 
-<li class="task" data-k="FA4" data-t="Umkehraufgabe">
-<div class="q"><p>Der Graph einer Polynomfunktion 3. Grades $f(x)=a x^3+b x^2+c x+d$ schneidet die $y$-Achse im Punkt $(0\,|\,2)$ und hat dort die Steigung $-3$. Im Punkt $T=(2\,|\,-2)$ hat er einen Tiefpunkt. Ermittle die Koeffizienten.</p></div>
-<p class="in"><label>$a=$ <input type="text" data-a="0.25"></label><label>$b=$ <input type="text" data-a="0"></label><label>$c=$ <input type="text" data-a="-3"></label><label>$d=$ <input type="text" data-a="2"></label></p>
+<li class="gkh"><b>FA 3.4</b><span>Indirekte Proportionalität</span></li>
+<li class="task" id="fa34a" data-gk="FA 3.4" data-f="halboffen" data-title="Fahrzeit">
+<div class="q"><p>Für eine bestimmte Strecke ist die Fahrzeit $t$ (in h) indirekt proportional zur Durchschnittsgeschwindigkeit $v$ (in km/h): $t(v)=\dfrac{a}{v}$. Bei 80 km/h dauert die Fahrt 3 Stunden.</p>
+<p class="as">Geben Sie $a$ an und berechnen Sie die Fahrzeit bei 120 km/h.</p></div>
+<div class="in"><label>$a=$ <input type="text" data-a="240"></label><label>$t(120)=$ <input type="text" data-a="2"> h</label></div>
+<details class="hint"><summary>Ansatz</summary><div><p>Bekanntes Wertepaar einsetzen: $3=\frac{a}{80}$. Bei indirekter Proportionalität ist das Produkt der beiden Größen immer gleich: $v\cdot t=a$.</p></div></details>
+<details class="cp"><summary>Lösung</summary><div><p class="res"><b>Ergebnis:</b> $a=80\cdot3=240$ (das ist die Streckenlänge in km) und $t(120)=\frac{240}{120}=2$ Stunden.</p></div></details>
+</li>
+
+<li class="gkh"><b>FA 4.1</b><span>Typische Graphen je nach Grad erkennen</span></li>
+<li class="task" id="fa41a" data-gk="FA 4.1" data-f="2 aus 5" data-title="Grad 3 oder nicht?">
+<div class="q"><p>Die Abbildungen zeigen die Graphen von fünf Polynomfunktionen. Alle Extrem- und Wendestellen liegen im dargestellten Bereich.</p>
+<p class="as">Kreuzen Sie die beiden Graphen an, die zu einer Polynomfunktion dritten Grades gehören können.</p></div>
+<ul class="mc gr" data-n="2"><li data-c><figure class="plot mini" data-r="-4,4,-4,4" data-o="nolab" data-yl="f(x)" data-f="0.2*x*x*x-1.2*x"></figure></li>
+<li><figure class="plot mini" data-r="-4,4,-4,4" data-o="nolab" data-yl="f(x)" data-f="0.5*x*x-2"></figure></li>
+<li><figure class="plot mini" data-r="-4,4,-4,4" data-o="nolab" data-yl="f(x)" data-f="0.15*x*x*x*x-1.2*x*x+1"></figure></li>
+<li data-c><figure class="plot mini" data-r="-4,4,-4,4" data-o="nolab" data-yl="f(x)" data-f="0.1*x*x*x+0.5*x"></figure></li>
+<li><figure class="plot mini" data-r="-4,4,-4,4" data-o="nolab" data-yl="f(x)" data-f="0.02*x*x*x*x*x-0.3*x*x*x+x"></figure></li></ul>
+<details class="hint"><summary>Ansatz</summary><div><p>Grad 3 heißt: genau eine Wendestelle und entweder zwei Extremstellen oder gar keine. Zähl bei jedem Graphen die Hoch- und Tiefpunkte.</p></div></details>
+<details class="cp"><summary>Lösung</summary><div><p class="res"><b>Richtig sind A und D.</b> B ist eine Parabel (Grad 2). C hat drei Extremstellen (mindestens Grad 4), E hat vier (mindestens Grad 5).</p></div></details>
+</li>
+
+<li class="gkh"><b>FA 4.2</b><span>Zwischen Tabelle und Graph wechseln</span></li>
+<li class="task" id="fa42a" data-gk="FA 4.2" data-f="1 aus 6" data-title="Tabelle und Graph">
+<div class="q"><p>Von einer Polynomfunktion $f$ kennt man die folgende Wertetabelle:</p>
+<table class="tb vt"><tr><th>$x$</th><td>$-2$</td><td>$-1$</td><td>$0$</td><td>$1$</td><td>$2$</td></tr><tr><th>$f(x)$</th><td>$3$</td><td>$0$</td><td>$-1$</td><td>$0$</td><td>$3$</td></tr></table>
+<p class="as">Kreuzen Sie den Graphen an, der zu dieser Wertetabelle passt.</p></div>
+<ul class="mc gr" data-n="1"><li><figure class="plot mini" data-r="-3,3,-3.5,4.5" data-yl="f(x)" data-f="-x*x+1"></figure></li>
+<li><figure class="plot mini" data-r="-3,3,-3.5,4.5" data-yl="f(x)" data-f="0.25*x*x*x*x-1"></figure></li>
+<li><figure class="plot mini" data-r="-3,3,-3.5,4.5" data-yl="f(x)" data-f="0.5*x*x-1"></figure></li>
+<li data-c><figure class="plot mini" data-r="-3,3,-3.5,4.5" data-yl="f(x)" data-f="x*x-1"></figure></li>
+<li><figure class="plot mini" data-r="-3,3,-3.5,4.5" data-yl="f(x)" data-f="x*x+1"></figure></li>
+<li><figure class="plot mini" data-r="-3,3,-3.5,4.5" data-yl="f(x)" data-f="x*x-2*x"></figure></li></ul>
+<details class="hint"><summary>Ansatz</summary><div><p>Prüfe die Punkte der Tabelle der Reihe nach an jedem Graphen. Am schnellsten scheidest du mit $(0\,|\,{-1})$ und $(1\,|\,0)$ aus.</p></div></details>
+<details class="cp"><summary>Lösung</summary><div><p class="res"><b>Richtig ist D</b> (das ist $f(x)=x^2-1$). B geht zwar durch $(\pm2\,|\,3)$ und $(0\,|\,{-1})$, aber nicht durch $(\pm1\,|\,0)$.</p></div></details>
+</li>
+
+<li class="gkh"><b>FA 4.3</b><span>Funktionswerte und Argumente ermitteln</span></li>
+<li class="task" id="fa43a" data-gk="FA 4.3" data-f="halboffen" data-title="Nullstellen und Funktionswert">
+<div class="q"><p>Die Abbildung zeigt den Graphen der Polynomfunktion $f$ mit $f(x)=0{,}25x^3-0{,}75x^2-1{,}5x+2$. Die Nullstellen sind ganzzahlig.</p>
+<figure class="plot" data-r="-3,5,-4,4" data-h="310" data-f="0.25*x*x*x-0.75*x*x-1.5*x+2" data-lab="4.25,2.6,f"></figure>
+<p class="as">Geben Sie die drei Nullstellen von $f$ an (aufsteigend geordnet) und berechnen Sie $f(3)$.</p></div>
+<div class="in"><label>$x_1=$ <input type="text" data-a="-2" style="width:3.6em"></label><label>$x_2=$ <input type="text" data-a="1" style="width:3.6em"></label><label>$x_3=$ <input type="text" data-a="4" style="width:3.6em"></label><label>$f(3)=$ <input type="text" data-a="-2.5"></label></div>
+<details class="hint"><summary>Ansatz</summary><div><p>Nullstellen sind die Stellen, an denen der Graph die $x$-Achse schneidet – gefragt sind nur die $x$-Werte. Für $f(3)$ setzt du 3 in die Gleichung ein.</p></div></details>
+<details class="cp"><summary>Lösungsweg ClassPad</summary><div><ol><li><code>Main</code>: <code>Define f(x)=0.25x^3-0.75x^2-1.5x+2</code></li><li><code>solve(f(x)=0,x)</code> → $x=-2$, $x=1$, $x=4$</li><li><code>f(3)</code> → $-2{,}5$</li></ol>
+<p>Grafisch: <code>Grafik &amp; Tabelle</code> → Term bei <code>y1</code> → <code>EXE</code> → anhaken → Graph-Symbol → <code>Analyse</code> → <code>Grafische Lösung</code> → <code>Nullstelle</code>.</p>
+<p class="res"><b>Ergebnis:</b> Nullstellen $-2$, $1$ und $4$; $f(3)=6{,}75-6{,}75-4{,}5+2=-2{,}5$.</p></div></details>
+</li>
+
+<li class="task" id="fa43b" data-gk="FA 4.3" data-f="halboffen" data-title="Argumente einer quadratischen Funktion">
+<div class="q"><p>Gegeben ist die quadratische Funktion $f$ mit $f(x)=x^2-4x+3$.</p>
+<p class="as">Ermitteln Sie alle Stellen $x$, für die $f(x)=8$ gilt.</p></div>
+<div class="in"><label>kleinere Stelle $x_1=$ <input type="text" data-a="-1"></label><label>größere Stelle $x_2=$ <input type="text" data-a="5"></label></div>
+<details class="hint"><summary>Ansatz</summary><div><p>$x^2-4x+3=8$ ist eine quadratische Gleichung. Alles auf eine Seite bringen: $x^2-4x-5=0$, dann Lösungsformel.</p></div></details>
+<details class="cp"><summary>Lösungsweg ClassPad</summary><div><ol><li><code>Main</code>: <code>solve(x^2-4x+3=8,x)</code> → $x=-1$ oder $x=5$</li></ol>
+<p class="res"><b>Ergebnis:</b> $x^2-4x-5=0$ ergibt $x_{1,2}=2\pm\sqrt{4+5}=2\pm3$, also $x_1=-1$ und $x_2=5$.</p></div></details>
+</li>
+
+<li class="gkh"><b>FA 4.4</b><span>Grad und Anzahl der Null-, Extrem- und Wendestellen</span></li>
+<li class="task" id="fa44a" data-gk="FA 4.4" data-f="2 aus 5" data-title="Was der Grad garantiert">
+<div class="q"><p>Gegeben sind fünf Aussagen über Polynomfunktionen.</p>
+<p class="as">Kreuzen Sie die beiden zutreffenden Aussagen an.</p></div>
+<ul class="mc" data-n="2"><li data-c>Jede Polynomfunktion dritten Grades hat mindestens eine Nullstelle.</li>
+<li>Jede Polynomfunktion dritten Grades hat genau zwei lokale Extremstellen.</li>
+<li>Jede Polynomfunktion vierten Grades hat mindestens eine Nullstelle.</li>
+<li data-c>Jede Polynomfunktion dritten Grades hat genau eine Wendestelle.</li>
+<li>Eine Polynomfunktion zweiten Grades kann zwei lokale Extremstellen haben.</li></ul>
+<details class="hint"><summary>Ansatz</summary><div><p>Denk an einfache Beispiele: $x^3$ (steigt immer, kein Extremum) und $x^4+1$ (liegt ganz über der $x$-Achse). Ein Gegenbeispiel reicht, damit eine Aussage falsch ist.</p></div></details>
+<details class="cp"><summary>Lösung</summary><div><p class="res"><b>Richtig sind 1 und 4.</b> $x^3$ hat keine Extremstelle, $x^4+1$ keine Nullstelle, und eine Parabel hat immer genau einen Scheitel.</p></div></details>
+</li>
+
+<li class="gkh"><b>FA 4 +</b><span>Zusatz aus dem Unterricht: Umkehraufgabe und Regression</span></li>
+<li class="task" id="fa4u" data-gk="FA 4" data-f="Umkehraufgabe" data-title="Funktion aus Bedingungen">
+<div class="q"><p>Der Graph einer Polynomfunktion 3. Grades $f$ mit $f(x)=a x^3+b x^2+c x+d$ schneidet die $y$-Achse im Punkt $(0\,|\,2)$ und hat dort die Steigung $-3$. Im Punkt $T=(2\,|\,-2)$ hat er einen Tiefpunkt.</p>
+<p class="as">Ermitteln Sie die Koeffizienten $a$, $b$, $c$ und $d$.</p></div>
+<div class="in"><label>$a=$ <input type="text" data-a="0.25"></label><label>$b=$ <input type="text" data-a="0"></label><label>$c=$ <input type="text" data-a="-3"></label><label>$d=$ <input type="text" data-a="2"></label></div>
 <details class="hint"><summary>Ansatz</summary><div><p>Vier Informationen, vier Gleichungen: $f(0)=2$, $f'(0)=-3$, $f(2)=-2$ und (weil Tiefpunkt) $f'(2)=0$. Mit $f'(x)=3ax^2+2bx+c$.</p></div></details>
 <details class="cp"><summary>Lösungsweg ClassPad</summary><div>
 <ol><li><code>Main</code>: <code>Define f(x)=a×x^3+b×x^2+c×x+d</code> – Buchstaben von der Tastatur <code>Var</code> nehmen und <code>×</code> dazwischen tippen; über <code>abc</code> getippt liest der Rechner <code>ax</code> als <b>einen</b> Namen.</li>
@@ -371,11 +646,11 @@ body.notoc main{margin:0 auto!important}
 <p class="res"><b>Ergebnis:</b> $f(x)=0{,}25x^3-3x+2$. Von Hand: $d=2$, $c=-3$; dann $8a+4b=2$ und $12a+4b=3$, also $a=0{,}25$, $b=0$.</p></div></details>
 </li>
 
-<li class="task" data-k="FA4" data-t="Regression">
+<li class="task" id="fa4r" data-gk="FA 4" data-f="Regression" data-title="Bremsweg-Messung">
 <div class="q"><p>Bei einem Test wurden folgende Bremswege gemessen:</p>
 <div class="tw"><table class="tb" style="width:auto"><tr><th>Geschwindigkeit $v$ in km/h</th><td>30</td><td>50</td><td>70</td><td>100</td></tr><tr><th>Bremsweg $s$ in m</th><td>6</td><td>15</td><td>28</td><td>55</td></tr></table></div>
-<p>Ermittle mit quadratischer Regression eine Funktion $s(v)=a\cdot v^2+b\cdot v+c$ und berechne damit den Bremsweg bei 80 km/h.</p></div>
-<p class="in"><label>$a=$ <input type="text" data-a="0.005" data-tol="0.0002"></label><label>$b=$ <input type="text" data-a="0.05" data-tol="0.002"></label><label>$s(80)=$ <input type="text" data-a="36" data-tol="0.2"> m</label></p>
+<p class="as">Ermitteln Sie mit quadratischer Regression eine Funktion $s$ mit $s(v)=a\cdot v^2+b\cdot v+c$ und berechnen Sie damit den Bremsweg bei 80 km/h.</p></div>
+<div class="in"><label>$a=$ <input type="text" data-a="0.005" data-tol="0.0002"></label><label>$b=$ <input type="text" data-a="0.05" data-tol="0.002"></label><label>$s(80)=$ <input type="text" data-a="36" data-tol="0.2"> m</label></div>
 <details class="hint"><summary>Ansatz</summary><div><p>Hier wird nichts von Hand gerechnet: Tabelle in die Statistik-App eintippen, quadratische Regression wählen, $a$, $b$, $c$ ablesen und dann $v=80$ einsetzen.</p></div></details>
 <details class="cp"><summary>Lösungsweg ClassPad</summary><div>
 <ol><li><code>Statistik</code> öffnen. In <code>list1</code>: 30, 50, 70, 100 (jeweils <code>EXE</code>). In <code>list2</code>: 6, 15, 28, 55.</li>
@@ -384,6 +659,7 @@ body.notoc main{margin:0 auto!important}
 <li><code>Main</code>: <code>0.005×80^2+0.05×80</code> → 36</li></ol>
 <p class="res"><b>Ergebnis:</b> $s(v)=0{,}005v^2+0{,}05v$, Bremsweg bei 80 km/h: 36 m.</p></div></details>
 </li>
+
 </ol>
 </section>
 
@@ -395,6 +671,7 @@ body.notoc main{margin:0 auto!important}
 <div class="fm">$$N(t)=N_0\cdot a^{t}\qquad\text{oder}\qquad N(t)=N_0\cdot e^{\lambda\cdot t}\qquad\text{mit}\quad a=e^{\lambda},\ \ \lambda=\ln(a)$$</div>
 <ul>
 <li>$N_0$ = Startwert (Wert bei $t=0$).</li>
+<li>Im Aufgabenpool steht meist $f(x)=a\cdot b^{x}$: Dort ist $a$ der Startwert und $b$ der Faktor. Es gilt $f(x+1)=b\cdot f(x)$.</li>
 <li>$a$ = <b>Änderungsfaktor</b> pro Zeiteinheit: In jedem Schritt wird mit $a$ multipliziert.</li>
 <li><b>Wachstum:</b> $a&gt;1$ bzw. $\lambda&gt;0$. &nbsp; <b>Zerfall/Abnahme:</b> $0&lt;a&lt;1$ bzw. $\lambda&lt;0$.</li>
 </ul>
@@ -417,10 +694,33 @@ body.notoc main{margin:0 auto!important}
 </div>
 
 <ol class="tasks">
-<li class="task" data-k="FA5" data-t="Kontext · Zahlen">
+<li class="gkh"><b>FA 5.1</b><span>Exponentielle Zusammenhänge erkennen</span></li>
+<li class="task" id="fa51a" data-gk="FA 5.1" data-f="Lückentext" data-title="Zwei Städte">
+<div class="q"><p>Stadt A wächst jedes Jahr um 300 Einwohner, Stadt B jedes Jahr um 2 %.</p>
+<p class="as">Ergänzen Sie die Textlücken so, dass eine richtige Aussage entsteht.</p></div>
+<div class="in">Die Einwohnerzahl von A wird durch eine <select data-a="lineare"><option></option><option>exponentielle</option><option>lineare</option><option>quadratische</option></select> Funktion beschrieben; bei B ist <select data-a="die relative Änderung pro Jahr"><option></option><option>die absolute Änderung pro Jahr</option><option>die relative Änderung pro Jahr</option><option>die Einwohnerzahl</option></select> konstant.</div>
+<details class="hint"><summary>Ansatz</summary><div><p>Gleicher <i>Betrag</i> pro Jahr oder gleicher <i>Prozentsatz</i> pro Jahr? „Relativ“ bedeutet: im Verhältnis zum aktuellen Wert, also in Prozent.</p></div></details>
+<details class="cp"><summary>Lösung (kein ClassPad nötig)</summary><div>
+<p class="res"><b>Ergebnis:</b> A ist <b>linear</b> ($k=300$). Bei B ist die <b>relative Änderung</b> konstant (immer 2 %) – das ist das Kennzeichen von exponentiellem Wachstum ($a=1{,}02$).</p></div></details>
+</li>
+
+<li class="task" id="fa51b" data-gk="FA 5.1" data-f="2 aus 5" data-title="Exponentielle Wertetabellen">
+<div class="q"><p>Gegeben sind fünf Wertetabellen von Funktionen.</p>
+<p class="as">Kreuzen Sie die beiden Tabellen an, die zu einer Exponentialfunktion $f$ mit $f(x)=a\cdot b^x$ gehören können.</p></div>
+<ul class="mc" data-n="2"><li data-c><table class="tb vt"><tr><th>$x$</th><td>$0$</td><td>$1$</td><td>$2$</td><td>$3$</td></tr><tr><th>$f(x)$</th><td>$3$</td><td>$6$</td><td>$12$</td><td>$24$</td></tr></table></li>
+<li><table class="tb vt"><tr><th>$x$</th><td>$0$</td><td>$1$</td><td>$2$</td><td>$3$</td></tr><tr><th>$f(x)$</th><td>$2$</td><td>$4$</td><td>$6$</td><td>$8$</td></tr></table></li>
+<li><table class="tb vt"><tr><th>$x$</th><td>$0$</td><td>$1$</td><td>$2$</td><td>$3$</td></tr><tr><th>$f(x)$</th><td>$5$</td><td>$10$</td><td>$20$</td><td>$35$</td></tr></table></li>
+<li data-c><table class="tb vt"><tr><th>$x$</th><td>$0$</td><td>$1$</td><td>$2$</td><td>$3$</td></tr><tr><th>$f(x)$</th><td>$80$</td><td>$40$</td><td>$20$</td><td>$10$</td></tr></table></li>
+<li><table class="tb vt"><tr><th>$x$</th><td>$0$</td><td>$1$</td><td>$2$</td><td>$3$</td></tr><tr><th>$f(x)$</th><td>$1$</td><td>$4$</td><td>$9$</td><td>$16$</td></tr></table></li></ul>
+<details class="hint"><summary>Ansatz</summary><div><p>Exponentiell heißt: gleiche Schritte bei $x$, immer derselbe <b>Faktor</b> bei $f(x)$. Teile jeden Wert durch den vorigen – kommt immer dasselbe heraus?</p></div></details>
+<details class="cp"><summary>Lösung</summary><div><p class="res"><b>Richtig sind 1 und 4.</b> Tabelle 1: immer $\cdot2$. Tabelle 4: immer $\cdot0{,}5$ (exponentielle Abnahme). Tabelle 2 ist linear, Tabelle 3 hat am Ende den Faktor $1{,}75$, Tabelle 5 sind Quadratzahlen.</p></div></details>
+</li>
+
+<li class="gkh"><b>FA 5.2</b><span>Werte ermitteln und im Kontext deuten</span></li>
+<li class="task" id="fa52a" data-gk="FA 5.2" data-f="halboffen" data-title="Sparbuch">
 <div class="q"><p>Ein Kapital von 5 000 € wird mit 2,5 % pro Jahr verzinst (Zinseszins).</p>
-<p>a) Berechne das Kapital nach 8 Jahren. &nbsp; b) Nach wie vielen Jahren hat sich das Kapital verdoppelt?</p></div>
-<p class="in"><label>a) <input type="text" data-a="6092.01" data-tol="0.6"> €</label><label>b) <input type="text" data-a="28.07" data-tol="0.06"> Jahre</label></p>
+<p class="as">a) Berechnen Sie das Kapital nach 8 Jahren. b) Berechnen Sie, nach wie vielen Jahren sich das Kapital verdoppelt hat.</p></div>
+<div class="in"><label>a) <input type="text" data-a="6092.01" data-tol="0.6"> €</label><label>b) <input type="text" data-a="28.07" data-tol="0.06"> Jahre</label></div>
 <details class="hint"><summary>Ansatz</summary><div><p>$K(t)=5000\cdot 1{,}025^{t}$. Für b) reicht die Gleichung $1{,}025^{t}=2$ – der Startwert kürzt sich weg.</p></div></details>
 <details class="cp"><summary>Lösungsweg ClassPad</summary><div>
 <ol><li><code>Main</code>: <code>5000×1.025^8</code> → 6092,01…</li>
@@ -428,35 +728,10 @@ body.notoc main{margin:0 auto!important}
 <p class="res"><b>Ergebnis:</b> a) ≈ 6 092,01 € &nbsp; b) $T=\frac{\ln 2}{\ln 1{,}025}\approx 28{,}07$ Jahre.</p></div></details>
 </li>
 
-<li class="task" data-k="FA5" data-t="Kontext · Zahlen">
-<div class="q"><p>Das radioaktive Isotop Iod-131 hat eine Halbwertszeit von 8 Tagen. Der Zerfall wird durch $N(t)=N_0\cdot e^{-\lambda\cdot t}$ beschrieben ($t$ in Tagen, $\lambda&gt;0$).</p>
-<p>a) Berechne $\lambda$ (vier Dezimalstellen). &nbsp; b) Wie viel Prozent der Anfangsmenge sind nach 20 Tagen noch vorhanden?</p></div>
-<p class="in"><label>a) $\lambda\approx$ <input type="text" data-a="0.0866" data-tol="0.0002"></label><label>b) <input type="text" data-a="17.68" data-tol="0.06"> %</label></p>
-<details class="hint"><summary>Ansatz</summary><div><p>Halbwertszeit 8 Tage heißt: $e^{-\lambda\cdot 8}=0{,}5$. Daraus $\lambda$. Für b) $e^{-\lambda\cdot 20}$ ausrechnen – das ist der Anteil, mal 100 ergibt Prozent. (Oder direkt: 20 Tage sind 2,5 Halbwertszeiten, also $0{,}5^{2{,}5}$.)</p></div></details>
-<details class="cp"><summary>Lösungsweg ClassPad</summary><div>
-<ol><li><code>Main</code>: <code>solve(e^(-x×8)=0.5,x)</code> → $x\approx 0{,}0866$ &nbsp;(<code>e^</code> von der Tastatur <code>Math1</code> nehmen, nicht den Buchstaben e)</li>
-<li><code>e^(-0.0866×20)</code> → 0,1769… &nbsp;oder genauer <code>0.5^(20/8)</code> → 0,17678</li></ol>
-<p class="res"><b>Ergebnis:</b> a) $\lambda=\frac{\ln 2}{8}\approx 0{,}0866$ pro Tag &nbsp; b) ≈ 17,68 %.</p></div></details>
-</li>
-
-<li class="task" data-k="FA5" data-t="2 aus 5">
-<div class="q"><p>Die Menge eines Wirkstoffs im Blut wird durch $N(t)=200\cdot 0{,}85^{t}$ beschrieben ($t$ in Stunden, $N(t)$ in mg). Kreuze die beiden zutreffenden Aussagen an.</p></div>
-<ul class="mc">
-<li data-c>Pro Stunde nimmt die Wirkstoffmenge um 15 % ab.</li>
-<li>Pro Stunde nimmt die Wirkstoffmenge um 85 % ab.</li>
-<li data-c>Zu Beginn sind 200 mg Wirkstoff im Blut.</li>
-<li>Pro Stunde nimmt die Wirkstoffmenge um 30 mg ab.</li>
-<li>Bei einer Anfangsmenge von 400 mg wäre die Halbwertszeit doppelt so lang.</li>
-</ul>
-<details class="hint"><summary>Ansatz</summary><div><p>$a=0{,}85$ heißt: Nach jeder Stunde sind noch 85 % <i>da</i>. Wie viel ist also weg? Und: Nimmt bei exponentieller Abnahme immer derselbe Betrag ab?</p></div></details>
-<details class="cp"><summary>Lösung (kein ClassPad nötig)</summary><div>
-<p class="res"><b>Richtig sind 1 und 3.</b> 85 % bleiben, 15 % gehen weg. 30 mg stimmt nur in der ersten Stunde ($200\to170$), danach sind es weniger. Die Halbwertszeit hängt nur von $a$ ab, nicht vom Startwert.</p></div></details>
-</li>
-
-<li class="task" data-k="FA5" data-t="Kontext · Zahlen">
+<li class="task" id="fa52b" data-gk="FA 5.2" data-f="halboffen" data-title="Bakterienkultur">
 <div class="q"><p>Eine Bakterienkultur wächst exponentiell: $N(t)=N_0\cdot a^{t}$ ($t$ in Stunden). Zu Beginn sind es 500 Bakterien, nach 3 Stunden 1 350.</p>
-<p>a) Berechne $a$ (zwei Dezimalstellen). &nbsp; b) Nach wie vielen Stunden sind es 10 000 Bakterien?</p></div>
-<p class="in"><label>a) $a\approx$ <input type="text" data-a="1.39" data-tol="0.006"></label><label>b) $t\approx$ <input type="text" data-a="9.05" data-tol="0.08"> h</label></p>
+<p class="as">a) Berechnen Sie $a$ (zwei Dezimalstellen). b) Berechnen Sie, nach wie vielen Stunden es 10 000 Bakterien sind.</p></div>
+<div class="in"><label>a) $a\approx$ <input type="text" data-a="1.39" data-tol="0.006"></label><label>b) $t\approx$ <input type="text" data-a="9.05" data-tol="0.08"> h</label></div>
 <details class="hint"><summary>Ansatz</summary><div><p>$N_0=500$. Einsetzen des zweiten Punktes: $500\cdot a^{3}=1350$ → $a$. Danach $500\cdot a^{t}=10\,000$ nach $t$ lösen (mit dem ungerundeten $a$ weiterrechnen).</p></div></details>
 <details class="cp"><summary>Lösungsweg ClassPad</summary><div>
 <ol><li><code>Main</code>: <code>solve(500×a^3=1350,a)</code> → $a\approx 1{,}3925$ &nbsp;(das <code>a</code> von der Tastatur <code>Var</code>)</li>
@@ -464,13 +739,80 @@ body.notoc main{margin:0 auto!important}
 <p class="res"><b>Ergebnis:</b> a) $a=\sqrt[3]{2{,}7}\approx 1{,}39$ (also +39 % pro Stunde) &nbsp; b) $t\approx 9{,}05$ Stunden.</p></div></details>
 </li>
 
-<li class="task" data-k="FA5" data-t="Lückentext">
-<div class="q"><p>Stadt A wächst jedes Jahr um 300 Einwohner, Stadt B jedes Jahr um 2 %. Ergänze so, dass eine richtige Aussage entsteht.</p></div>
-<p class="in">Die Einwohnerzahl von A wird durch eine <select data-a="lineare"><option></option><option>exponentielle</option><option>lineare</option><option>quadratische</option></select> Funktion beschrieben; bei B ist <select data-a="die relative Änderung pro Jahr"><option></option><option>die absolute Änderung pro Jahr</option><option>die relative Änderung pro Jahr</option><option>die Einwohnerzahl</option></select> konstant.</p>
-<details class="hint"><summary>Ansatz</summary><div><p>Gleicher <i>Betrag</i> pro Jahr oder gleicher <i>Prozentsatz</i> pro Jahr? „Relativ“ bedeutet: im Verhältnis zum aktuellen Wert, also in Prozent.</p></div></details>
+<li class="gkh"><b>FA 5.3</b><span>Wirkung der Parameter kennen und deuten</span></li>
+<li class="task" id="fa53a" data-gk="FA 5.3" data-f="2 aus 5" data-title="Wirkstoff im Blut">
+<div class="q"><p>Die Menge eines Wirkstoffs im Blut wird durch $N(t)=200\cdot0{,}85^{t}$ beschrieben ($t$ in Stunden, $N(t)$ in mg).</p>
+<p class="as">Kreuzen Sie die beiden zutreffenden Aussagen an.</p></div>
+<ul class="mc" data-n="2"><li data-c>Pro Stunde nimmt die Wirkstoffmenge um 15 % ab.</li>
+<li>Pro Stunde nimmt die Wirkstoffmenge um 85 % ab.</li>
+<li data-c>Zu Beginn sind 200 mg Wirkstoff im Blut.</li>
+<li>Pro Stunde nimmt die Wirkstoffmenge um 30 mg ab.</li>
+<li>Bei einer Anfangsmenge von 400 mg wäre die Halbwertszeit doppelt so lang.</li></ul>
+<details class="hint"><summary>Ansatz</summary><div><p>$a=0{,}85$ heißt: Nach jeder Stunde sind noch 85 % <i>da</i>. Wie viel ist also weg? Und: Nimmt bei exponentieller Abnahme immer derselbe Betrag ab?</p></div></details>
 <details class="cp"><summary>Lösung (kein ClassPad nötig)</summary><div>
-<p class="res"><b>Ergebnis:</b> A ist <b>linear</b> ($k=300$). Bei B ist die <b>relative Änderung</b> konstant (immer 2 %) – das ist das Kennzeichen von exponentiellem Wachstum ($a=1{,}02$).</p></div></details>
+<p class="res"><b>Richtig sind 1 und 3.</b> 85 % bleiben, 15 % gehen weg. 30 mg stimmt nur in der ersten Stunde ($200\to170$), danach sind es weniger. Die Halbwertszeit hängt nur von $a$ ab, nicht vom Startwert.</p></div></details>
 </li>
+
+<li class="task" id="fa53b" data-gk="FA 5.3" data-f="Zuordnung" data-title="Graphen von Exponentialfunktionen">
+<div class="q"><p>Gegeben sind vier Funktionsgleichungen und sechs Graphen von Exponentialfunktionen.</p>
+<p class="as">Ordnen Sie den vier Funktionsgleichungen jeweils den passenden Graphen (aus A bis F) zu.</p></div>
+<div class="zu gr"><ul class="zl"><li data-a="E"><span>$f(x)=2\cdot1{,}5^{x}$</span></li><li data-a="A"><span>$f(x)=4\cdot0{,}5^{x}$</span></li><li data-a="C"><span>$f(x)=2^{x}$</span></li><li data-a="F"><span>$f(x)=2\cdot0{,}5^{x}$</span></li></ul><ol class="zr"><li><figure class="plot mini" data-r="-3,3,-1,6.5" data-yl="f(x)" data-f="4*0.5**x"></figure></li><li><figure class="plot mini" data-r="-3,3,-1,6.5" data-yl="f(x)" data-f="4*1.2**x"></figure></li><li><figure class="plot mini" data-r="-3,3,-1,6.5" data-yl="f(x)" data-f="2**x"></figure></li><li><figure class="plot mini" data-r="-3,3,-1,6.5" data-yl="f(x)" data-f="0.75**x"></figure></li><li><figure class="plot mini" data-r="-3,3,-1,6.5" data-yl="f(x)" data-f="2*1.5**x"></figure></li><li><figure class="plot mini" data-r="-3,3,-1,6.5" data-yl="f(x)" data-f="2*0.5**x"></figure></li></ol></div>
+<details class="hint"><summary>Ansatz</summary><div><p>Zwei Dinge anschauen: Wo schneidet der Graph die $y$-Achse? Das ist $a$, denn $b^0=1$. Und: Steigt er ($b&gt;1$) oder fällt er ($b&lt;1$)?</p></div></details>
+<details class="cp"><summary>Lösung</summary><div><p class="res"><b>Ergebnis: E, A, C, F.</b> E: Start bei 2, steigend. A: Start bei 4, fallend. C: Start bei 1, steigend. F: Start bei 2, fallend.</p></div></details>
+</li>
+
+<li class="task" id="fa53c" data-gk="FA 5.3" data-f="halboffen" data-title="Vom λ zum Prozentsatz">
+<div class="q"><p>Eine Größe nimmt exponentiell ab: $N(t)=N_0\cdot e^{-0{,}223\cdot t}$ ($t$ in Jahren). Dieselbe Funktion kann als $N(t)=N_0\cdot b^{t}$ geschrieben werden.</p>
+<p class="as">Berechnen Sie $b$ (zwei Dezimalstellen) und geben Sie an, um wie viel Prozent die Größe pro Jahr abnimmt.</p></div>
+<div class="in"><label>$b\approx$ <input type="text" data-a="0.8" data-tol="0.006"></label><label>Abnahme pro Jahr ≈ <input type="text" data-a="20" data-tol="0.2"> %</label></div>
+<details class="hint"><summary>Ansatz</summary><div><p>$e^{-0{,}223\cdot t}=\left(e^{-0{,}223}\right)^{t}$, also ist $b=e^{-0{,}223}$. Der Prozentsatz der Abnahme ist dann $1-b$.</p></div></details>
+<details class="cp"><summary>Lösungsweg ClassPad</summary><div><ol><li><code>Main</code>: <code>e^(-0.223)</code> → 0,8001… (<code>e^</code> von der Tastatur <code>Math1</code>; Ergebnis in eine Dezimalzahl umwandeln)</li></ol>
+<p class="res"><b>Ergebnis:</b> $b=e^{-0{,}223}\approx0{,}80$. Pro Jahr bleiben 80 %, die Größe nimmt also um etwa 20 % ab. Achtung: $\lambda=-0{,}223$ ist <b>nicht</b> der Prozentsatz.</p></div></details>
+</li>
+
+<li class="gkh"><b>FA 5.4</b><span>Charakteristische Eigenschaft f(x+1) = b · f(x)</span></li>
+<li class="task" id="fa54a" data-gk="FA 5.4" data-f="halboffen" data-title="Immer derselbe Faktor">
+<div class="q"><p>Für eine Exponentialfunktion $f$ gilt für alle $x$: $f(x+1)=1{,}2\cdot f(x)$.</p>
+<p class="as">Geben Sie an, um wie viel Prozent $f(x)$ zunimmt, wenn $x$ um 1 erhöht wird, und mit welchem Faktor $f(x)$ multipliziert wird, wenn $x$ um 2 erhöht wird.</p></div>
+<div class="in"><label>Zunahme: <input type="text" data-a="20"> %</label><label>$f(x+2)=$ <input type="text" data-a="1.44"> $\cdot f(x)$</label></div>
+<details class="hint"><summary>Ansatz</summary><div><p>Faktor 1,2 heißt: Der neue Wert ist 120 % des alten. Zwei Schritte bedeuten: zweimal mit 1,2 multiplizieren.</p></div></details>
+<details class="cp"><summary>Lösung</summary><div><p class="res"><b>Ergebnis:</b> 20 % und $1{,}2\cdot1{,}2=1{,}44$ (also +44 %, nicht +40 %).</p></div></details>
+</li>
+
+<li class="gkh"><b>FA 5.5</b><span>Halbwertszeit und Verdoppelungszeit</span></li>
+<li class="task" id="fa55a" data-gk="FA 5.5" data-f="halboffen" data-title="Iod-131">
+<div class="q"><p>Das radioaktive Isotop Iod-131 hat eine Halbwertszeit von 8 Tagen. Der Zerfall wird durch $N(t)=N_0\cdot e^{-\lambda\cdot t}$ beschrieben ($t$ in Tagen, $\lambda&gt;0$).</p>
+<p class="as">a) Berechnen Sie $\lambda$ (vier Dezimalstellen). b) Berechnen Sie, wie viel Prozent der Anfangsmenge nach 20 Tagen noch vorhanden sind.</p></div>
+<div class="in"><label>a) $\lambda\approx$ <input type="text" data-a="0.0866" data-tol="0.0002"></label><label>b) <input type="text" data-a="17.68" data-tol="0.06"> %</label></div>
+<details class="hint"><summary>Ansatz</summary><div><p>Halbwertszeit 8 Tage heißt: $e^{-\lambda\cdot 8}=0{,}5$. Daraus $\lambda$. Für b) $e^{-\lambda\cdot 20}$ ausrechnen – das ist der Anteil, mal 100 ergibt Prozent. (Oder direkt: 20 Tage sind 2,5 Halbwertszeiten, also $0{,}5^{2{,}5}$.)</p></div></details>
+<details class="cp"><summary>Lösungsweg ClassPad</summary><div>
+<ol><li><code>Main</code>: <code>solve(e^(-x×8)=0.5,x)</code> → $x\approx 0{,}0866$ &nbsp;(<code>e^</code> von der Tastatur <code>Math1</code> nehmen, nicht den Buchstaben e)</li>
+<li><code>e^(-0.0866×20)</code> → 0,1769… &nbsp;oder genauer <code>0.5^(20/8)</code> → 0,17678</li></ol>
+<p class="res"><b>Ergebnis:</b> a) $\lambda=\frac{\ln 2}{8}\approx 0{,}0866$ pro Tag &nbsp; b) ≈ 17,68 %.</p></div></details>
+</li>
+
+<li class="task" id="fa55b" data-gk="FA 5.5" data-f="halboffen" data-title="Halbwertszeit ablesen">
+<div class="q"><p>Die Abbildung zeigt, wie die Menge $N$ eines Medikaments im Körper (in mg) mit der Zeit $t$ (in h) exponentiell abnimmt.</p>
+<figure class="plot" data-r="0,10,0,5" data-h="290" data-ym="20" data-xl="t in h" data-yl="N(t) in mg" data-f="4*0.5**(x/3)" data-lab="1.3,3.45,N"></figure>
+<p class="as">Geben Sie die Halbwertszeit an und ermitteln Sie, nach wie vielen Stunden nur mehr 12,5 % der Anfangsmenge vorhanden sind.</p></div>
+<div class="in"><label>Halbwertszeit: <input type="text" data-a="3"> h</label><label>12,5 % nach <input type="text" data-a="9"> h</label></div>
+<details class="hint"><summary>Ansatz</summary><div><p>Startwert bei $t=0$ ablesen, dann schauen, wann der Graph auf die Hälfte gefallen ist. $12{,}5\,\%=\frac12\cdot\frac12\cdot\frac12$ – wie viele Halbwertszeiten sind das?</p></div></details>
+<details class="cp"><summary>Lösung</summary><div><p class="res"><b>Ergebnis:</b> Start 80 mg, bei $t=3$ sind es 40 mg, also Halbwertszeit 3 h. $12{,}5\,\%$ sind drei Halbierungen ($80\to40\to20\to10$), also $3\cdot3=9$ h.</p></div></details>
+</li>
+
+<li class="gkh"><b>FA 5.6</b><span>Angemessenheit eines exponentiellen Modells bewerten</span></li>
+<li class="task" id="fa56a" data-gk="FA 5.6" data-f="2 aus 5" data-title="Passt ein exponentielles Modell?">
+<div class="q"><p>Fünf Vorgänge sollen durch eine Funktion beschrieben werden.</p>
+<p class="as">Kreuzen Sie die beiden Vorgänge an, die sich sinnvoll durch eine Exponentialfunktion modellieren lassen.</p></div>
+<ul class="mc" data-n="2"><li data-c>Die Masse einer radioaktiven Substanz nimmt pro Tag um 8 % ab.</li>
+<li>Ein Guthaben wächst jedes Jahr um 150 €.</li>
+<li>Ein Auto verliert jedes Jahr 2 000 € an Wert.</li>
+<li data-c>Die Anzahl der Bakterien verdreifacht sich alle vier Stunden.</li>
+<li>Der Umfang eines Kreises wächst mit dem Radius.</li></ul>
+<details class="hint"><summary>Ansatz</summary><div><p>Exponentiell passt, wenn sich die Größe in gleichen Zeitabständen immer um denselben <b>Prozentsatz</b> bzw. Faktor ändert – nicht um denselben Betrag.</p></div></details>
+<details class="cp"><summary>Lösung</summary><div><p class="res"><b>Richtig sind 1 und 4.</b> „Um 8 % pro Tag“ und „verdreifacht sich“ sind feste Faktoren. Fixe Beträge pro Jahr (150 €, 2 000 €) und der Kreisumfang $u=2\pi r$ sind linear.</p></div></details>
+</li>
+
 </ol>
 </section>
 
@@ -484,6 +826,7 @@ body.notoc main{margin:0 auto!important}
 <li><b>$a$ (Amplitude)</b> streckt in $y$-Richtung: Die Werte liegen zwischen $-a$ und $a$. Das ist die „Höhe der Welle“.</li>
 <li><b>$b$</b> staucht in $x$-Richtung: Es passen $b$ ganze Wellen in die Länge $2\pi$. <b>Größeres $b$ → kürzere Periode.</b></li>
 <li><b>Periode $p$</b> = Länge einer ganzen Welle (bis sich alles wiederholt).</li>
+<li>Ableitungen: $[\sin(x)]'=\cos(x)$ und $[\cos(x)]'=-\sin(x)$.</li>
 <li>$\sin(x)$ startet bei $0$ und geht nach oben; $\cos(x)$ startet beim Maximum $1$. Es gilt $\cos(x)=\sin\!\left(x+\frac{\pi}{2}\right)$ – der Kosinus ist ein um $\frac{\pi}{2}$ nach links verschobener Sinus.</li>
 </ul>
 <div class="tw"><table class="tb" style="width:auto">
@@ -500,10 +843,12 @@ body.notoc main{margin:0 auto!important}
 </div>
 
 <ol class="tasks">
-<li class="task" data-k="FA6" data-t="Graph ablesen">
-<div class="q"><p>Die Abbildung zeigt den Graphen einer Funktion $f$ mit $f(x)=a\cdot\sin(b\cdot x)$ mit $a,b&gt;0$. Lies $a$ und $b$ ab.</p>
-<figure class="plot" id="p3"></figure></div>
-<p class="in"><label>$a=$ <input type="text" data-a="3"></label><label>$b=$ <input type="text" data-a="2"></label></p>
+<li class="gkh"><b>FA 6.1</b><span>Sinusfunktionen erkennen, Darstellung wechseln</span></li>
+<li class="task" id="fa61a" data-gk="FA 6.1" data-f="halboffen" data-title="a und b aus dem Graphen">
+<div class="q"><p>Die Abbildung zeigt den Graphen einer Funktion $f$ mit $f(x)=a\cdot\sin(b\cdot x)$ mit $a,b&gt;0$.</p>
+<figure class="plot" data-r="-0.5,6.9,-4,4" data-h="270" data-xt="pi" data-f="3*sin(2*x)" data-lab="1.25,2.3,f"></figure>
+<p class="as">Geben Sie $a$ und $b$ an.</p></div>
+<div class="in"><label>$a=$ <input type="text" data-a="3"></label><label>$b=$ <input type="text" data-a="2"></label></div>
 <details class="hint"><summary>Ansatz</summary><div><p>$a$: Wie hoch geht die Welle? &nbsp; $b$: Wie lang ist eine ganze Welle (Periode $p$)? Dann $b=\frac{2\pi}{p}$. Oder zähle: Wie viele ganze Wellen passen zwischen $0$ und $2\pi$?</p></div></details>
 <details class="cp"><summary>Lösungsweg ClassPad</summary><div>
 <p>Hier liest du ab. Zur Kontrolle zeichnen:</p>
@@ -513,24 +858,43 @@ body.notoc main{margin:0 auto!important}
 <p class="res"><b>Ergebnis:</b> höchster Wert 3, also $a=3$. Eine Welle ist $\pi$ lang, also $b=\frac{2\pi}{\pi}=2$ (zwei Wellen bis $2\pi$).</p></div></details>
 </li>
 
-<li class="task" data-k="FA6" data-t="Zahlen">
-<div class="q"><p>Gegeben ist $f(x)=1{,}5\cdot\sin(0{,}5\cdot x)$. Gib den größten Funktionswert und die (kleinste) Periode von $f$ an (Periode auf zwei Dezimalstellen).</p></div>
-<p class="in"><label>größter Wert <input type="text" data-a="1.5"></label><label>Periode $p\approx$ <input type="text" data-a="12.57" data-tol="0.011"></label></p>
+<li class="task" id="fa61b" data-gk="FA 6.1" data-f="Zuordnung" data-title="Gleichung und Graph">
+<div class="q"><p>Gegeben sind vier Funktionsgleichungen und sechs Graphen.</p>
+<p class="as">Ordnen Sie den vier Funktionsgleichungen jeweils den passenden Graphen (aus A bis F) zu.</p></div>
+<div class="zu gr"><ul class="zl"><li data-a="D"><span>$f(x)=2\cdot\sin(x)$</span></li><li data-a="A"><span>$f(x)=\sin(2\cdot x)$</span></li><li data-a="F"><span>$f(x)=\sin(0{,}5\cdot x)$</span></li><li data-a="B"><span>$f(x)=\cos(x)$</span></li></ul><ol class="zr"><li><figure class="plot mini" data-r="-0.4,6.9,-2.6,2.6" data-yl="f(x)" data-xt="pi1" data-f="sin(2*x)"></figure></li><li><figure class="plot mini" data-r="-0.4,6.9,-2.6,2.6" data-yl="f(x)" data-xt="pi1" data-f="cos(x)"></figure></li><li><figure class="plot mini" data-r="-0.4,6.9,-2.6,2.6" data-yl="f(x)" data-xt="pi1" data-f="sin(x)"></figure></li><li><figure class="plot mini" data-r="-0.4,6.9,-2.6,2.6" data-yl="f(x)" data-xt="pi1" data-f="2*sin(x)"></figure></li><li><figure class="plot mini" data-r="-0.4,6.9,-2.6,2.6" data-yl="f(x)" data-xt="pi1" data-f="2*sin(2*x)"></figure></li><li><figure class="plot mini" data-r="-0.4,6.9,-2.6,2.6" data-yl="f(x)" data-xt="pi1" data-f="sin(0.5*x)"></figure></li></ol></div>
+<details class="hint"><summary>Ansatz</summary><div><p>Zuerst die Höhe: 1 oder 2? Dann zählen, wie viele ganze Wellen zwischen 0 und $2\pi$ liegen – das ist $b$. Der Kosinus beginnt bei $x=0$ oben, der Sinus bei 0.</p></div></details>
+<details class="cp"><summary>Lösung</summary><div><p class="res"><b>Ergebnis: D, A, F, B.</b> D: Höhe 2, eine Welle. A: Höhe 1, zwei Wellen. F: Höhe 1, nur eine halbe Welle bis $2\pi$. B: beginnt bei 1.</p></div></details>
+</li>
+
+<li class="gkh"><b>FA 6.2</b><span>Werte ermitteln und im Kontext deuten</span></li>
+<li class="task" id="fa62a" data-gk="FA 6.2" data-f="halboffen" data-title="Funktionswert und Nullstelle">
+<div class="q"><p>Gegeben ist die Funktion $f$ mit $f(x)=4\cdot\sin(0{,}5\cdot x)$.</p>
+<p class="as">Berechnen Sie $f(\pi)$ und geben Sie die kleinste positive Nullstelle von $f$ an (zwei Dezimalstellen).</p></div>
+<div class="in"><label>$f(\pi)=$ <input type="text" data-a="4"></label><label>Nullstelle $x\approx$ <input type="text" data-a="6.28" data-tol="0.011"></label></div>
+<details class="hint"><summary>Ansatz</summary><div><p>$f(\pi)=4\cdot\sin\!\left(\frac{\pi}{2}\right)$. Der Sinus ist null, wenn sein Argument $0,\pi,2\pi,\dots$ ist – also $0{,}5\cdot x=\pi$ lösen.</p></div></details>
+<details class="cp"><summary>Lösungsweg ClassPad</summary><div><ol><li>Statusleiste: <code>2π</code> (Bogenmaß).</li><li><code>Main</code>: <code>4sin(0.5π)</code> → 4</li><li><code>solve(0.5x=π,x)</code> → $x=2\pi$, als Dezimalzahl 6,283…</li></ol>
+<p class="res"><b>Ergebnis:</b> $f(\pi)=4\cdot1=4$; kleinste positive Nullstelle $x=2\pi\approx6{,}28$.</p></div></details>
+</li>
+
+<li class="gkh"><b>FA 6.3</b><span>Wirkung von a und b kennen und deuten</span></li>
+<li class="task" id="fa63a" data-gk="FA 6.3" data-f="halboffen" data-title="Amplitude und Periode">
+<div class="q"><p>Gegeben ist die Funktion $f$ mit $f(x)=1{,}5\cdot\sin(0{,}5\cdot x)$.</p>
+<p class="as">Geben Sie den größten Funktionswert und die (kleinste) Periode von $f$ an (Periode auf zwei Dezimalstellen).</p></div>
+<div class="in"><label>größter Wert <input type="text" data-a="1.5"></label><label>Periode $p\approx$ <input type="text" data-a="12.57" data-tol="0.011"></label></div>
 <details class="hint"><summary>Ansatz</summary><div><p>Der Sinus selbst liegt zwischen $-1$ und $1$; mal $1{,}5$ ergibt den größten Wert. Periode: $p=\frac{2\pi}{b}$ mit $b=0{,}5$.</p></div></details>
 <details class="cp"><summary>Lösungsweg ClassPad</summary><div>
 <ol><li><code>Main</code>: <code>2π/0.5</code> → $4\pi$; auf Dezimal umstellen → 12,566… &nbsp;(<code>π</code> liegt auf der Tastatur <code>Math1</code>)</li></ol>
 <p class="res"><b>Ergebnis:</b> größter Wert $1{,}5$; Periode $p=4\pi\approx 12{,}57$.</p></div></details>
 </li>
 
-<li class="task" data-k="FA6" data-t="2 aus 5">
-<div class="q"><p>Verglichen werden $f(x)=\sin(x)$ und $g(x)=2\cdot\sin(3x)$. Kreuze die beiden zutreffenden Aussagen an.</p></div>
-<ul class="mc">
-<li data-c>Die Amplitude von $g$ ist doppelt so groß wie die von $f$.</li>
+<li class="task" id="fa63b" data-gk="FA 6.3" data-f="2 aus 5" data-title="Zwei Sinusfunktionen vergleichen">
+<div class="q"><p>Verglichen werden die Funktionen $f$ und $g$ mit $f(x)=\sin(x)$ und $g(x)=2\cdot\sin(3x)$.</p>
+<p class="as">Kreuzen Sie die beiden zutreffenden Aussagen an.</p></div>
+<ul class="mc" data-n="2"><li data-c>Die Amplitude von $g$ ist doppelt so groß wie die von $f$.</li>
 <li>Die Periode von $g$ ist dreimal so lang wie die von $f$.</li>
 <li data-c>Die Periode von $g$ ist $\frac{2\pi}{3}$.</li>
 <li>Es gilt $g(0)=2$.</li>
-<li>Der größte Funktionswert von $g$ ist 3.</li>
-</ul>
+<li>Der größte Funktionswert von $g$ ist 3.</li></ul>
 <details class="hint"><summary>Ansatz</summary><div><p>Die Zahl <i>vor</i> dem Sinus ist die Höhe, die Zahl <i>im</i> Sinus bestimmt die Periode über $p=\frac{2\pi}{b}$. Und: $\sin(0)=\,$?</p></div></details>
 <details class="cp"><summary>Lösungsweg ClassPad</summary><div>
 <ol><li>Statusleiste: <code>2π</code> (Bogenmaß). <code>Grafik &amp; Tabelle</code> → <code>y1</code>: <code>sin(x)</code>, <code>y2</code>: <code>2sin(3x)</code> → beide Kästchen anhaken → Graph-Symbol antippen.</li>
@@ -538,15 +902,57 @@ body.notoc main{margin:0 auto!important}
 <p class="res"><b>Richtig sind 1 und 3.</b> Die Periode von $g$ ist ein <b>Drittel</b> so lang; $g(0)=2\cdot\sin(0)=0$; der größte Wert ist 2.</p></div></details>
 </li>
 
-<li class="task" data-k="FA6" data-t="Kontext · Zahlen">
+<li class="gkh"><b>FA 6.4</b><span>Periodizität kennen und deuten</span></li>
+<li class="task" id="fa64a" data-gk="FA 6.4" data-f="halboffen" data-title="Netzspannung">
 <div class="q"><p>Die Netzspannung wird durch $U(t)=325\cdot\sin(100\pi\cdot t)$ beschrieben ($t$ in Sekunden, $U(t)$ in Volt).</p>
-<p>a) Gib die maximale Spannung an. &nbsp; b) Berechne die Periodendauer (Dauer einer Schwingung).</p></div>
-<p class="in"><label>a) <input type="text" data-a="325"> V</label><label>b) <input type="text" data-a="0.02" data-tol="0.0006"> s</label></p>
+<p class="as">a) Geben Sie die maximale Spannung an. b) Berechnen Sie die Periodendauer (Dauer einer Schwingung).</p></div>
+<div class="in"><label>a) <input type="text" data-a="325"> V</label><label>b) <input type="text" data-a="0.02" data-tol="0.0006"> s</label></div>
 <details class="hint"><summary>Ansatz</summary><div><p>Vergleiche mit $a\cdot\sin(b\cdot t)$: $a=325$, $b=100\pi$. Periodendauer $=\frac{2\pi}{b}$ – das $\pi$ kürzt sich.</p></div></details>
 <details class="cp"><summary>Lösungsweg ClassPad</summary><div>
 <ol><li><code>Main</code>: <code>2π/(100π)</code> → $\frac{1}{50}$ (= 0,02)</li></ol>
 <p class="res"><b>Ergebnis:</b> a) 325 V &nbsp; b) $\frac{2\pi}{100\pi}=0{,}02$ s. Das sind 50 Schwingungen pro Sekunde (50 Hz).</p></div></details>
 </li>
+
+<li class="task" id="fa64b" data-gk="FA 6.4" data-f="2 aus 5" data-title="Periodizität">
+<div class="q"><p>Gegeben sind fünf Gleichungen.</p>
+<p class="as">Kreuzen Sie die beiden Gleichungen an, die für alle $x\in\mathbb{R}$ gelten.</p></div>
+<ul class="mc" data-n="2"><li data-c>$\sin(x+2\pi)=\sin(x)$</li>
+<li>$\sin(x+\pi)=\sin(x)$</li>
+<li>$\sin(2\cdot x)=2\cdot\sin(x)$</li>
+<li data-c>$\sin(x-4\pi)=\sin(x)$</li>
+<li>$\sin\!\left(x+\frac{\pi}{2}\right)=\sin(x)$</li></ul>
+<details class="hint"><summary>Ansatz</summary><div><p>Die Sinusfunktion wiederholt sich alle $2\pi$ – und damit auch alle $4\pi$, $6\pi$, … in beide Richtungen. Eine halbe Periode weiter ist der Wert genau das Negative.</p></div></details>
+<details class="cp"><summary>Lösung</summary><div><p class="res"><b>Richtig sind 1 und 4.</b> $\sin(x+\pi)=-\sin(x)$, $\sin\!\left(x+\frac{\pi}{2}\right)=\cos(x)$, und $\sin(2x)$ hat die halbe Periode, nicht die doppelte Höhe.</p></div></details>
+</li>
+
+<li class="gkh"><b>FA 6.5</b><span>Zusammenhang von Sinus und Kosinus</span></li>
+<li class="task" id="fa65a" data-gk="FA 6.5" data-f="1 aus 6" data-title="Kosinus als verschobener Sinus">
+<div class="q"><p>Gegeben sind sechs Terme.</p>
+<p class="as">Kreuzen Sie den Term an, der für alle $x\in\mathbb{R}$ gleich $\cos(x)$ ist.</p></div>
+<ul class="mc" data-n="1"><li>$\sin\!\left(x-\frac{\pi}{2}\right)$</li>
+<li>$\sin(x+\pi)$</li>
+<li data-c>$\sin\!\left(x+\frac{\pi}{2}\right)$</li>
+<li>$-\sin(x)$</li>
+<li>$\sin(x)+\frac{\pi}{2}$</li>
+<li>$\sin(2\cdot x)$</li></ul>
+<details class="hint"><summary>Ansatz</summary><div><p>Mach die Probe bei $x=0$: $\cos(0)=1$. Welcher Term ergibt bei $x=0$ ebenfalls 1?</p></div></details>
+<details class="cp"><summary>Lösung</summary><div><p class="res"><b>Richtig ist der dritte Term:</b> $\cos(x)=\sin\!\left(x+\frac{\pi}{2}\right)$. Probe bei $x=0$: $\sin\frac{\pi}{2}=1$. Die anderen ergeben bei $x=0$ der Reihe nach $-1$, $0$, $0$, $\frac{\pi}{2}$, $0$.</p></div></details>
+</li>
+
+<li class="gkh"><b>FA 6.6</b><span>Ableitungen von Sinus und Kosinus</span></li>
+<li class="task" id="fa66a" data-gk="FA 6.6" data-f="2 aus 5" data-title="Sinus und Kosinus ableiten">
+<div class="q"><p>Gegeben sind fünf Gleichungen.</p>
+<p class="as">Kreuzen Sie die beiden zutreffenden Gleichungen an.</p></div>
+<ul class="mc" data-n="2"><li data-c>$[\sin(x)]'=\cos(x)$</li>
+<li>$[\cos(x)]'=\sin(x)$</li>
+<li>$[\sin(2\cdot x)]'=\cos(2\cdot x)$</li>
+<li data-c>$[3\cdot\sin(x)]'=3\cdot\cos(x)$</li>
+<li>$[\cos(x)]''=\cos(x)$</li></ul>
+<details class="hint"><summary>Ansatz</summary><div><p>Merkreihe beim Ableiten: $\sin\to\cos\to-\sin\to-\cos\to\sin$. Ein Faktor vor der Funktion bleibt stehen, ein Faktor im Argument kommt zusätzlich nach vorne.</p></div></details>
+<details class="cp"><summary>Lösungsweg ClassPad</summary><div><ol><li><code>Main</code>: <code>diff(cos(x),x)</code> → $-\sin(x)$</li><li><code>diff(sin(2x),x)</code> → $2\cdot\cos(2x)$</li></ol>
+<p class="res"><b>Richtig sind 1 und 4.</b> $[\cos(x)]'=-\sin(x)$, $[\sin(2x)]'=2\cos(2x)$ und $[\cos(x)]''=-\cos(x)$.</p></div></details>
+</li>
+
 </ol>
 </section>
 
@@ -571,6 +977,15 @@ body.notoc main{margin:0 auto!important}
 <tr><td>„Durchschnittsgeschwindigkeit“ / „Momentangeschwindigkeit“</td><td>$\frac{s(b)-s(a)}{b-a}$ / $s'(t)$</td></tr>
 <tr><td>„um wie viel Prozent“</td><td>relative Änderung</td></tr>
 </table></div>
+<h3>Differenzengleichungen (AN 1.4)</h3>
+<p>Eine Differenzengleichung ist ein Rezept, wie man vom aktuellen Wert $x_n$ zum nächsten Wert $x_{n+1}$ kommt.</p>
+<div class="tw"><table class="tb">
+<tr><th>Gleichung</th><th>In Worten</th><th>Beispiel</th></tr>
+<tr><td>$x_{n+1}=x_n+k$</td><td>jedes Mal $k$ dazu</td><td>lineares Wachstum</td></tr>
+<tr><td>$x_{n+1}=q\cdot x_n$</td><td>jedes Mal mal $q$</td><td>exponentielles Wachstum</td></tr>
+<tr><td>$x_{n+1}=q\cdot x_n+k$</td><td>zuerst mal $q$, dann $k$ dazu</td><td>Medikament (Abbau, dann neue Dosis), Kredit (Zinsen, dann Rate)</td></tr>
+</table></div>
+<p>Langfristiger Wert (falls es einen gibt): $x_{n+1}=x_n=x$ setzen und $x=q\cdot x+k$ lösen.</p>
 <p><b>Einheit</b> der Änderungsraten: Einheit von $y$ <i>pro</i> Einheit von $x$ (z. B. m/s, €/Stück, °C/min).</p>
 <div class="mk"><ul>
 <li>Bei der relativen Änderung wird durch den <b>alten</b> Wert $f(a)$ geteilt, nicht durch den neuen.</li>
@@ -580,9 +995,11 @@ body.notoc main{margin:0 auto!important}
 </div>
 
 <ol class="tasks">
-<li class="task" data-k="AN1" data-t="Kontext · Zahlen">
-<div class="q"><p>Eine Gemeinde hatte im Jahr 2015 genau 24 000 Einwohner und im Jahr 2023 genau 27 600 Einwohner. Berechne für diesen Zeitraum die absolute Änderung, die relative Änderung in Prozent und die mittlere Änderungsrate.</p></div>
-<p class="in"><label>absolut <input type="text" data-a="3600"></label><label>relativ <input type="text" data-a="15"> %</label><label>mittlere Änderungsrate <input type="text" data-a="450"> pro Jahr</label></p>
+<li class="gkh"><b>AN 1.1</b><span>Absolute und relative Änderung unterscheiden</span></li>
+<li class="task" id="an11a" data-gk="AN 1.1" data-f="halboffen" data-title="Einwohnerzahl">
+<div class="q"><p>Eine Gemeinde hatte im Jahr 2015 genau 24 000 Einwohner und im Jahr 2023 genau 27 600 Einwohner.</p>
+<p class="as">Berechnen Sie für diesen Zeitraum die absolute Änderung, die relative Änderung in Prozent und die mittlere Änderungsrate der Einwohnerzahl.</p></div>
+<div class="in"><label>absolut <input type="text" data-a="3600"></label><label>relativ <input type="text" data-a="15"> %</label><label>mittlere Änderungsrate <input type="text" data-a="450"> pro Jahr</label></div>
 <details class="hint"><summary>Ansatz</summary><div><p>Absolut: neu minus alt. Relativ: diese Differenz durch den <i>alten</i> Wert. Mittlere Änderungsrate: dieselbe Differenz durch die Anzahl der Jahre.</p></div></details>
 <details class="cp"><summary>Lösungsweg ClassPad</summary><div>
 <ol><li><code>Main</code>: <code>27600-24000</code> → 3600</li>
@@ -591,10 +1008,40 @@ body.notoc main{margin:0 auto!important}
 <p class="res"><b>Ergebnis:</b> +3 600 Einwohner; $+15\,\%$; durchschnittlich 450 Einwohner pro Jahr.</p></div></details>
 </li>
 
-<li class="task" data-k="AN1" data-t="Kontext · Zahlen">
+<li class="task" id="an11b" data-gk="AN 1.1" data-f="halboffen" data-title="Aktienkurs">
+<div class="q"><p>Eine Aktie kostet 50 €. Im ersten Jahr steigt der Kurs um 20 %, im zweiten Jahr fällt er um 20 %.</p>
+<p class="as">Berechnen Sie den Kurs nach den zwei Jahren und die relative Änderung über den gesamten Zeitraum in Prozent.</p></div>
+<div class="in"><label>Kurs: <input type="text" data-a="48"> €</label><label>relative Änderung: <input type="text" data-a="-4"> %</label></div>
+<details class="hint"><summary>Ansatz</summary><div><p>Die zweiten 20 % beziehen sich auf den <i>neuen</i>, höheren Kurs. Rechne mit Faktoren: $\cdot1{,}2$ und dann $\cdot0{,}8$.</p></div></details>
+<details class="cp"><summary>Lösung</summary><div><p class="res"><b>Ergebnis:</b> $50\cdot1{,}2=60$, dann $60\cdot0{,}8=48$ €. Relative Änderung $\frac{48-50}{50}=-4\,\%$ – plus 20 % und minus 20 % heben einander nicht auf.</p></div></details>
+</li>
+
+<li class="task" id="an11c" data-gk="AN 1.1" data-f="2 aus 5" data-title="Umsatzentwicklung">
+<div class="q"><p>Der Umsatz eines Betriebs ist von 400 000 € im Jahr 2022 auf 500 000 € im Jahr 2023 gestiegen.</p>
+<p class="as">Kreuzen Sie die beiden zutreffenden Aussagen an.</p></div>
+<ul class="mc" data-n="2"><li data-c>Die absolute Änderung des Umsatzes beträgt 100 000 €.</li>
+<li>Die relative Änderung des Umsatzes beträgt 20 %.</li>
+<li>Der Umsatz ist um 125 % gestiegen.</li>
+<li data-c>Der Umsatz ist auf 125 % des Vorjahreswerts gestiegen.</li>
+<li>Der Umsatz 2022 war um 25 % niedriger als der Umsatz 2023.</li></ul>
+<details class="hint"><summary>Ansatz</summary><div><p>Relative Änderung = Änderung durch den <b>Ausgangswert</b>. „Um … %“ meint die Änderung, „auf … %“ meint den neuen Wert im Vergleich zum alten. Bei der letzten Aussage ist der Ausgangswert ein anderer.</p></div></details>
+<details class="cp"><summary>Lösung</summary><div><p class="res"><b>Richtig sind 1 und 4.</b> $\frac{100\,000}{400\,000}=25\,\%$: gestiegen <i>um</i> 25 % bzw. <i>auf</i> 125 %. Von 2023 aus gesehen: $\frac{100\,000}{500\,000}=20\,\%$ niedriger.</p></div></details>
+</li>
+
+<li class="gkh"><b>AN 1.2</b><span>Differenzenquotient und Differentialquotient</span></li>
+<li class="task" id="an12a" data-gk="AN 1.2" data-f="Lückentext" data-title="Von der Sekante zur Tangente">
+<div class="q"><p>Gegeben ist eine differenzierbare Funktion $f$ und zwei Stellen $a$ und $b$ mit $a&lt;b$.</p>
+<p class="as">Ergänzen Sie die Textlücken so, dass eine richtige Aussage entsteht.</p></div>
+<div class="in">Der Ausdruck $\dfrac{f(b)-f(a)}{b-a}$ ist die Steigung der <select data-a="Sekante durch die Punkte an den Stellen a und b"><option></option><option>Tangente an der Stelle a</option><option>Sekante durch die Punkte an den Stellen a und b</option><option>Normalen an der Stelle a</option></select>. Lässt man $b$ gegen $a$ gehen, so erhält man <select data-a="die momentane Änderungsrate f′(a)"><option></option><option>die absolute Änderung von f</option><option>die relative Änderung von f</option><option>die momentane Änderungsrate f′(a)</option></select>.</div>
+<details class="hint"><summary>Ansatz</summary><div><p>Zwei Punkte → Gerade durch beide (Sekante), mittlere Änderungsrate. Rücken die Punkte zusammen, wird daraus die Tangente – die momentane Änderungsrate.</p></div></details>
+<details class="cp"><summary>Lösung</summary><div><p class="res"><b>Ergebnis:</b> Sekante; momentane Änderungsrate $f'(a)=\lim\limits_{b\to a}\frac{f(b)-f(a)}{b-a}$ (Differentialquotient).</p></div></details>
+</li>
+
+<li class="gkh"><b>AN 1.3</b><span>Differenzen- und Differentialquotienten im Kontext deuten</span></li>
+<li class="task" id="an13a" data-gk="AN 1.3" data-f="halboffen" data-title="Fallender Stein">
 <div class="q"><p>Ein Stein fällt von einem Turm. Der zurückgelegte Weg nach $t$ Sekunden ist näherungsweise $s(t)=5t^2$ (in Metern).</p>
-<p>a) Berechne die mittlere Geschwindigkeit im Zeitintervall $[1;3]$. &nbsp; b) Berechne die Momentangeschwindigkeit zum Zeitpunkt $t=3$.</p></div>
-<p class="in"><label>a) <input type="text" data-a="20"> m/s</label><label>b) <input type="text" data-a="30"> m/s</label></p>
+<p class="as">a) Berechnen Sie die mittlere Geschwindigkeit im Zeitintervall $[1;3]$. b) Berechnen Sie die Momentangeschwindigkeit zum Zeitpunkt $t=3$.</p></div>
+<div class="in"><label>a) <input type="text" data-a="20"> m/s</label><label>b) <input type="text" data-a="30"> m/s</label></div>
 <details class="hint"><summary>Ansatz</summary><div><p>a) Intervall → Differenzenquotient $\frac{s(3)-s(1)}{3-1}$. &nbsp; b) Zeitpunkt → Ableitung $s'(t)$ bilden und $t=3$ einsetzen.</p></div></details>
 <details class="cp"><summary>Lösungsweg ClassPad</summary><div>
 <ol><li><code>Main</code>: <code>Define f(x)=5x^2</code> &nbsp;(am Rechner einfach $x$ statt $t$)</li>
@@ -603,23 +1050,23 @@ body.notoc main{margin:0 auto!important}
 <p class="res"><b>Ergebnis:</b> a) $\frac{45-5}{2}=20$ m/s &nbsp; b) $s'(t)=10t$, also $s'(3)=30$ m/s.</p></div></details>
 </li>
 
-<li class="task" data-k="AN1" data-t="2 aus 5">
-<div class="q"><p>$T(t)$ ist die Temperatur eines Getränks in °C nach $t$ Minuten. Kreuze die beiden zutreffenden Deutungen an.</p></div>
-<ul class="mc">
-<li data-c>$T(10)-T(0)$ ist die absolute Temperaturänderung in den ersten 10 Minuten.</li>
+<li class="task" id="an13b" data-gk="AN 1.3" data-f="2 aus 5" data-title="Abkühlendes Getränk">
+<div class="q"><p>$T(t)$ ist die Temperatur eines Getränks in °C nach $t$ Minuten.</p>
+<p class="as">Kreuzen Sie die beiden zutreffenden Deutungen an.</p></div>
+<ul class="mc" data-n="2"><li data-c>$T(10)-T(0)$ ist die absolute Temperaturänderung in den ersten 10 Minuten.</li>
 <li>$\dfrac{T(10)-T(0)}{10}$ ist die momentane Änderungsrate der Temperatur nach 10 Minuten.</li>
 <li data-c>$T'(5)$ ist die momentane Änderungsrate der Temperatur nach 5 Minuten in °C pro Minute.</li>
 <li>$\dfrac{T(10)-T(0)}{T(0)}$ ist die mittlere Änderungsrate in den ersten 10 Minuten.</li>
-<li>$T'(5)$ ist die Temperatur nach 5 Minuten.</li>
-</ul>
+<li>$T'(5)$ ist die Temperatur nach 5 Minuten.</li></ul>
 <details class="hint"><summary>Ansatz</summary><div><p>Schau bei jedem Bruch, was <b>unten</b> steht: eine Zeitspanne (→ mittlere Änderungsrate) oder der alte Wert (→ relative Änderung). Der Strich bei $T'$ bedeutet immer „momentan“.</p></div></details>
 <details class="cp"><summary>Lösung (kein ClassPad nötig)</summary><div>
 <p class="res"><b>Richtig sind 1 und 3.</b> Aussage 2 beschreibt die <i>mittlere</i> Änderungsrate, Aussage 4 die <i>relative</i> Änderung, und die Temperatur nach 5 Minuten wäre $T(5)$ ohne Strich.</p></div></details>
 </li>
 
-<li class="task" data-k="AN1" data-t="Zahlen">
-<div class="q"><p>Gegeben ist $f(x)=x^3-2x$. Berechne den Differenzenquotienten von $f$ im Intervall $[1;3]$ und den Differentialquotienten an der Stelle $x=2$.</p></div>
-<p class="in"><label>Differenzenquotient <input type="text" data-a="11"></label><label>$f'(2)=$ <input type="text" data-a="10"></label></p>
+<li class="task" id="an13c" data-gk="AN 1.3" data-f="halboffen" data-title="Beide Quotienten berechnen">
+<div class="q"><p>Gegeben ist die Funktion $f$ mit $f(x)=x^3-2x$.</p>
+<p class="as">Berechnen Sie den Differenzenquotienten von $f$ im Intervall $[1;3]$ und den Differentialquotienten an der Stelle $x=2$.</p></div>
+<div class="in"><label>Differenzenquotient <input type="text" data-a="11"></label><label>$f'(2)=$ <input type="text" data-a="10"></label></div>
 <details class="hint"><summary>Ansatz</summary><div><p>$\frac{f(3)-f(1)}{3-1}$ ausrechnen (Vorsicht: $f(1)$ ist negativ). Dann $f'(x)$ bilden und 2 einsetzen.</p></div></details>
 <details class="cp"><summary>Lösungsweg ClassPad</summary><div>
 <ol><li><code>Main</code>: <code>Define f(x)=x^3-2x</code></li>
@@ -627,6 +1074,47 @@ body.notoc main{margin:0 auto!important}
 <li><code>diff(f(x),x,1,2)</code> → 10</li></ol>
 <p class="res"><b>Ergebnis:</b> $\frac{21-(-1)}{2}=11$ und $f'(x)=3x^2-2$, also $f'(2)=10$.</p></div></details>
 </li>
+
+<li class="task" id="an13d" data-gk="AN 1.3" data-f="Zuordnung" data-title="Bewegung deuten">
+<div class="q"><p>Die Funktion $s$ beschreibt den von einem Fahrzeug zurückgelegten Weg $s(t)$ (in m) in Abhängigkeit von der Zeit $t$ (in s).</p>
+<p class="as">Ordnen Sie den vier Ausdrücken jeweils die passende Deutung (aus A bis F) zu.</p></div>
+<div class="zu"><ul class="zl"><li data-a="B"><span>$s(4)-s(1)$</span></li><li data-a="E"><span>$\dfrac{s(4)-s(1)}{4-1}$</span></li><li data-a="A"><span>$s'(4)$</span></li><li data-a="D"><span>$s''(4)$</span></li></ul><ol class="zr"><li>Momentangeschwindigkeit zum Zeitpunkt $t=4$</li><li>im Zeitintervall $[1;4]$ zurückgelegter Weg</li><li>relative Änderung des Weges im Zeitintervall $[1;4]$</li><li>Beschleunigung zum Zeitpunkt $t=4$</li><li>mittlere Geschwindigkeit im Zeitintervall $[1;4]$</li><li>bis zum Zeitpunkt $t=4$ insgesamt zurückgelegter Weg</li></ol></div>
+<details class="hint"><summary>Ansatz</summary><div><p>Differenz zweier Wege = Wegstück. Wegstück durch Zeitspanne = mittlere Geschwindigkeit. Ein Strich = momentane Geschwindigkeit. Zwei Striche = wie schnell sich die Geschwindigkeit ändert.</p></div></details>
+<details class="cp"><summary>Lösung</summary><div><p class="res"><b>Ergebnis: B, E, A, D.</b> F wäre $s(4)$ und C wäre $\frac{s(4)-s(1)}{s(1)}$.</p></div></details>
+</li>
+
+<li class="task" id="an13e" data-gk="AN 1.3" data-f="halboffen" data-title="Mittlere Änderungsrate ablesen">
+<div class="q"><p>Die Abbildung zeigt den Graphen einer Funktion $f$. Die Punkte $(0\,|\,1)$, $(2\,|\,2)$ und $(4\,|\,5)$ liegen auf dem Graphen.</p>
+<figure class="plot" data-r="-1,5,-1,6" data-h="320" data-f="0.25*x*x+1" data-pts="0,1|2,2|4,5" data-lab="4.45,5.2,f"></figure>
+<p class="as">Ermitteln Sie die mittlere Änderungsrate von $f$ in den Intervallen $[0;4]$ und $[2;4]$.</p></div>
+<div class="in"><label>in $[0;4]$: <input type="text" data-a="1"></label><label>in $[2;4]$: <input type="text" data-a="1.5"></label></div>
+<details class="hint"><summary>Ansatz</summary><div><p>Mittlere Änderungsrate = Steigung der Geraden durch die zwei Randpunkte: $\frac{\text{Höhenunterschied}}{\text{Abstand nach rechts}}$.</p></div></details>
+<details class="cp"><summary>Lösung</summary><div><p class="res"><b>Ergebnis:</b> $\frac{5-1}{4-0}=1$ und $\frac{5-2}{4-2}=1{,}5$. Im hinteren Teil ist der Graph steiler, daher die größere Änderungsrate.</p></div></details>
+</li>
+
+<li class="gkh"><b>AN 1.4</b><span>Differenzengleichungen</span></li>
+<li class="task" id="an14a" data-gk="AN 1.4" data-f="1 aus 6" data-title="Medikamentenspiegel">
+<div class="q"><p>Eine Patientin nimmt jeden Morgen 50 mg eines Wirkstoffs ein. Bis zum nächsten Morgen baut der Körper jeweils 30 % der vorhandenen Wirkstoffmenge ab. $x_n$ ist die Wirkstoffmenge (in mg) im Körper unmittelbar nach der Einnahme am $n$-ten Tag.</p>
+<p class="as">Kreuzen Sie die Differenzengleichung an, die diesen Vorgang beschreibt.</p></div>
+<ul class="mc" data-n="1"><li>$x_{n+1}=0{,}3\cdot x_n+50$</li>
+<li>$x_{n+1}=0{,}7\cdot(x_n+50)$</li>
+<li data-c>$x_{n+1}=0{,}7\cdot x_n+50$</li>
+<li>$x_{n+1}=x_n-0{,}3+50$</li>
+<li>$x_{n+1}=1{,}3\cdot x_n-50$</li>
+<li>$x_{n+1}=x_n+0{,}7\cdot50$</li></ul>
+<details class="hint"><summary>Ansatz</summary><div><p>Geh einen Tag in Gedanken durch: Zuerst wird abgebaut (30 % weg heißt, es <i>bleiben</i> 70 %), dann kommt die neue Dosis dazu.</p></div></details>
+<details class="cp"><summary>Lösung</summary><div><p class="res"><b>Richtig ist die dritte Gleichung.</b> Von $x_n$ bleiben $0{,}7\cdot x_n$, dann kommen 50 mg dazu. Die zweite Gleichung würde passen, wenn zuerst eingenommen und dann von allem 30 % abgebaut würde.</p></div></details>
+</li>
+
+<li class="task" id="an14b" data-gk="AN 1.4" data-f="halboffen" data-title="Medikamentenspiegel berechnen">
+<div class="q"><p>Für eine Wirkstoffmenge gilt $x_{n+1}=0{,}7\cdot x_n+50$ mit $x_1=50$ (in mg).</p>
+<p class="as">Berechnen Sie $x_3$ und jenen Wert, dem sich die Wirkstoffmenge langfristig nähert (zwei Dezimalstellen).</p></div>
+<div class="in"><label>$x_3=$ <input type="text" data-a="109.5"> mg</label><label>langfristig ≈ <input type="text" data-a="166.67" data-tol="0.02"> mg</label></div>
+<details class="hint"><summary>Ansatz</summary><div><p>Schritt für Schritt: $x_2$ aus $x_1$, dann $x_3$ aus $x_2$. Langfristig ändert sich der Wert nicht mehr, dann ist $x_{n+1}=x_n=x$ – also $x=0{,}7\cdot x+50$ lösen.</p></div></details>
+<details class="cp"><summary>Lösungsweg ClassPad</summary><div><ol><li><code>Main</code>: <code>0.7×50+50</code> → 85, dann <code>0.7×85+50</code> → 109,5</li><li><code>solve(x=0.7x+50,x)</code> → $x=\frac{500}{3}\approx166{,}67$</li></ol>
+<p class="res"><b>Ergebnis:</b> $x_2=85$, $x_3=109{,}5$. Langfristig: $0{,}3\cdot x=50$, also $x\approx166{,}67$ mg.</p></div></details>
+</li>
+
 </ol>
 </section>
 
@@ -681,9 +1169,11 @@ body.notoc main{margin:0 auto!important}
 </div>
 
 <ol class="tasks">
-<li class="task" data-k="AN2" data-t="Zahlen">
-<div class="q"><p>Gegeben ist $f(x)=2x^3-4x^2+5x-1$. Berechne $f'(1)$ und $f''(1)$.</p></div>
-<p class="in"><label>$f'(1)=$ <input type="text" data-a="3"></label><label>$f''(1)=$ <input type="text" data-a="4"></label></p>
+<li class="gkh"><b>AN 2.1</b><span>Ableitungsregeln kennen und anwenden</span></li>
+<li class="task" id="an21a" data-gk="AN 2.1" data-f="halboffen" data-title="Erste und zweite Ableitung">
+<div class="q"><p>Gegeben ist die Funktion $f$ mit $f(x)=2x^3-4x^2+5x-1$.</p>
+<p class="as">Berechnen Sie $f'(1)$ und $f''(1)$.</p></div>
+<div class="in"><label>$f'(1)=$ <input type="text" data-a="3"></label><label>$f''(1)=$ <input type="text" data-a="4"></label></div>
 <details class="hint"><summary>Ansatz</summary><div><p>Zuerst $f'(x)$ mit der Potenzregel bilden, dann <i>noch einmal</i> ableiten für $f''(x)$. Erst ganz am Schluss $x=1$ einsetzen.</p></div></details>
 <details class="cp"><summary>Lösungsweg ClassPad</summary><div>
 <ol><li><code>Main</code>: <code>Define f(x)=2x^3-4x^2+5x-1</code></li>
@@ -692,9 +1182,104 @@ body.notoc main{margin:0 auto!important}
 <p class="res"><b>Ergebnis:</b> $f'(x)=6x^2-8x+5$, also $f'(1)=3$. &nbsp; $f''(x)=12x-8$, also $f''(1)=4$.</p></div></details>
 </li>
 
-<li class="task" data-k="AN3" data-t="Kurvendiskussion">
-<div class="q"><p>Gegeben ist $f(x)=x^3-6x^2+9x+1$. Ermittle den Hochpunkt $H$, den Tiefpunkt $T$ und die Wendestelle.</p></div>
-<p class="in"><label>$H=($ <input type="text" data-a="1" style="width:3.5em"> $|$ <input type="text" data-a="5" style="width:3.5em"> $)$</label><label>$T=($ <input type="text" data-a="3" style="width:3.5em"> $|$ <input type="text" data-a="1" style="width:3.5em"> $)$</label><label>Wendestelle $x=$ <input type="text" data-a="2" style="width:3.5em"></label></p>
+<li class="task" id="an21b" data-gk="AN 2.1" data-f="2 aus 5" data-title="Ableitungsregeln">
+<div class="q"><p>$f$ und $g$ sind differenzierbare Funktionen, $k$ ist eine reelle Zahl mit $k\ne0$ und $k\ne1$.</p>
+<p class="as">Kreuzen Sie die beiden Regeln an, die allgemein gelten.</p></div>
+<ul class="mc" data-n="2"><li data-c>$[f(x)+g(x)]'=f'(x)+g'(x)$</li>
+<li>$[f(x)\cdot g(x)]'=f'(x)\cdot g'(x)$</li>
+<li data-c>$[k\cdot f(x)]'=k\cdot f'(x)$</li>
+<li>$[f(k\cdot x)]'=f'(k\cdot x)$</li>
+<li>$[f(x)+k]'=f'(x)+k$</li></ul>
+<details class="hint"><summary>Ansatz</summary><div><p>Teste mit einfachen Beispielen: $f(x)=x^2$, $g(x)=x$, $k=3$. Stimmt zum Beispiel $[x^2\cdot x]'=2x\cdot1$?</p></div></details>
+<details class="cp"><summary>Lösung</summary><div><p class="res"><b>Richtig sind 1 und 3</b> (Summenregel und Faktorregel). $[x^3]'=3x^2\ne2x$. Richtig wäre $[f(k\cdot x)]'=k\cdot f'(k\cdot x)$ – der innere Faktor kommt nach vorne. Eine addierte Konstante fällt beim Ableiten weg.</p></div></details>
+</li>
+
+<li class="task" id="an21d" data-gk="AN 2.1" data-f="Zuordnung" data-title="Funktion und Ableitung">
+<div class="q"><p>Gegeben sind vier Funktionen und sechs Ableitungsfunktionen.</p>
+<p class="as">Ordnen Sie den vier Funktionen jeweils ihre Ableitungsfunktion (aus A bis F) zu.</p></div>
+<div class="zu"><ul class="zl"><li data-a="D"><span>$f(x)=x^4-2x$</span></li><li data-a="B"><span>$f(x)=e^{2x}$</span></li><li data-a="F"><span>$f(x)=\sin(2x)$</span></li><li data-a="A"><span>$f(x)=\dfrac1x$</span></li></ul><ol class="zr"><li>$f'(x)=-\dfrac{1}{x^2}$</li><li>$f'(x)=2\cdot e^{2x}$</li><li>$f'(x)=e^{2x}$</li><li>$f'(x)=4x^3-2$</li><li>$f'(x)=\cos(2x)$</li><li>$f'(x)=2\cdot\cos(2x)$</li></ol></div>
+<details class="hint"><summary>Ansatz</summary><div><p>Steht im Argument ein Faktor (wie die 2 in $e^{2x}$ oder $\sin(2x)$), kommt er beim Ableiten zusätzlich nach vorne. $\frac1x=x^{-1}$, dann Potenzregel.</p></div></details>
+<details class="cp"><summary>Lösungsweg ClassPad</summary><div><ol><li><code>Main</code>: <code>diff(e^(2x),x)</code> → $2\cdot e^{2x}$</li><li><code>diff(sin(2x),x)</code> → $2\cdot\cos(2x)$</li><li><code>diff(1/x,x)</code> → $-\frac{1}{x^2}$</li></ol>
+<p class="res"><b>Ergebnis: D, B, F, A.</b></p></div></details>
+</li>
+
+<li class="task" id="an21e" data-gk="AN 2.1" data-f="halboffen" data-title="Faktor im Argument">
+<div class="q"><p>Gegeben sind die Funktionen $f$ und $g$ mit $f(x)=4\cdot e^{0{,}5\cdot x}$ und $g(x)=2\cdot\sqrt{x}$.</p>
+<p class="as">Berechnen Sie $f'(0)$ und $g'(4)$.</p></div>
+<div class="in"><label>$f'(0)=$ <input type="text" data-a="2"></label><label>$g'(4)=$ <input type="text" data-a="0.5"></label></div>
+<details class="hint"><summary>Ansatz</summary><div><p>$[e^{k\cdot x}]'=k\cdot e^{k\cdot x}$. Und $\sqrt{x}=x^{0{,}5}$, dann Potenzregel: $0{,}5\cdot x^{-0{,}5}=\frac{1}{2\sqrt{x}}$.</p></div></details>
+<details class="cp"><summary>Lösungsweg ClassPad</summary><div><ol><li><code>Main</code>: <code>diff(4e^(0.5x),x,1,0)</code> → 2</li><li><code>diff(2√(x),x,1,4)</code> → $\frac12$ (das Wurzelzeichen liegt auf der Tastatur <code>Math1</code>)</li></ol>
+<p class="res"><b>Ergebnis:</b> $f'(x)=2\cdot e^{0{,}5x}$, also $f'(0)=2$. $g'(x)=\frac{1}{\sqrt{x}}$, also $g'(4)=0{,}5$.</p></div></details>
+</li>
+
+<li class="task" id="an21t" data-gk="AN 2.1" data-f="halboffen" data-title="Tangente mit gegebener Steigung">
+<div class="q"><p>Gegeben ist die Funktion $f$ mit $f(x)=x^2-4x+5$. An einer Stelle hat die Tangente an den Graphen von $f$ die Steigung 2; diese Tangente hat die Gleichung $y=2x+d$.</p>
+<p class="as">Ermitteln Sie diese Stelle und den Wert von $d$.</p></div>
+<div class="in"><label>Stelle $x=$ <input type="text" data-a="3"></label><label>$d=$ <input type="text" data-a="-4"></label></div>
+<details class="hint"><summary>Ansatz</summary><div><p>Steigung der Tangente = $f'(x)$. Also $f'(x)=2$ lösen. Dann den Berührpunkt $(x\,|\,f(x))$ in $y=2x+d$ einsetzen.</p></div></details>
+<details class="cp"><summary>Lösungsweg ClassPad</summary><div>
+<ol><li><code>Main</code>: <code>Define f(x)=x^2-4x+5</code></li>
+<li><code>solve(diff(f(x),x)=2,x)</code> → $x=3$</li>
+<li><code>f(3)</code> → 2, dann <code>solve(2=2×3+d,d)</code> → $d=-4$</li>
+<li>Schneller: <code>tanLine(f(x),x,3)</code> → $2x-4$ &nbsp;(<code>Aktion</code> → <code>Berechnungen</code> → <code>linie</code> → <code>tanLine</code>)</li></ol>
+<p class="res"><b>Ergebnis:</b> $f'(x)=2x-4=2$ → $x=3$; Berührpunkt $(3\,|\,2)$; $2=6+d$ → $d=-4$, Tangente $y=2x-4$.</p></div></details>
+</li>
+
+<li class="gkh"><b>AN 3.1</b><span>Begriffe Ableitungsfunktion und Stammfunktion</span></li>
+<li class="task" id="an31a" data-gk="AN 3.1" data-f="2 aus 5" data-title="Stammfunktion">
+<div class="q"><p>$F$ ist eine Stammfunktion der Funktion $f$, d. h. $F'(x)=f(x)$.</p>
+<p class="as">Kreuzen Sie die beiden Aussagen an, die allgemein zutreffen.</p></div>
+<ul class="mc" data-n="2"><li data-c>Die Funktion $G$ mit $G(x)=F(x)+5$ ist ebenfalls eine Stammfunktion von $f$.</li>
+<li>Die Funktion $H$ mit $H(x)=5\cdot F(x)$ ist ebenfalls eine Stammfunktion von $f$.</li>
+<li>$F$ ist die Ableitungsfunktion von $f$.</li>
+<li data-c>$f$ ist die Ableitungsfunktion von $F$.</li>
+<li>$f$ hat genau eine Stammfunktion.</li></ul>
+<details class="hint"><summary>Ansatz</summary><div><p>Leite $G$ und $H$ ab: Was passiert beim Ableiten mit einer addierten Zahl, was mit einem Faktor?</p></div></details>
+<details class="cp"><summary>Lösung</summary><div><p class="res"><b>Richtig sind 1 und 4.</b> $G'(x)=F'(x)=f(x)$, die 5 fällt weg – deshalb gibt es unendlich viele Stammfunktionen ($F+C$). Aber $H'(x)=5\cdot f(x)$.</p></div></details>
+</li>
+
+<li class="task" id="an31b" data-gk="AN 3.1" data-f="1 aus 6" data-title="Eine Stammfunktion finden">
+<div class="q"><p>Gegeben ist die Funktion $f$ mit $f(x)=6x^2-4$.</p>
+<p class="as">Kreuzen Sie die Funktion an, die eine Stammfunktion von $f$ ist.</p></div>
+<ul class="mc" data-n="1"><li>$F(x)=12x$</li>
+<li>$F(x)=2x^3-4$</li>
+<li>$F(x)=3x^3-4x$</li>
+<li>$F(x)=6x^3-4x$</li>
+<li data-c>$F(x)=2x^3-4x+7$</li>
+<li>$F(x)=2x^3-4x^2$</li></ul>
+<details class="hint"><summary>Ansatz</summary><div><p>Mach die Probe: Leite jede Kandidatin ab. Bei der richtigen kommt genau $6x^2-4$ heraus. Eine dazugezählte Zahl stört nicht.</p></div></details>
+<details class="cp"><summary>Lösungsweg ClassPad</summary><div><ol><li><code>Main</code> → <code>Math2</code> → <code>∫</code>-Schablone, die Kästchen für die Grenzen leer lassen: <code>6x^2-4</code>, <code>x</code> → $2x^3-4x$ (der Rechner lässt das $+C$ weg)</li></ol>
+<p class="res"><b>Richtig ist</b> $F(x)=2x^3-4x+7$, denn $F'(x)=6x^2-4$.</p></div></details>
+</li>
+
+<li class="gkh"><b>AN 3.2</b><span>Graphen von Funktion und Ableitungsfunktion</span></li>
+<li class="task" id="an32a" data-gk="AN 3.2" data-f="2 aus 5" data-title="Vom Graphen von f′ auf f schließen">
+<div class="q"><p>Die Abbildung zeigt den Graphen der <b>Ableitungsfunktion $f'$</b> einer Polynomfunktion $f$.</p>
+<figure class="plot" data-r="-3,5,-3,4" data-h="280" data-yl="f′(x)" data-f="0.5*(x+1)*(x-3)" data-lab="3.75,2.6,f′"></figure>
+<p class="as">Kreuzen Sie die beiden Aussagen an, die für $f$ sicher zutreffen.</p></div>
+<ul class="mc" data-n="2"><li data-c>$f$ hat an der Stelle $x=-1$ ein lokales Maximum.</li>
+<li>$f$ ist im Intervall $[-1;3]$ streng monoton steigend.</li>
+<li data-c>$f$ hat an der Stelle $x=1$ eine Wendestelle.</li>
+<li>$f$ hat an der Stelle $x=1$ ein lokales Minimum.</li>
+<li>Es gilt $f(3)=0$.</li></ul>
+<details class="hint"><summary>Ansatz</summary><div><p>Du siehst $f'$, nicht $f$! Nullstellen von $f'$ sind Extremstellen von $f$ (Vorzeichenwechsel $+\to-$: Maximum). Wo $f'$ unter der Achse liegt, fällt $f$. Der Tiefpunkt von $f'$ ist eine Wendestelle von $f$. Über die <i>Höhe</i> von $f$ sagt $f'$ nichts.</p></div></details>
+<details class="cp"><summary>Lösung (kein ClassPad nötig)</summary><div>
+<p class="res"><b>Richtig sind 1 und 3.</b> Bei $x=-1$ wechselt $f'$ von $+$ auf $-$ → Maximum. Zwischen $-1$ und $3$ ist $f'&lt;0$ → $f$ <i>fällt</i>. Bei $x=1$ hat $f'$ seinen Tiefpunkt → Wendestelle von $f$ (kein Minimum, denn $f'(1)\ne0$). Ob $f(3)=0$ ist, kann man aus $f'$ nicht ablesen.</p></div></details>
+</li>
+
+<li class="task" id="an32b" data-gk="AN 3.2" data-f="Zuordnung" data-title="Funktion und Ableitung zuordnen">
+<div class="q"><p>Die obere Reihe zeigt die Graphen von vier Funktionen, darunter sind sechs Graphen von Ableitungsfunktionen abgebildet.</p>
+<p class="as">Ordnen Sie den vier Funktionen jeweils den Graphen ihrer Ableitungsfunktion (aus A bis F) zu.</p></div>
+<div class="zu gr"><ul class="zl"><li data-a="D"><span><figure class="plot mini" data-r="-3,3,-3,3" data-o="nolab" data-f="0.5*x*x-1"></figure></span></li><li data-a="A"><span><figure class="plot mini" data-r="-3,3,-3,3" data-o="nolab" data-f="-0.5*x*x+1"></figure></span></li><li data-a="B"><span><figure class="plot mini" data-r="-3,3,-3,3" data-o="nolab" data-f="x*x*x/3-x"></figure></span></li><li data-a="C"><span><figure class="plot mini" data-r="-3,3,-3,3" data-o="nolab" data-f="0.5*x+1"></figure></span></li></ul><ol class="zr"><li><figure class="plot mini" data-r="-3,3,-3,3" data-o="nolab" data-f="-x"></figure></li><li><figure class="plot mini" data-r="-3,3,-3,3" data-o="nolab" data-f="x*x-1"></figure></li><li><figure class="plot mini" data-r="-3,3,-3,3" data-o="nolab" data-f="0.5"></figure></li><li><figure class="plot mini" data-r="-3,3,-3,3" data-o="nolab" data-f="x"></figure></li><li><figure class="plot mini" data-r="-3,3,-3,3" data-o="nolab" data-f="-x*x+1"></figure></li><li><figure class="plot mini" data-r="-3,3,-3,3" data-o="nolab" data-f="-0.5"></figure></li></ol></div>
+<details class="hint"><summary>Ansatz</summary><div><p>Wo die Funktion einen Hoch- oder Tiefpunkt hat, schneidet die Ableitung die $x$-Achse. Wo die Funktion steigt, liegt die Ableitung über der Achse. Eine Gerade hat überall dieselbe Steigung.</p></div></details>
+<details class="cp"><summary>Lösung</summary><div><p class="res"><b>Ergebnis: D, A, B, C.</b> Parabel nach oben: links fallend, rechts steigend → steigende Gerade durch den Ursprung (D). Parabel nach unten → fallende Gerade (A). Kurve mit Hoch- und Tiefpunkt → Parabel mit zwei Nullstellen, außen positiv (B). Steigende Gerade → konstante positive Ableitung (C).</p></div></details>
+</li>
+
+<li class="gkh"><b>AN 3.3</b><span>Eigenschaften von Funktionen mit der Ableitung beschreiben</span></li>
+<li class="task" id="an33a" data-gk="AN 3.3" data-f="halboffen" data-title="Kurvendiskussion">
+<div class="q"><p>Gegeben ist die Funktion $f$ mit $f(x)=x^3-6x^2+9x+1$.</p>
+<p class="as">Ermitteln Sie den Hochpunkt $H$, den Tiefpunkt $T$ und die Wendestelle von $f$.</p></div>
+<div class="in"><label>$H=($ <input type="text" data-a="1" style="width:3.5em"> $|$ <input type="text" data-a="5" style="width:3.5em"> $)$</label><label>$T=($ <input type="text" data-a="3" style="width:3.5em"> $|$ <input type="text" data-a="1" style="width:3.5em"> $)$</label><label>Wendestelle $x=$ <input type="text" data-a="2" style="width:3.5em"></label></div>
 <details class="hint"><summary>Ansatz</summary><div><p>$f'(x)=0$ lösen → zwei Stellen. Mit $f''$ entscheiden: $f''&lt;0$ Hochpunkt, $f''&gt;0$ Tiefpunkt. Die $y$-Werte kommen aus $f$. Wendestelle: $f''(x)=0$.</p></div></details>
 <details class="cp"><summary>Lösungsweg ClassPad</summary><div>
 <p><b>Weg 1 – in</b> <code>Main</code>:</p>
@@ -706,25 +1291,10 @@ body.notoc main{margin:0 auto!important}
 <p class="res"><b>Ergebnis:</b> $f'(x)=3x^2-12x+9=3(x-1)(x-3)$. $H=(1\,|\,5)$, $T=(3\,|\,1)$; $f''(x)=6x-12=0$ → Wendestelle $x=2$.</p></div></details>
 </li>
 
-<li class="task" data-k="AN3" data-t="Graph · 2 aus 5">
-<div class="q"><p>Die Abbildung zeigt den Graphen der <b>Ableitungsfunktion $f'$</b> einer Polynomfunktion $f$. Kreuze die beiden Aussagen an, die für $f$ sicher zutreffen.</p>
-<figure class="plot" id="p4"></figure></div>
-<ul class="mc">
-<li data-c>$f$ hat an der Stelle $x=-1$ ein lokales Maximum.</li>
-<li>$f$ ist im Intervall $[-1;3]$ streng monoton steigend.</li>
-<li data-c>$f$ hat an der Stelle $x=1$ eine Wendestelle.</li>
-<li>$f$ hat an der Stelle $x=1$ ein lokales Minimum.</li>
-<li>Es gilt $f(3)=0$.</li>
-</ul>
-<details class="hint"><summary>Ansatz</summary><div><p>Du siehst $f'$, nicht $f$! Nullstellen von $f'$ sind Extremstellen von $f$ (Vorzeichenwechsel $+\to-$: Maximum). Wo $f'$ unter der Achse liegt, fällt $f$. Der Tiefpunkt von $f'$ ist eine Wendestelle von $f$. Über die <i>Höhe</i> von $f$ sagt $f'$ nichts.</p></div></details>
-<details class="cp"><summary>Lösung (kein ClassPad nötig)</summary><div>
-<p class="res"><b>Richtig sind 1 und 3.</b> Bei $x=-1$ wechselt $f'$ von $+$ auf $-$ → Maximum. Zwischen $-1$ und $3$ ist $f'&lt;0$ → $f$ <i>fällt</i>. Bei $x=1$ hat $f'$ seinen Tiefpunkt → Wendestelle von $f$ (kein Minimum, denn $f'(1)\ne0$). Ob $f(3)=0$ ist, kann man aus $f'$ nicht ablesen.</p></div></details>
-</li>
-
-<li class="task" data-k="AN3" data-t="Kontext · Zahlen">
-<div class="q"><p>Die Anzahl der Erkrankten während einer Grippewelle wird durch $N(t)=-t^3+12t^2$ modelliert ($t$ in Tagen, $0\le t\le 8$).</p>
-<p>a) Zu welchem Zeitpunkt nimmt die Zahl der Erkrankten am stärksten zu? &nbsp; b) Wie groß ist die Zunahme zu diesem Zeitpunkt (Erkrankte pro Tag)?</p></div>
-<p class="in"><label>a) $t=$ <input type="text" data-a="4"> Tage</label><label>b) <input type="text" data-a="48"> pro Tag</label></p>
+<li class="task" id="an33b" data-gk="AN 3.3" data-f="halboffen" data-title="Grippewelle">
+<div class="q"><p>Die Anzahl der Erkrankten während einer Grippewelle wird durch $N(t)=-t^3+12t^2$ modelliert ($t$ in Tagen, $0\le t\le8$).</p>
+<p class="as">a) Ermitteln Sie, zu welchem Zeitpunkt die Zahl der Erkrankten am stärksten zunimmt. b) Berechnen Sie die Zunahme zu diesem Zeitpunkt (Erkrankte pro Tag).</p></div>
+<div class="in"><label>a) $t=$ <input type="text" data-a="4"> Tage</label><label>b) <input type="text" data-a="48"> pro Tag</label></div>
 <details class="hint"><summary>Ansatz</summary><div><p>„Am stärksten zunehmen“ = $N'$ ist am größten = Wendestelle von $N$. Also $N''(t)=0$ lösen. Die Zunahme selbst ist dann $N'(t)$ an dieser Stelle.</p></div></details>
 <details class="cp"><summary>Lösungsweg ClassPad</summary><div>
 <ol><li><code>Main</code>: <code>Define f(x)=-x^3+12x^2</code> &nbsp;(am Rechner $x$ statt $t$)</li>
@@ -733,17 +1303,35 @@ body.notoc main{margin:0 auto!important}
 <p class="res"><b>Ergebnis:</b> $N'(t)=-3t^2+24t$, $N''(t)=-6t+24=0$ → $t=4$. Zunahme: $N'(4)=48$ Erkrankte pro Tag.</p></div></details>
 </li>
 
-<li class="task" data-k="AN3" data-t="Tangente">
-<div class="q"><p>Gegeben ist $f(x)=x^2-4x+5$. An welcher Stelle hat die Tangente an den Graphen die Steigung 2? Die Tangente dort hat die Gleichung $y=2x+d$ – ermittle $d$.</p></div>
-<p class="in"><label>Stelle $x=$ <input type="text" data-a="3"></label><label>$d=$ <input type="text" data-a="-4"></label></p>
-<details class="hint"><summary>Ansatz</summary><div><p>Steigung der Tangente = $f'(x)$. Also $f'(x)=2$ lösen. Dann den Berührpunkt $(x\,|\,f(x))$ in $y=2x+d$ einsetzen.</p></div></details>
-<details class="cp"><summary>Lösungsweg ClassPad</summary><div>
-<ol><li><code>Main</code>: <code>Define f(x)=x^2-4x+5</code></li>
-<li><code>solve(diff(f(x),x)=2,x)</code> → $x=3$</li>
-<li><code>f(3)</code> → 2, dann <code>solve(2=2×3+d,d)</code> → $d=-4$</li>
-<li>Schneller: <code>tanLine(f(x),x,3)</code> → $2x-4$ &nbsp;(<code>Aktion</code> → <code>Berechnungen</code> → <code>linie</code> → <code>tanLine</code>)</li></ol>
-<p class="res"><b>Ergebnis:</b> $f'(x)=2x-4=2$ → $x=3$; Berührpunkt $(3\,|\,2)$; $2=6+d$ → $d=-4$, Tangente $y=2x-4$.</p></div></details>
+<li class="task" id="an33c" data-gk="AN 3.3" data-f="Lückentext" data-title="Vorzeichen der Ableitungen">
+<div class="q"><p>$f$ ist eine Polynomfunktion und $(a;b)$ ein Intervall.</p>
+<p class="as">Ergänzen Sie die Textlücken so, dass eine richtige Aussage entsteht.</p></div>
+<div class="in">Gilt $f'(x)&lt;0$ für alle $x\in(a;b)$, so ist $f$ dort <select data-a="streng monoton fallend"><option></option><option>streng monoton steigend</option><option>streng monoton fallend</option><option>konstant</option></select>. Gilt $f''(x)&gt;0$ für alle $x\in(a;b)$, so ist der Graph von $f$ dort <select data-a="linksgekrümmt"><option></option><option>linksgekrümmt</option><option>rechtsgekrümmt</option><option>eine Gerade</option></select>.</div>
+<details class="hint"><summary>Ansatz</summary><div><p>$f'$ ist die Steigung: negativ heißt bergab. $f''$ sagt, wie sich die Steigung ändert: positiv heißt, die Steigung wird größer – der Graph biegt sich nach links wie ein Tal.</p></div></details>
+<details class="cp"><summary>Lösung</summary><div><p class="res"><b>Ergebnis:</b> streng monoton fallend; linksgekrümmt (positiv gekrümmt, Form ∪).</p></div></details>
 </li>
+
+<li class="task" id="an33d" data-gk="AN 3.3" data-f="2 aus 5" data-title="Bedingungen an einer Stelle">
+<div class="q"><p>Für eine Polynomfunktion $f$ gilt: $f(2)=5$, $f'(2)=0$ und $f''(2)=-3$.</p>
+<p class="as">Kreuzen Sie die beiden zutreffenden Aussagen an.</p></div>
+<ul class="mc" data-n="2"><li data-c>$f$ hat an der Stelle 2 ein lokales Maximum.</li>
+<li>$f$ hat an der Stelle 2 eine Wendestelle.</li>
+<li>$f$ hat an der Stelle 2 eine Nullstelle.</li>
+<li data-c>Die Tangente an den Graphen von $f$ im Punkt $(2\,|\,5)$ ist waagrecht.</li>
+<li>Der Graph von $f$ ist in der Nähe der Stelle 2 linksgekrümmt.</li></ul>
+<details class="hint"><summary>Ansatz</summary><div><p>Übersetze jede Angabe: $f(2)=5$ ist ein Punkt. $f'(2)=0$ ist die Steigung dort. $f''(2)&lt;0$ ist die Krümmung dort.</p></div></details>
+<details class="cp"><summary>Lösung</summary><div><p class="res"><b>Richtig sind 1 und 4.</b> Steigung 0 und rechtsgekrümmt ($f''&lt;0$) ergibt einen Hochpunkt. Für eine Wendestelle müsste $f''(2)=0$ sein, für eine Nullstelle $f(2)=0$.</p></div></details>
+</li>
+
+<li class="task" id="an33e" data-gk="AN 3.3" data-f="halboffen" data-title="Monotonie und Krümmung">
+<div class="q"><p>Gegeben ist die Funktion $f$ mit $f(x)=x^3-3x^2+2$.</p>
+<p class="as">Ermitteln Sie das Intervall $(x_1;x_2)$, in dem $f$ streng monoton fallend ist, und jene Stelle $x_3$, ab der der Graph von $f$ linksgekrümmt ist.</p></div>
+<div class="in"><label>fallend in $($ <input type="text" data-a="0" data-tol="0.005" style="width:3.5em"> $;$ <input type="text" data-a="2" style="width:3.5em"> $)$</label><label>linksgekrümmt für $x&gt;$ <input type="text" data-a="1" style="width:3.5em"></label></div>
+<details class="hint"><summary>Ansatz</summary><div><p>Fallend heißt $f'(x)&lt;0$: Löse zuerst $f'(x)=0$ – zwischen den beiden Lösungen ist $f'$ negativ. Linksgekrümmt heißt $f''(x)&gt;0$.</p></div></details>
+<details class="cp"><summary>Lösungsweg ClassPad</summary><div><ol><li><code>Main</code>: <code>Define f(x)=x^3-3x^2+2</code></li><li><code>solve(diff(f(x),x)=0,x)</code> → $x=0$ oder $x=2$</li><li><code>solve(diff(f(x),x,2)=0,x)</code> → $x=1$</li></ol>
+<p class="res"><b>Ergebnis:</b> $f'(x)=3x^2-6x=3x\cdot(x-2)$ ist zwischen 0 und 2 negativ, also fallend in $(0;2)$. $f''(x)=6x-6&gt;0$ für $x&gt;1$.</p></div></details>
+</li>
+
 </ol>
 </section>
 
@@ -762,7 +1350,10 @@ body.notoc main{margin:0 auto!important}
 <tr><td>$\dfrac1x$</td><td>$\ln|x|$</td><td></td></tr>
 </table></div>
 <div class="fm">$$\int_a^b f(x)\,dx=F(b)-F(a)$$</div>
+<h3>Das Integral als Summe (AN 4.1)</h3>
+<p>Man zerlegt die Fläche in schmale Rechtecke (Breite $\Delta x$, Höhe $f(x_i)$) und addiert: $f(x_1)\cdot\Delta x+f(x_2)\cdot\Delta x+\dots+f(x_n)\cdot\Delta x$. Je schmäler die Rechtecke, desto genauer – der Grenzwert dieser Summe ist $\int_a^b f(x)\,dx$. Im Kontext heißt das: lauter kleine Produkte „Rate mal Zeit“ zusammenzählen.</p>
 <h3>Was das bestimmte Integral bedeutet</h3>
+
 <p class="mm">Das Integral ist die Fläche zwischen Graph und $x$-Achse – aber <b>mit Vorzeichen</b>: Flächen über der Achse zählen positiv, Flächen unter der Achse negativ.</p>
 <ul>
 <li><b>Flächeninhalt</b> gesucht und der Graph geht unter die Achse → an den Nullstellen teilen und die Beträge addieren.</li>
@@ -784,9 +1375,32 @@ body.notoc main{margin:0 auto!important}
 </div>
 
 <ol class="tasks">
-<li class="task" data-k="AN4" data-t="Zahl">
-<div class="q"><p>Berechne $\displaystyle\int_1^3 (3x^2-2x)\,dx$.</p></div>
-<p class="in"><label>Wert <input type="text" data-a="18"></label></p>
+<li class="gkh"><b>AN 4.1</b><span>Integral als Grenzwert einer Summe von Produkten</span></li>
+<li class="task" id="an41a" data-gk="AN 4.1" data-f="halboffen" data-title="Unter- und Obersumme">
+<div class="q"><p>Der Flächeninhalt zwischen dem Graphen von $f$ mit $f(x)=x^2$ und der $x$-Achse im Intervall $[0;2]$ soll mit vier gleich breiten Rechtecken angenähert werden. Die Abbildung zeigt die Rechtecke der Untersumme.</p>
+<figure class="plot" data-r="-0.6,5,-0.5,4.6" data-h="300" data-xm="0.5" data-f="0.25*x*x" data-bars="0,4,4,l,0.25*x*x" data-lab="4.2,4.1,f"></figure>
+<p class="as">Berechnen Sie die Untersumme $U$ und die Obersumme $O$ für diese Unterteilung.</p></div>
+<div class="in"><label>$U=$ <input type="text" data-a="1.75"></label><label>$O=$ <input type="text" data-a="3.75"></label></div>
+<details class="hint"><summary>Ansatz</summary><div><p>Jedes Rechteck ist $0{,}5$ breit. Bei der Untersumme ist die Höhe der Funktionswert am <i>linken</i> Rand, bei der Obersumme der am <i>rechten</i> Rand. Fläche = Summe aus „Höhe mal Breite“.</p></div></details>
+<details class="cp"><summary>Lösungsweg ClassPad</summary><div><ol><li><code>Main</code>: <code>0.5×(0^2+0.5^2+1^2+1.5^2)</code> → 1,75</li><li><code>0.5×(0.5^2+1^2+1.5^2+2^2)</code> → 3,75</li><li>Zum Vergleich der exakte Wert: <code>Math2</code> → <code>∫</code>-Schablone von <code>0</code> bis <code>2</code>, <code>x^2</code>, <code>x</code> → $\frac83\approx2{,}67$</li></ol>
+<p class="res"><b>Ergebnis:</b> $U=0{,}5\cdot(0+0{,}25+1+2{,}25)=1{,}75$ und $O=0{,}5\cdot(0{,}25+1+2{,}25+4)=3{,}75$. Der wahre Wert $\frac83$ liegt dazwischen; mit immer schmäleren Rechtecken rücken $U$ und $O$ zusammen – ihr gemeinsamer Grenzwert ist das Integral.</p></div></details>
+</li>
+
+<li class="task" id="an41b" data-gk="AN 4.1" data-f="halboffen + Lückentext" data-title="Geschwindigkeitsmessung">
+<div class="q"><p>Die Geschwindigkeit $v$ eines anfahrenden Zuges wurde alle 2 Sekunden gemessen:</p>
+<table class="tb vt"><tr><th>$t$ in s</th><td>0</td><td>2</td><td>4</td><td>6</td><td>8</td></tr><tr><th>$v(t)$ in m/s</th><td>0</td><td>3</td><td>5</td><td>6</td><td>6</td></tr></table>
+<p>Betrachtet wird die Summe $v(0)\cdot2+v(2)\cdot2+v(4)\cdot2+v(6)\cdot2$.</p>
+<p class="as">Berechnen Sie den Wert dieser Summe und geben Sie an, was sie näherungsweise beschreibt.</p></div>
+<div class="in"><label>Wert: <input type="text" data-a="28"></label><br>Die Summe ist ein Näherungswert für <select data-a="den in den ersten 8 s zurückgelegten Weg"><option></option><option>die mittlere Geschwindigkeit in den ersten 8 s</option><option>den in den ersten 8 s zurückgelegten Weg</option><option>die Beschleunigung nach 8 s</option></select>.</div>
+<details class="hint"><summary>Ansatz</summary><div><p>Jeder Summand ist „Geschwindigkeit mal Zeit“ für ein 2-Sekunden-Stück. Achte auf die Einheit: $\frac{\text{m}}{\text{s}}\cdot\text{s}$.</p></div></details>
+<details class="cp"><summary>Lösung</summary><div><p class="res"><b>Ergebnis:</b> $(0+3+5+6)\cdot2=28$. Geschwindigkeit mal Zeit ist ein Weg: etwa 28 m in den ersten 8 s. Mit immer feinerer Unterteilung wird daraus $\int_0^8 v(t)\,dt$.</p></div></details>
+</li>
+
+<li class="gkh"><b>AN 4.2</b><span>Integrationsregeln, bestimmte Integrale berechnen</span></li>
+<li class="task" id="an42a" data-gk="AN 4.2" data-f="halboffen" data-title="Bestimmtes Integral">
+<div class="q"><p>Gegeben ist ein bestimmtes Integral.</p>
+<p class="as">Berechnen Sie $\displaystyle\int_1^3 (3x^2-2x)\,dx$.</p></div>
+<div class="in"><label>Wert <input type="text" data-a="18"></label></div>
 <details class="hint"><summary>Ansatz</summary><div><p>Stammfunktion bilden (Exponent um 1 erhöhen, durch den neuen Exponenten teilen), dann obere Grenze einsetzen minus untere Grenze einsetzen.</p></div></details>
 <details class="cp"><summary>Lösungsweg ClassPad</summary><div>
 <ol><li><code>Main</code> → <code>Keyboard</code> → <code>Math2</code> → Integral-Schablone <code>∫</code> antippen (die mit den Kästchen für die Grenzen).</li>
@@ -794,11 +1408,29 @@ body.notoc main{margin:0 auto!important}
 <p class="res"><b>Ergebnis:</b> $F(x)=x^3-x^2$; $F(3)-F(1)=(27-9)-(1-1)=18$.</p></div></details>
 </li>
 
-<li class="task" data-k="AN4" data-t="Graph · Zahlen">
-<div class="q"><p>Gegeben ist $f(x)=x^2-2x$. Die Abbildung zeigt die Flächenstücke, die der Graph im Intervall $[0;3]$ mit der $x$-Achse einschließt.</p>
-<figure class="plot" id="p5"></figure>
-<p>a) Berechne $\int_0^3 f(x)\,dx$. &nbsp; b) Berechne den gesamten Flächeninhalt der markierten Flächenstücke (zwei Dezimalstellen).</p></div>
-<p class="in"><label>a) Integral <input type="text" data-a="0" data-tol="0.005"></label><label>b) Flächeninhalt <input type="text" data-a="2.667" data-tol="0.011"></label></p>
+<li class="task" id="an42b" data-gk="AN 4.2" data-f="halboffen" data-title="Stammfunktion durch einen Punkt">
+<div class="q"><p>Gegeben ist die Funktion $f$ mit $f(x)=6x^2-4x+1$. $F$ ist jene Stammfunktion von $f$, für die $F(1)=5$ gilt: $F(x)=2x^3-2x^2+x+C$.</p>
+<p class="as">Ermitteln Sie $C$ und berechnen Sie $F(2)$.</p></div>
+<div class="in"><label>$C=$ <input type="text" data-a="4"></label><label>$F(2)=$ <input type="text" data-a="14"></label></div>
+<details class="hint"><summary>Ansatz</summary><div><p>Setz $x=1$ in $F(x)$ ein und verlange, dass 5 herauskommt – das ist eine Gleichung für $C$.</p></div></details>
+<details class="cp"><summary>Lösung</summary><div><p class="res"><b>Ergebnis:</b> $F(1)=2-2+1+C=1+C=5$, also $C=4$. Dann $F(2)=16-8+2+4=14$.</p></div></details>
+</li>
+
+<li class="task" id="an42d" data-gk="AN 4.2" data-f="halboffen" data-title="Integrale mit e und sin">
+<div class="q"><p>Gegeben sind zwei bestimmte Integrale.</p>
+<p class="as">Berechnen Sie die beiden Integrale (das erste auf zwei Dezimalstellen).</p></div>
+<div class="in"><label>$\displaystyle\int_0^1 e^{2x}\,dx\approx$ <input type="text" data-a="3.19" data-tol="0.011"></label><label>$\displaystyle\int_0^{\pi}\sin(x)\,dx=$ <input type="text" data-a="2"></label></div>
+<details class="hint"><summary>Ansatz</summary><div><p>$\int e^{k\cdot x}dx=\frac1k\cdot e^{k\cdot x}$ – beim Integrieren wird durch den inneren Faktor <i>dividiert</i>. Eine Stammfunktion von $\sin(x)$ ist $-\cos(x)$.</p></div></details>
+<details class="cp"><summary>Lösungsweg ClassPad</summary><div><ol><li>Statusleiste: <code>2π</code> (Bogenmaß).</li><li><code>Main</code> → <code>Math2</code> → <code>∫</code>-Schablone: von <code>0</code> bis <code>1</code>, <code>e^(2x)</code>, <code>x</code> → $\frac{e^2-1}{2}$, als Dezimalzahl 3,1945…</li><li><code>∫</code>-Schablone: von <code>0</code> bis <code>π</code>, <code>sin(x)</code>, <code>x</code> → 2</li></ol>
+<p class="res"><b>Ergebnis:</b> $\left[\frac12e^{2x}\right]_0^1=\frac{e^2-1}{2}\approx3{,}19$ und $\left[-\cos(x)\right]_0^{\pi}=1-(-1)=2$.</p></div></details>
+</li>
+
+<li class="gkh"><b>AN 4.3</b><span>Das bestimmte Integral im Kontext deuten</span></li>
+<li class="task" id="an43a" data-gk="AN 4.3" data-f="halboffen" data-title="Integral und Flächeninhalt">
+<div class="q"><p>Gegeben ist die Funktion $f$ mit $f(x)=x^2-2x$. Die Abbildung zeigt die Flächenstücke, die der Graph im Intervall $[0;3]$ mit der $x$-Achse einschließt.</p>
+<figure class="plot" data-r="-1,4,-2,4" data-h="300" data-f="x*x-2*x" data-fill="0,3,x*x-2*x" data-lab="-0.6,2.7,f"></figure>
+<p class="as">a) Berechnen Sie $\int_0^3 f(x)\,dx$. b) Berechnen Sie den gesamten Flächeninhalt der markierten Flächenstücke (zwei Dezimalstellen).</p></div>
+<div class="in"><label>a) Integral <input type="text" data-a="0" data-tol="0.005"></label><label>b) Flächeninhalt <input type="text" data-a="2.667" data-tol="0.011"></label></div>
 <details class="hint"><summary>Ansatz</summary><div><p>a) Einfach von 0 bis 3 integrieren. &nbsp; b) Der Graph liegt zwischen 0 und 2 <i>unter</i> der Achse. Also zwei Teile getrennt rechnen ($0$ bis $2$ und $2$ bis $3$) und die Beträge addieren.</p></div></details>
 <details class="cp"><summary>Lösungsweg ClassPad</summary><div>
 <ol><li><code>Main</code> → <code>Math2</code> → Integral-Schablone: von <code>0</code> bis <code>3</code>, <code>x^2-2x</code>, <code>x</code> → 0</li>
@@ -808,10 +1440,10 @@ body.notoc main{margin:0 auto!important}
 <p class="res"><b>Ergebnis:</b> a) $0$ – die beiden Stücke heben einander genau auf. &nbsp; b) $\frac83\approx 2{,}67$ Flächeneinheiten.</p></div></details>
 </li>
 
-<li class="task" data-k="AN4" data-t="Kontext · Zahlen">
+<li class="task" id="an43b" data-gk="AN 4.3" data-f="halboffen" data-title="Bremsweg">
 <div class="q"><p>Ein Auto bremst. Seine Geschwindigkeit $t$ Sekunden nach Bremsbeginn ist $v(t)=20-4t$ (in m/s).</p>
-<p>a) Nach wie vielen Sekunden steht das Auto? &nbsp; b) Berechne den Bremsweg.</p></div>
-<p class="in"><label>a) <input type="text" data-a="5"> s</label><label>b) <input type="text" data-a="50"> m</label></p>
+<p class="as">a) Ermitteln Sie, nach wie vielen Sekunden das Auto steht. b) Berechnen Sie den Bremsweg.</p></div>
+<div class="in"><label>a) <input type="text" data-a="5"> s</label><label>b) <input type="text" data-a="50"> m</label></div>
 <details class="hint"><summary>Ansatz</summary><div><p>a) „Steht“ heißt $v(t)=0$. &nbsp; b) Weg = Integral der Geschwindigkeit, von Bremsbeginn ($t=0$) bis zum Stillstand.</p></div></details>
 <details class="cp"><summary>Lösungsweg ClassPad</summary><div>
 <ol><li><code>Main</code>: <code>solve(20-4x=0,x)</code> → $x=5$</li>
@@ -819,10 +1451,10 @@ body.notoc main{margin:0 auto!important}
 <p class="res"><b>Ergebnis:</b> a) 5 s &nbsp; b) $\int_0^5(20-4t)\,dt=\left[20t-2t^2\right]_0^5=100-50=50$ m.</p></div></details>
 </li>
 
-<li class="task" data-k="AN4" data-t="Kontext · Zahlen">
-<div class="q"><p>Ein Wassertank enthält zu Beginn 150 Liter. Die Zuflussrate beträgt $z(t)=12-0{,}5t$ Liter pro Minute ($0\le t\le 24$).</p>
-<p>a) Wie viel Wasser fließt in den ersten 10 Minuten zu? &nbsp; b) Wie viel Wasser ist nach 10 Minuten im Tank?</p></div>
-<p class="in"><label>a) <input type="text" data-a="95"> L</label><label>b) <input type="text" data-a="245"> L</label></p>
+<li class="task" id="an43c" data-gk="AN 4.3" data-f="halboffen" data-title="Zufluss in einen Tank">
+<div class="q"><p>Ein Wassertank enthält zu Beginn 150 Liter. Die Zuflussrate beträgt $z(t)=12-0{,}5t$ Liter pro Minute ($0\le t\le24$).</p>
+<p class="as">a) Berechnen Sie, wie viel Wasser in den ersten 10 Minuten zufließt. b) Berechnen Sie, wie viel Wasser nach 10 Minuten im Tank ist.</p></div>
+<div class="in"><label>a) <input type="text" data-a="95"> L</label><label>b) <input type="text" data-a="245"> L</label></div>
 <details class="hint"><summary>Ansatz</summary><div><p>Rate integrieren ergibt die Menge: $\int_0^{10} z(t)\,dt$. Das ist aber nur, was <i>dazukommt</i> – für b) den Anfangsbestand addieren.</p></div></details>
 <details class="cp"><summary>Lösungsweg ClassPad</summary><div>
 <ol><li><code>Main</code> → <code>Math2</code> → Integral-Schablone: von <code>0</code> bis <code>10</code>, <code>12-0.5x</code>, <code>x</code> → 95</li>
@@ -830,30 +1462,129 @@ body.notoc main{margin:0 auto!important}
 <p class="res"><b>Ergebnis:</b> a) $\left[12t-0{,}25t^2\right]_0^{10}=120-25=95$ L &nbsp; b) $150+95=245$ L.</p></div></details>
 </li>
 
-<li class="task" data-k="AN4" data-t="2 aus 5">
-<div class="q"><p>$v(t)$ ist die Geschwindigkeit eines Läufers in m/s zum Zeitpunkt $t$ (in s), wobei $v(t)\ge 0$. Kreuze die beiden zutreffenden Aussagen an.</p></div>
-<ul class="mc">
-<li data-c>$\int_0^{10} v(t)\,dt$ ist der in den ersten 10 Sekunden zurückgelegte Weg in Metern.</li>
+<li class="task" id="an43d" data-gk="AN 4.3" data-f="2 aus 5" data-title="Geschwindigkeit eines Läufers">
+<div class="q"><p>$v(t)$ ist die Geschwindigkeit eines Läufers in m/s zum Zeitpunkt $t$ (in s), wobei $v(t)\ge0$.</p>
+<p class="as">Kreuzen Sie die beiden zutreffenden Aussagen an.</p></div>
+<ul class="mc" data-n="2"><li data-c>$\int_0^{10} v(t)\,dt$ ist der in den ersten 10 Sekunden zurückgelegte Weg in Metern.</li>
 <li>$\int_0^{10} v(t)\,dt$ ist die Durchschnittsgeschwindigkeit in den ersten 10 Sekunden.</li>
 <li data-c>$\frac{1}{10}\int_0^{10} v(t)\,dt$ ist die Durchschnittsgeschwindigkeit in den ersten 10 Sekunden.</li>
 <li>$v'(5)$ ist der nach 5 Sekunden zurückgelegte Weg.</li>
-<li>$\int_0^{10} v(t)\,dt$ ist die Beschleunigung nach 10 Sekunden.</li>
-</ul>
+<li>$\int_0^{10} v(t)\,dt$ ist die Beschleunigung nach 10 Sekunden.</li></ul>
 <details class="hint"><summary>Ansatz</summary><div><p>Integrieren geht von der Rate zur Gesamtmenge (Geschwindigkeit → Weg), Ableiten geht in die andere Richtung (Geschwindigkeit → Beschleunigung). Durchschnittsgeschwindigkeit = Weg durch Zeit.</p></div></details>
 <details class="cp"><summary>Lösung (kein ClassPad nötig)</summary><div>
 <p class="res"><b>Richtig sind 1 und 3.</b> Das Integral ist der Weg (m/s · s = m). Weg durch 10 s ergibt die Durchschnittsgeschwindigkeit. $v'(5)$ ist die Beschleunigung nach 5 s.</p></div></details>
 </li>
 
-<li class="task" data-k="AN4" data-t="Graph · Zahl">
-<div class="q"><p>Die Graphen von $f(x)=x^2$ und $g(x)=x+2$ schließen ein Flächenstück ein. Berechne dessen Flächeninhalt.</p>
-<figure class="plot" id="p6"></figure></div>
-<p class="in"><label>Flächeninhalt <input type="text" data-a="4.5"></label></p>
+<li class="task" id="an43e" data-gk="AN 4.3" data-f="halboffen" data-title="Weg aus dem Geschwindigkeitsdiagramm">
+<div class="q"><p>Die Abbildung zeigt die Geschwindigkeit $v$ einer Straßenbahn (in m/s) in den ersten 10 Sekunden nach dem Anfahren.</p>
+<figure class="plot" data-r="0,11,0,6" data-h="290" data-ym="2" data-xl="t in s" data-yl="v(t) in m/s" data-f="1.25*x@0,4;5@4,10" data-fill="0,4,1.25*x|4,10,5" data-lab="6.6,5.3,v"></figure>
+<p class="as">Ermitteln Sie den in diesen 10 Sekunden zurückgelegten Weg und die mittlere Geschwindigkeit in diesem Zeitraum.</p></div>
+<div class="in"><label>Weg: <input type="text" data-a="80"> m</label><label>mittlere Geschwindigkeit: <input type="text" data-a="8"> m/s</label></div>
+<details class="hint"><summary>Ansatz</summary><div><p>Der Weg ist die Fläche unter dem Geschwindigkeitsgraphen: ein Dreieck (0 bis 4 s) und ein Rechteck (4 bis 10 s). Achte auf die Beschriftung der Hochachse. Mittlere Geschwindigkeit = Weg durch Zeit.</p></div></details>
+<details class="cp"><summary>Lösung</summary><div><p class="res"><b>Ergebnis:</b> Dreieck $\frac{4\cdot10}{2}=20$ m, Rechteck $6\cdot10=60$ m, zusammen $\int_0^{10}v(t)\,dt=80$ m. Mittlere Geschwindigkeit $\frac{80}{10}=8$ m/s.</p></div></details>
+</li>
+
+<li class="task" id="an43f" data-gk="AN 4.3" data-f="2 aus 5" data-title="Flächen über und unter der Achse">
+<div class="q"><p>Der Graph der Funktion $f$ schließt mit der $x$-Achse zwischen den Nullstellen $0$, $2$ und $5$ zwei Flächenstücke ein. $A_1$ und $A_2$ sind deren (positive) Flächeninhalte.</p>
+<figure class="plot" data-r="-1,6,-4,3" data-h="290" data-f="0.3*x*(x-2)*(x-5)" data-fill="0,5,0.3*x*(x-2)*(x-5)" data-lab="0.72,0.4,A₁|3.3,-1.25,A₂|5.5,1.4,f"></figure>
+<p class="as">Kreuzen Sie die beiden zutreffenden Gleichungen an.</p></div>
+<ul class="mc" data-n="2"><li data-c>$\int_0^2 f(x)\,dx=A_1$</li>
+<li>$\int_2^5 f(x)\,dx=A_2$</li>
+<li>$\int_0^5 f(x)\,dx=A_1+A_2$</li>
+<li data-c>$\int_0^5 f(x)\,dx=A_1-A_2$</li>
+<li>$\int_0^5 |f(x)|\,dx=A_1-A_2$</li></ul>
+<details class="hint"><summary>Ansatz</summary><div><p>Das Integral zählt Flächen über der Achse positiv und Flächen unter der Achse negativ. Der Betrag $|f(x)|$ klappt alles nach oben.</p></div></details>
+<details class="cp"><summary>Lösung</summary><div><p class="res"><b>Richtig sind 1 und 4.</b> $\int_2^5 f(x)\,dx=-A_2$ (Fläche unter der Achse). Über das ganze Intervall ergibt sich $A_1-A_2$; den gesamten Flächeninhalt $A_1+A_2$ bekommt man mit $\int_0^5|f(x)|\,dx$.</p></div></details>
+</li>
+
+<li class="task" id="an43g" data-gk="AN 4.3" data-f="halboffen" data-title="Fläche zwischen zwei Graphen">
+<div class="q"><p>Die Graphen der Funktionen $f$ und $g$ mit $f(x)=x^2$ und $g(x)=x+2$ schließen ein Flächenstück ein.</p>
+<figure class="plot" data-r="-3,4,-1,6" data-h="330" data-yl="y" data-f="x*x;x+2" data-fill="-1,2,x+2,x*x" data-lab="-2.55,5.2,f|3.2,4.6,g"></figure>
+<p class="as">Berechnen Sie den Inhalt dieses Flächenstücks.</p></div>
+<div class="in"><label>Flächeninhalt <input type="text" data-a="4.5"></label></div>
 <details class="hint"><summary>Ansatz</summary><div><p>Zuerst die Schnittstellen: $f(x)=g(x)$. Das sind die Grenzen. Dann $\int (g(x)-f(x))\,dx$, weil $g$ im eingeschlossenen Bereich oben liegt.</p></div></details>
 <details class="cp"><summary>Lösungsweg ClassPad</summary><div>
 <ol><li><code>Main</code>: <code>solve(x^2=x+2,x)</code> → $x=-1$ oder $x=2$</li>
 <li><code>Math2</code> → Integral-Schablone: von <code>-1</code> bis <code>2</code>, <code>x+2-x^2</code>, <code>x</code> → $\frac92$</li></ol>
 <p class="res"><b>Ergebnis:</b> $\int_{-1}^{2}(x+2-x^2)\,dx=\left[\frac{x^2}{2}+2x-\frac{x^3}{3}\right]_{-1}^{2}=\frac{10}{3}-\left(-\frac{7}{6}\right)=4{,}5$.</p></div></details>
 </li>
+
+</ol>
+</section>
+
+<section style="--c:#6b5640">
+<h2 id="T2">Teil 2 <small>Kontextaufgaben mit mehreren Teilaufgaben</small></h2>
+<div class="pt"><p>Im zweiten Teil der Schularbeit hängen mehrere Teilaufgaben an einem gemeinsamen Sachzusammenhang. Jede Teilaufgabe wird einzeln bewertet – kommst du bei einer nicht weiter, mach einfach bei der nächsten weiter.</p></div>
+<ol class="tasks">
+<li class="ctx"><h3>Wirkstoffabbau</h3>
+<p>Die Menge eines Wirkstoffs im Blut (in mg) $t$ Stunden nach der Einnahme wird durch $m(t)=120\cdot e^{-0{,}2\cdot t}$ beschrieben.</p></li>
+<li class="task" id="t21a" data-gk="a)" data-f="FA 5.5" data-title="Wirkstoffabbau: Halbwertszeit">
+<div class="q"><p class="as">Berechnen Sie die Halbwertszeit des Wirkstoffs (zwei Dezimalstellen).</p></div>
+<div class="in"><label><input type="text" data-a="3.47" data-tol="0.011"> h</label></div>
+<details class="hint"><summary>Ansatz</summary><div><p>Halbwertszeit heißt: Es ist nur mehr die Hälfte da, also $e^{-0{,}2\cdot t}=0{,}5$ lösen. Der Startwert 120 spielt keine Rolle.</p></div></details>
+<details class="cp"><summary>Lösungsweg ClassPad</summary><div><ol><li><code>Main</code>: <code>solve(e^(-0.2x)=0.5,x)</code> → $x=5\cdot\ln(2)$, als Dezimalzahl 3,4657…</li></ol>
+<p class="res"><b>Ergebnis:</b> $t=\frac{\ln 2}{0{,}2}\approx3{,}47$ Stunden.</p></div></details>
+</li>
+
+<li class="task" id="t21b" data-gk="b)" data-f="AN 1.3" data-title="Wirkstoffabbau: mittlere Änderungsrate">
+<div class="q"><p class="as">Berechnen Sie die mittlere Änderungsrate von $m$ im Zeitintervall $[0;5]$ (zwei Dezimalstellen).</p></div>
+<div class="in"><label><input type="text" data-a="-15.17" data-tol="0.011"> mg/h</label></div>
+<details class="hint"><summary>Ansatz</summary><div><p>Intervall → Differenzenquotient $\frac{m(5)-m(0)}{5-0}$. Das Ergebnis ist negativ, weil die Menge abnimmt.</p></div></details>
+<details class="cp"><summary>Lösungsweg ClassPad</summary><div><ol><li><code>Main</code>: <code>Define f(x)=120e^(-0.2x)</code></li><li><code>(f(5)-f(0))/5</code> → $-15{,}17$ (in eine Dezimalzahl umwandeln)</li></ol>
+<p class="res"><b>Ergebnis:</b> $\frac{44{,}15-120}{5}\approx-15{,}17$ mg/h: Im Mittel nimmt die Wirkstoffmenge in den ersten 5 Stunden um ca. 15,17 mg pro Stunde ab.</p></div></details>
+</li>
+
+<li class="task" id="t21c" data-gk="c)" data-f="AN 1.3 · Deutung" data-title="Wirkstoffabbau: momentane Änderungsrate">
+<div class="q"><p class="as">Berechnen Sie $m'(5)$ (zwei Dezimalstellen) und interpretieren Sie das Ergebnis im gegebenen Sachzusammenhang unter Angabe der Einheit.</p></div>
+<div class="in"><label>$m'(5)\approx$ <input type="text" data-a="-8.83" data-tol="0.011"></label></div>
+<div class="open"><div class="osol"><b>Musterlösung:</b> 5 Stunden nach der Einnahme nimmt die Wirkstoffmenge im Blut momentan um ca. 8,83 mg pro Stunde ab.</div></div>
+<details class="hint"><summary>Ansatz</summary><div><p>$[e^{k\cdot t}]'=k\cdot e^{k\cdot t}$, also $m'(t)=120\cdot(-0{,}2)\cdot e^{-0{,}2t}$. In die Deutung gehören: Zeitpunkt, „momentan“, Zu- oder Abnahme und die Einheit mg pro Stunde.</p></div></details>
+<details class="cp"><summary>Lösungsweg ClassPad</summary><div><ol><li><code>Main</code>: <code>diff(120e^(-0.2x),x,1,5)</code> → $-8{,}829…$</li></ol>
+<p class="res"><b>Ergebnis:</b> $m'(5)=-24\cdot e^{-1}\approx-8{,}83$ mg/h.</p></div></details>
+</li>
+
+<li class="task" id="t21d" data-gk="d)" data-f="FA 5.3" data-title="Wirkstoffabbau: Abnahme in Prozent">
+<div class="q"><p class="as">Berechnen Sie, um wie viel Prozent die Wirkstoffmenge pro Stunde abnimmt (zwei Dezimalstellen).</p></div>
+<div class="in"><label><input type="text" data-a="18.13" data-tol="0.011"> %</label></div>
+<details class="hint"><summary>Ansatz</summary><div><p>Schreib die Funktion als $120\cdot b^{t}$ mit $b=e^{-0{,}2}$. Pro Stunde bleiben $b$ (als Anteil) – die Abnahme ist $1-b$.</p></div></details>
+<details class="cp"><summary>Lösungsweg ClassPad</summary><div><ol><li><code>Main</code>: <code>1-e^(-0.2)</code> → 0,18127… (in eine Dezimalzahl umwandeln)</li></ol>
+<p class="res"><b>Ergebnis:</b> $b=e^{-0{,}2}\approx0{,}8187$; pro Stunde nimmt die Menge um etwa 18,13 % ab (nicht um 20 %).</p></div></details>
+</li>
+
+<li class="ctx"><h3>Lärmschutzwall</h3>
+<p>Der Querschnitt eines 15 m breiten Lärmschutzwalls wird durch den Graphen der Funktion $h$ mit $h(x)=-0{,}004\cdot x^3+0{,}06\cdot x^2$ für $0\le x\le15$ beschrieben ($x$ ist die waagrechte Entfernung vom linken Rand in m, $h(x)$ die Höhe in m).</p>
+<figure class="plot" data-r="0,16,0,3" data-h="210" data-ls="2" data-lsy="1" data-xl="x in m" data-yl="h(x) in m" data-f="-0.004*x*x*x+0.06*x*x@0,15"></figure></li>
+<li class="task" id="t22a" data-gk="a)" data-f="AN 3.3" data-title="Lärmschutzwall: höchster Punkt">
+<div class="q"><p class="as">Ermitteln Sie, an welcher Stelle der Wall am höchsten ist, und geben Sie seine maximale Höhe an.</p></div>
+<div class="in"><label>$x=$ <input type="text" data-a="10"> m</label><label>Höhe: <input type="text" data-a="2"> m</label></div>
+<details class="hint"><summary>Ansatz</summary><div><p>Höchster Punkt: $h'(x)=0$ lösen. Die Lösung $x=0$ ist der linke Rand – gesucht ist die andere. Die Höhe bekommst du durch Einsetzen in $h$.</p></div></details>
+<details class="cp"><summary>Lösungsweg ClassPad</summary><div><ol><li><code>Main</code>: <code>Define f(x)=-0.004x^3+0.06x^2</code></li><li><code>solve(diff(f(x),x)=0,x)</code> → $x=0$ oder $x=10$</li><li><code>f(10)</code> → 2</li></ol>
+<p class="res"><b>Ergebnis:</b> $h'(x)=-0{,}012x^2+0{,}12x=0$ ergibt $x=10$; $h(10)=-4+6=2$ m.</p></div></details>
+</li>
+
+<li class="task" id="t22b" data-gk="b)" data-f="AN 3.3" data-title="Lärmschutzwall: steilste Stelle">
+<div class="q"><p class="as">Ermitteln Sie, an welcher Stelle der Wall am steilsten ansteigt, und berechnen Sie die Steigung an dieser Stelle.</p></div>
+<div class="in"><label>$x=$ <input type="text" data-a="5"> m</label><label>Steigung: <input type="text" data-a="0.3"></label></div>
+<details class="hint"><summary>Ansatz</summary><div><p>„Am steilsten“ heißt: Die Steigung $h'$ ist am größten – das ist die Wendestelle, also $h''(x)=0$. Die Steigung dort ist $h'$ an dieser Stelle.</p></div></details>
+<details class="cp"><summary>Lösungsweg ClassPad</summary><div><ol><li><code>Main</code>: <code>solve(diff(f(x),x,2)=0,x)</code> → $x=5$</li><li><code>diff(f(x),x,1,5)</code> → $\frac{3}{10}$</li></ol>
+<p class="res"><b>Ergebnis:</b> $h''(x)=-0{,}024x+0{,}12=0$ ergibt $x=5$; $h'(5)=-0{,}3+0{,}6=0{,}3$ (das sind 30 % Steigung).</p></div></details>
+</li>
+
+<li class="task" id="t22c" data-gk="c)" data-f="AN 4.3" data-title="Lärmschutzwall: Querschnittsfläche">
+<div class="q"><p class="as">Berechnen Sie den Inhalt der Querschnittsfläche des Walls (in m², zwei Dezimalstellen).</p></div>
+<div class="in"><label><input type="text" data-a="16.875" data-tol="0.011"> m²</label></div>
+<details class="hint"><summary>Ansatz</summary><div><p>Die Querschnittsfläche liegt zwischen dem Graphen und der $x$-Achse von 0 bis 15 – also ein bestimmtes Integral.</p></div></details>
+<details class="cp"><summary>Lösungsweg ClassPad</summary><div><ol><li><code>Main</code> → <code>Math2</code> → <code>∫</code>-Schablone: von <code>0</code> bis <code>15</code>, <code>f(x)</code>, <code>x</code> → 16,875</li></ol>
+<p class="res"><b>Ergebnis:</b> $\int_0^{15}h(x)\,dx=\left[-0{,}001x^4+0{,}02x^3\right]_0^{15}=-50{,}625+67{,}5=16{,}875$ m².</p></div></details>
+</li>
+
+<li class="task" id="t22d" data-gk="d)" data-f="AN 4.3" data-title="Lärmschutzwall: Erdvolumen">
+<div class="q"><p class="as">Der Wall ist 40 m lang und hat überall denselben Querschnitt. Berechnen Sie, wie viele Kubikmeter Erde er enthält.</p></div>
+<div class="in"><label><input type="text" data-a="675" data-tol="0.5"> m³</label></div>
+<details class="hint"><summary>Ansatz</summary><div><p>Volumen = Querschnittsfläche mal Länge.</p></div></details>
+<details class="cp"><summary>Lösung</summary><div><p class="res"><b>Ergebnis:</b> $16{,}875\cdot40=675$ m³.</p></div></details>
+</li>
+
 </ol>
 </section>
 
@@ -862,90 +1593,134 @@ body.notoc main{margin:0 auto!important}
 
 <script>
 "use strict";
-const PLOTS={};
+const LS="mathe-sa-2",OLD="mathe-sa-1";
+const MIG={"t-FA1-1":"fa14a","t-FA1-2":"fa11a","t-FA1-3":"fa22a","t-FA1-4":"fa22b","t-FA1-5":"fa23a","t-FA3-1":"fa32a","t-FA3-2":"fa32b","t-FA3-4":"fa4u","t-FA3-5":"fa4r","t-FA5-1":"fa52a","t-FA5-2":"fa55a","t-FA5-3":"fa53a","t-FA5-4":"fa52b","t-FA5-5":"fa51a","t-FA6-1":"fa61a","t-FA6-2":"fa63a","t-FA6-3":"fa63b","t-FA6-4":"fa64a","t-AN1-1":"an11a","t-AN1-2":"an13a","t-AN1-3":"an13b","t-AN1-4":"an13c","t-AN2-1":"an21a","t-AN2-2":"an33a","t-AN2-3":"an32a","t-AN2-4":"an33b","t-AN2-5":"an21t","t-AN4-1":"an42a","t-AN4-2":"an43a","t-AN4-3":"an43b","t-AN4-4":"an43c","t-AN4-5":"an43d","t-AN4-6":"an43g"};
+let S={v:{},ok:{}};
+try{
+  const raw=localStorage.getItem(LS);
+  if(raw)S=Object.assign(S,JSON.parse(raw));
+  else{const o=JSON.parse(localStorage.getItem(OLD)||"null");
+    if(o){for(const k in o.v||{}){const i=k.lastIndexOf("."),n=MIG[k.slice(0,i)];if(n)S.v[n+k.slice(i)]=o.v[k]}
+      for(const k in o.ok||{})if(MIG[k])S.ok[MIG[k]]=o.ok[k]}}
+}catch(e){}
+const save=()=>{try{localStorage.setItem(LS,JSON.stringify(S))}catch(e){}};
 
-PLOTS.p1={x:[-3,5],y:[-5,4],h:340,f:[{fn:x=>-0.5*x*x+x+2.5,lab:[2.1,3.2,"f"]}]};
-PLOTS.p2={x:[-3,5],y:[-4,4],h:310,f:[{fn:x=>0.25*x*x*x-0.75*x*x-1.5*x+2,lab:[4.25,2.6,"f"]}]};
-PLOTS.p3={x:[-0.5,6.9],y:[-4,4],h:270,xt:[[Math.PI/2,"π/2"],[Math.PI,"π"],[1.5*Math.PI,"3π/2"],[2*Math.PI,"2π"]],f:[{fn:x=>3*Math.sin(2*x),lab:[1.25,2.3,"f"]}]};
-PLOTS.p4={x:[-3,5],y:[-3,4],h:280,yl:"f′(x)",f:[{fn:x=>0.5*(x+1)*(x-3),lab:[3.75,2.6,"f′"]}]};
-PLOTS.p5={x:[-1,4],y:[-2,4],h:300,fill:[{a:0,b:3,fn:x=>x*x-2*x}],f:[{fn:x=>x*x-2*x,lab:[-0.6,2.7,"f"]}]};
-PLOTS.p6={x:[-3,4],y:[-1,6],h:330,yl:"y",fill:[{a:-1,b:2,fn:x=>x+2,g:x=>x*x}],f:[{fn:x=>x*x,lab:[-2.55,5.2,"f"]},{fn:x=>x+2,lab:[3.2,4.6,"g"]}]};
-
-function plot(id,c){
-  const el=document.getElementById(id);if(!el)return;
-  const W=480,H=c.h||300,p=16,[x0,x1]=c.x,[y0,y1]=c.y;
-  const X=x=>+(p+(x-x0)/(x1-x0)*(W-2*p)).toFixed(1),Y=y=>+(H-p-(y-y0)/(y1-y0)*(H-2*p)).toFixed(1);
-  const mi=v=>String(v).replace("-","−");
-  const xt=c.xt||[],yt=[];
-  if(!c.xt)for(let v=Math.ceil(x0);v<=Math.floor(x1);v++)xt.push([v,mi(v)]);
-  for(let v=Math.ceil(y0);v<=Math.floor(y1);v++)yt.push([v,mi(v)]);
-  let s=`<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Funktionsgraph"><defs><clipPath id="${id}c"><rect x="${p}" y="${p}" width="${W-2*p}" height="${H-2*p}"/></clipPath></defs>`;
-  for(const[v]of xt)s+=`<line class="g" x1="${X(v)}" x2="${X(v)}" y1="${Y(y0)}" y2="${Y(y1)}"/>`;
-  for(const[v]of yt)s+=`<line class="g" x1="${X(x0)}" x2="${X(x1)}" y1="${Y(v)}" y2="${Y(v)}"/>`;
-  const path=(fn,a,b)=>{let d="";for(let i=0;i<=300;i++){const x=a+(b-a)*i/300;d+=(i?"L":"M")+X(x)+" "+Y(Math.max(y0-9,Math.min(y1+9,fn(x))))}return d};
-  for(const r of c.fill||[]){const g=r.g||(()=>0);let d=path(r.fn,r.a,r.b);for(let i=300;i>=0;i--){const x=r.a+(r.b-r.a)*i/300;d+="L"+X(x)+" "+Y(g(x))}s+=`<path class="ar" d="${d}Z"/>`}
-  s+=`<line class="a" x1="${X(x0)}" x2="${X(x1)}" y1="${Y(0)}" y2="${Y(0)}"/><path d="M${X(x1)+7} ${Y(0)}l-9 -4v8z"/>`;
-  s+=`<line class="a" x1="${X(0)}" x2="${X(0)}" y1="${Y(y0)}" y2="${Y(y1)}"/><path d="M${X(0)} ${Y(y1)-7}l-4 9h8z"/>`;
+/* ---------- Graphen ---------- */
+const FN=(e,v)=>new Function(v||"x","with(Math){return("+e+")}");
+const piLab=(k,half)=>{if(!half)return (k===1?"":k===-1?"−":String(k).replace("-","−"))+"π";
+  if(k%2===0)return piLab(k/2,false);return (k===1?"":k===-1?"−":String(k).replace("-","−"))+"π/2"};
+let plotN=0;
+function plot(el){
+  const d=el.dataset,mini=el.classList.contains("mini"),o=(d.o||"").split(" ");
+  const [x0,x1,y0,y1]=d.r.split(",").map(Number);
+  const nolab=o.includes("nolab"),nogrid=o.includes("nogrid");
+  const W=mini?230:480,H=+(d.h||(mini?172:300));
+  const pl=(x0>=0&&!nolab)?(mini?24:36):(mini?9:16),pr=mini?13:19,pt=mini?13:17,pb=(y0>=0&&!nolab)?(mini?19:25):(mini?9:16);
+  const X=x=>+(pl+(x-x0)/(x1-x0)*(W-pl-pr)).toFixed(1),Y=y=>+(H-pb-(y-y0)/(y1-y0)*(H-pt-pb)).toFixed(1);
+  const fmt=v=>String(+(+v).toFixed(4)).replace("-","−").replace(".",",");
+  const xm=+(d.xm||1),ym=+(d.ym||1),ls=+(d.ls||1),lsy=+(d.lsy||d.ls||1),xt=[],yt=[];
+  if(d.xt){const half=d.xt==="pi",st=half?Math.PI/2:Math.PI;for(let k=Math.ceil(x0/st);k*st<=x1+1e-9;k++)if(k)xt.push([k*st,piLab(k,half)])}
+  else for(let v=Math.ceil(x0);v<=Math.floor(x1);v++)xt.push([v,v%ls?"":fmt(v*xm)]);
+  for(let v=Math.ceil(y0);v<=Math.floor(y1);v++)yt.push([v,v%lsy?"":fmt(v*ym)]);
+  const id="pc"+(++plotN),clip=`clip-path="url(#${id})"`,R=y1-y0,N=mini?180:340;
+  let s=`<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="${d.alt||"Funktionsgraph"}"><defs><clipPath id="${id}"><rect x="${pl}" y="${pt}" width="${W-pl-pr}" height="${H-pt-pb}"/></clipPath></defs>`;
+  if(!nogrid){for(const[v]of xt)s+=`<line class="g" x1="${X(v)}" x2="${X(v)}" y1="${Y(y0)}" y2="${Y(y1)}"/>`;
+    for(const[v]of yt)s+=`<line class="g" x1="${X(x0)}" x2="${X(x1)}" y1="${Y(v)}" y2="${Y(v)}"/>`}
+  const path=(fn,a,b)=>{let p="",pen=false;for(let i=0;i<=N;i++){const x=a+(b-a)*i/N,y=fn(x);
+    if(!isFinite(y)||y<y0-R||y>y1+R){pen=false;continue}p+=(pen?"L":"M")+X(x)+" "+Y(y);pen=true}return p};
+  for(const f of (d.fill||"").split("|").filter(Boolean)){const q=f.split(","),a=+q[0],b=+q[1],fn=FN(q[2]),g=FN(q[3]||"0");let p="";
+    for(let i=0;i<=N;i++){const x=a+(b-a)*i/N;p+=(i?"L":"M")+X(x)+" "+Y(fn(x))}
+    for(let i=N;i>=0;i--){const x=a+(b-a)*i/N;p+="L"+X(x)+" "+Y(g(x))}
+    s+=`<path class="ar" ${clip} d="${p}Z"/>`}
+  if(d.bars){const q=d.bars.split(","),a=+q[0],b=+q[1],n=+q[2],fn=FN(q[4]),w=(b-a)/n;
+    for(let i=0;i<n;i++){const xl=a+i*w,h=fn(q[3]==="l"?xl:xl+w);if(h>0)s+=`<rect class="bar" x="${X(xl)}" y="${Y(h)}" width="${(X(xl+w)-X(xl)).toFixed(1)}" height="${(Y(0)-Y(h)).toFixed(1)}"/>`}}
+  const Y0=Y(Math.min(Math.max(0,y0),y1)),X0=X(Math.min(Math.max(0,x0),x1));
+  s+=`<line class="a" x1="${X(x0)}" x2="${X(x1)+4}" y1="${Y0}" y2="${Y0}"/><path d="M${X(x1)+10} ${Y0}l-8 -3.5v7z"/>`;
+  s+=`<line class="a" x1="${X0}" x2="${X0}" y1="${Y(y0)}" y2="${Y(y1)-4}"/><path d="M${X0} ${Y(y1)-10}l-3.5 8h7z"/>`;
   const halo=`style="paint-order:stroke;stroke:#fff;stroke-width:3px"`;
-  for(const[v,l]of xt)if(Math.abs(v)>1e-9)s+=`<line class="a" x1="${X(v)}" x2="${X(v)}" y1="${Y(0)-3}" y2="${Y(0)+3}"/><text ${halo} x="${X(v)}" y="${Y(0)+16}" text-anchor="middle">${l}</text>`;
-  for(const[v,l]of yt)if(v!==0&&v<y1)s+=`<line class="a" x1="${X(0)-3}" x2="${X(0)+3}" y1="${Y(v)}" y2="${Y(v)}"/><text ${halo} x="${X(0)-7}" y="${Y(v)+4}" text-anchor="end">${l}</text>`;
-  s+=`<text class="ax" ${halo} x="${X(x1)-2}" y="${Y(0)-8}" text-anchor="end">${c.xl||"x"}</text><text class="ax" ${halo} x="${X(0)+9}" y="${Y(y1)+6}">${c.yl||"f(x)"}</text>`;
-  for(const f of c.f){s+=`<path class="cv" clip-path="url(#${id}c)" d="${path(f.fn,x0,x1)}"/>`;if(f.lab)s+=`<text class="lab" ${halo} x="${X(f.lab[0])}" y="${Y(f.lab[1])}">${f.lab[2]}</text>`}
+  if(!nolab){
+    for(const[v,l]of xt)if(Math.abs(v)>1e-9){s+=`<line class="a" x1="${X(v)}" x2="${X(v)}" y1="${Y0-3}" y2="${Y0+3}"/>`;if(l)s+=`<text ${halo} x="${X(v)}" y="${Y0+(mini?12:16)}" text-anchor="middle">${l}</text>`}
+    for(const[v,l]of yt)if(v!==0&&v<y1){s+=`<line class="a" x1="${X0-3}" x2="${X0+3}" y1="${Y(v)}" y2="${Y(v)}"/>`;if(l)s+=`<text ${halo} x="${X0-6}" y="${Y(v)+(mini?3.5:4)}" text-anchor="end">${l}</text>`}}
+  const xl=d.xl||"x",yl=d.yl===undefined?(mini?"":"f(x)"):d.yl;
+  s+=`<text class="ax" ${halo} x="${X(x1)+3}" y="${Y0-7}" text-anchor="end">${xl}</text>`;
+  if(yl)s+=`<text class="ax" ${halo} x="${X0+8}" y="${Y(y1)+1}">${yl}</text>`;
+  (d.f||"").split(";").filter(Boolean).forEach((e,i)=>{const[ex,dom]=e.split("@"),[a,b]=dom?dom.split(",").map(Number):[x0,x1];
+    s+=`<path class="cv${i&&!dom?" c2":""}" ${clip} d="${path(FN(ex),a,b)}"/>`});
+  for(const e of (d.par||"").split("|").filter(Boolean)){const q=e.split(";"),fx=FN(q[0],"t"),fy=FN(q[1],"t"),a=+q[2],b=+q[3];let p="";
+    for(let i=0;i<=N;i++){const t=a+(b-a)*i/N;p+=(i?"L":"M")+X(fx(t))+" "+Y(fy(t))}
+    s+=`<path class="cv" ${clip} d="${p}"/>`}
+  for(const e of (d.pts||"").split("|").filter(Boolean)){const[a,b]=e.split(",").map(Number);s+=`<circle class="pt0" cx="${X(a)}" cy="${Y(b)}" r="3.4"/>`}
+  for(const e of (d.lab||"").split("|").filter(Boolean)){const q=e.split(",");s+=`<text class="lab" ${halo} x="${X(+q[0])}" y="${Y(+q[1])}">${q.slice(2).join(",")}</text>`}
   el.innerHTML=s+"</svg>";
 }
 
-const LS="mathe-sa-1";let S={v:{},ok:{}};
-try{S=Object.assign(S,JSON.parse(localStorage.getItem(LS)||"{}"))}catch(e){}
-const save=()=>{try{localStorage.setItem(LS,JSON.stringify(S))}catch(e){}};
-const NAME={FA1:"FA 1",FA2:"FA 2",FA3:"FA 3",FA4:"FA 4",FA5:"FA 5",FA6:"FA 6",AN1:"AN 1",AN2:"AN 2",AN3:"AN 3",AN4:"AN 4"};
-function num(t){t=String(t).trim().replace(/\s/g,"").replace(/−/g,"-").replace(/,/g,".").replace(/[%€a-zA-Z]+$/,"");
+/* ---------- Prüfen ---------- */
+function num(t){t=String(t).trim().replace(/\s/g,"").replace(/−/g,"-").replace(/,/g,".").replace(/[%€°a-zA-Z²³\/]+$/,m=>/^\/\d/.test(m)?m:"");
   if(/^-?\d*\.?\d+\/\d*\.?\d+$/.test(t)){const[a,b]=t.split("/");return a/b}
   return /^-?\d*\.?\d+$/.test(t)?parseFloat(t):null}
+const mark=(e,ok)=>{e.classList.toggle("good",ok);e.classList.toggle("bad",!ok)};
 function progress(){
-  const ts=[...document.querySelectorAll(".task")];let all=0;
-  for(const a of document.querySelectorAll("#toc a[data-k]")){const k=ts.filter(t=>t.dataset.k===a.dataset.k),d=k.filter(t=>S.ok[t.id]===true).length;all+=d;
-    a.querySelector("i").textContent=d+"/"+k.length;a.classList.toggle("done",d===k.length)}
-  document.getElementById("prog").textContent=all+" von "+ts.length+" Aufgaben gelöst";
-  for(const t of ts){t.classList.toggle("ok",S.ok[t.id]===true);t.querySelector(".st").textContent=S.ok[t.id]===true?"✓ gelöst":""}
+  const ts=[...document.querySelectorAll(".task")];
+  for(const a of document.querySelectorAll("#toc a[data-k]")){const k=ts.filter(t=>t.dataset.k===a.dataset.k),n=k.filter(t=>S.ok[t.id]===true).length;
+    a.querySelector("i").textContent=n+"/"+k.length;a.classList.toggle("done",k.length>0&&n===k.length)}
+  document.getElementById("prog").textContent=ts.filter(t=>S.ok[t.id]===true).length+" von "+ts.length+" Aufgaben gelöst";
+  for(const t of ts){const ok=S.ok[t.id]===true;t.classList.toggle("ok",ok);t.querySelector(".st").textContent=ok?"✓ gelöst":""}
 }
 function check(t){
-  const fb=t.querySelector(".fb");let right=0,total=0,empty=true;
-  for(const i of t.querySelectorAll("input[type=text]")){total++;const v=num(i.value),a=+i.dataset.a,tol=i.dataset.tol?+i.dataset.tol:Math.max(0.011,Math.abs(a)*0.002);
-    if(i.value.trim())empty=false;const ok=v!==null&&Math.abs(v-a)<=tol;right+=ok;i.classList.toggle("good",ok);i.classList.toggle("bad",!ok)}
-  for(const s of t.querySelectorAll("select")){total++;if(s.value)empty=false;const ok=s.value===s.dataset.a;right+=ok;s.classList.toggle("good",ok);s.classList.toggle("bad",!ok)}
-  const mc=t.querySelector("ul.mc");let mcBad=false;
-  if(mc){total++;const li=[...mc.children],sel=li.filter(l=>l.querySelector("input").checked);if(sel.length)empty=false;
-    const ok=li.every(l=>l.querySelector("input").checked===l.hasAttribute("data-c"));right+=ok;mcBad=!ok;
-    li.forEach(l=>{l.classList.remove("good","bad");if(ok&&l.querySelector("input").checked)l.classList.add("good")});
-    if(!ok&&sel.length!==2){fb.className="fb n";fb.textContent="Es sind genau zwei Aussagen anzukreuzen.";return}}
-  if(empty){t.querySelectorAll(".good,.bad").forEach(e=>e.classList.remove("good","bad"));fb.className="fb n";fb.textContent="Zuerst etwas eingeben.";return}
+  const fb=t.querySelector(".fb"),msg=[];let right=0,total=0,any=false;
+  t.querySelectorAll("input[type=text]").forEach(i=>{total++;const a=+i.dataset.a,v=num(i.value),tol=i.dataset.tol?+i.dataset.tol:Math.max(0.011,Math.abs(a)*0.002);
+    if(i.value.trim())any=true;const ok=v!==null&&Math.abs(v-a)<=tol;right+=ok;mark(i,ok)});
+  t.querySelectorAll("select").forEach(s=>{total++;if(s.value)any=true;const ok=s.value===s.dataset.a;right+=ok;mark(s,ok)});
+  t.querySelectorAll("ul.mc").forEach(mc=>{total++;const li=[...mc.children],sel=li.filter(l=>l.querySelector("input").checked),n=mc.dataset.n||"2";
+    if(sel.length)any=true;li.forEach(l=>l.classList.remove("good","bad"));
+    if(li.every(l=>sel.includes(l)===l.hasAttribute("data-c"))){right++;sel.forEach(l=>l.classList.add("good"));return}
+    if(!sel.length)return;
+    const hit=sel.filter(l=>l.hasAttribute("data-c")).length;
+    if(n==="1")msg.push(sel.length>1?"Hier ist genau ein Kreuz zu setzen.":"Dieses Kreuz stimmt nicht.");
+    else if(n==="2")msg.push(sel.length!==2?"Hier sind genau zwei Kreuze zu setzen.":hit?"Eines deiner Kreuze stimmt, das andere nicht.":"Keines deiner Kreuze stimmt.");
+    else msg.push(hit+" von "+sel.length+" Kreuzen stimmen"+(hit===sel.length?" – es fehlt aber noch mindestens eines.":"."))});
+  t.querySelectorAll(".open").forEach(op=>{total++;const ta=op.querySelector("textarea"),self=op.querySelector("[data-self]");
+    if(!ta.value.trim()){msg.push("Schreib zuerst deine eigene Deutung auf.");return}
+    any=true;op.classList.add("show");
+    if(self.checked)right++;else msg.push("Vergleiche deinen Satz mit der Musterlösung und hake ihn ab, wenn er sinngemäß stimmt.")});
+  if(!any){t.querySelectorAll(".good,.bad").forEach(e=>e.classList.remove("good","bad"));fb.className="fb n";fb.textContent="Zuerst etwas eingeben oder ankreuzen.";return}
   const ok=right===total;S.ok[t.id]=ok;save();progress();
   fb.className="fb "+(ok?"y":"n");
-  fb.textContent=ok?"✓ Richtig.":mc?(total>1?"Noch nicht alles richtig.":(t.querySelectorAll("ul.mc li[data-c] input:checked").length?"Noch nicht – eines deiner Kreuze stimmt, das andere nicht.":"Noch nicht – keines deiner Kreuze stimmt.")):total>1?right+" von "+total+" stimmen – die roten Felder nochmal ansehen.":"Noch nicht richtig – schau in den Ansatz.";
+  fb.textContent=ok?"✓ Richtig.":(total>1?right+" von "+total+" Teilen stimmen. ":"")+(msg.join(" ")||(total>1?"Die rot markierten nochmal ansehen.":"Noch nicht richtig – schau in den Ansatz."));
 }
+
+/* ---------- Aufbau ---------- */
 document.addEventListener("DOMContentLoaded",()=>{
-  for(const id in PLOTS)plot(id,PLOTS[id]);
   document.querySelectorAll("section").forEach(sec=>{
+    const hid=sec.querySelector("h2").id;
     sec.querySelectorAll(".task").forEach((t,n)=>{
-      t.id="t-"+sec.querySelector("h2").id+"-"+(n+1);
-      t.insertAdjacentHTML("afterbegin",`<div class="th"><span class="pid">${NAME[t.dataset.k]}</span><b>Aufgabe ${n+1}</b><span>${t.dataset.t||""}</span><span class="st"></span></div>`);
+      const gk=t.dataset.gk||"",m=/^(FA|AN) (\d)/.exec(gk);
+      t.dataset.k=m?m[1]+m[2]:hid;
+      t.insertAdjacentHTML("afterbegin",`<div class="th"><span class="pid">${gk}</span><b>${n+1} · ${t.dataset.title||"Aufgabe"}</b><span>${t.dataset.f||""}</span><span class="st"></span></div>`);
       t.querySelectorAll("ul.mc li").forEach(li=>{li.innerHTML=`<label><input type="checkbox"><span>${li.innerHTML}</span></label>`});
+      t.querySelectorAll(".zu").forEach(z=>{const L="ABCDEFGH".slice(0,z.querySelectorAll(".zr>li").length);
+        z.querySelectorAll(".zl>li").forEach(li=>li.insertAdjacentHTML("beforeend",`<select data-a="${li.dataset.a}" aria-label="Zuordnung"><option></option>${[...L].map(c=>`<option>${c}</option>`).join("")}</select>`))});
+      t.querySelectorAll(".open").forEach(op=>{op.insertAdjacentHTML("afterbegin",`<textarea rows="2" placeholder="Deine Deutung in einem ganzen Satz …"></textarea>`);
+        op.insertAdjacentHTML("beforeend",`<label class="self"><input type="checkbox" data-self> Mein Satz stimmt sinngemäß mit der Musterlösung überein.</label>`)});
       t.querySelector("details").insertAdjacentHTML("beforebegin",`<div class="ck"><button type="button">Prüfen</button><span class="fb"></span></div>`);
       t.querySelector(".ck button").onclick=()=>check(t);
-      t.querySelectorAll("input,select").forEach((f,j)=>{const k=t.id+"."+j;
-        if(S.v[k]!==undefined){if(f.type==="checkbox")f.checked=S.v[k];else f.value=S.v[k]}
-        const h=()=>{S.v[k]=f.type==="checkbox"?f.checked:f.value;save();f.classList.remove("good","bad");const li=f.closest("ul.mc li");if(li)[...li.parentNode.children].forEach(l=>l.classList.remove("good","bad"))};
+      t.querySelectorAll("input,select,textarea").forEach((f,j)=>{const k=t.id+"."+j,box=f.type==="checkbox";
+        if(S.v[k]!==undefined){if(box)f.checked=!!S.v[k];else f.value=S.v[k]}
+        const h=()=>{S.v[k]=box?f.checked:f.value;save();f.classList.remove("good","bad");
+          const ul=f.closest("ul.mc");if(ul)[...ul.children].forEach(l=>l.classList.remove("good","bad"));
+          if(f.hasAttribute("data-self"))check(t)};
         f.addEventListener("input",h);f.addEventListener("change",h);
         if(f.type==="text")f.addEventListener("keydown",e=>{if(e.key==="Enter")check(t)})});
+      t.querySelectorAll(".open").forEach(op=>{if(op.querySelector("[data-self]").checked)op.classList.add("show")});
     })});
+  document.querySelectorAll("figure.plot").forEach(el=>{try{plot(el)}catch(e){el.textContent="(Grafik konnte nicht gezeichnet werden)";console.error(e)}});
   progress();
-  const tg=document.getElementById("tg"),setToc=h=>{document.body.classList.toggle("notoc",h);tg.setAttribute("aria-expanded",String(!h));try{localStorage.setItem(LS+"-toc",h?"0":"1")}catch(e){}};
-  let tocOff=false;try{tocOff=localStorage.getItem(LS+"-toc")==="0"}catch(e){}
+  const tg=document.getElementById("tg"),setToc=h=>{document.body.classList.toggle("notoc",h);tg.setAttribute("aria-expanded",String(!h));try{localStorage.setItem("mathe-sa-toc",h?"0":"1")}catch(e){}};
+  let tocOff=false;try{tocOff=(localStorage.getItem("mathe-sa-toc")||(localStorage.getItem("mathe-sa-1-toc")==="0"?"0":"1"))==="0"}catch(e){}
   setToc(tocOff);tg.onclick=()=>setToc(!document.body.classList.contains("notoc"));
-  document.getElementById("reset").onclick=()=>{if(confirm("Alle Eingaben und den Fortschritt löschen?")){localStorage.removeItem(LS);location.reload()}};
+  document.getElementById("reset").onclick=()=>{if(confirm("Alle Eingaben und den Fortschritt löschen?")){localStorage.removeItem(LS);localStorage.removeItem(OLD);location.reload()}};
   if(window.renderMathInElement)renderMathInElement(document.body,{delimiters:[{left:"$$",right:"$$",display:true},{left:"$",right:"$",display:false}],throwOnError:false});
 });
-
 </script>
 </body>
 </html>

@@ -150,6 +150,9 @@ ul.mc.gr label>span::before{content:counter(g,upper-alpha);font-weight:700;font-
 .open.show .osol{display:block;background:#eaf6f0;border-left:4px solid var(--ok);border-radius:0 6px 6px 0;padding:6px 10px;margin:6px 0;font-size:15px}
 .open.show .self{display:flex;gap:8px;align-items:baseline;font-size:14.5px;margin:4px 0;cursor:pointer}
 @media(max-width:700px){ul.mc.gr,.zu.gr .zr{grid-template-columns:repeat(2,minmax(0,1fr))}.zu{grid-template-columns:minmax(0,1fr)}.zu.gr .zl{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.pool{border:1px dashed var(--c);border-radius:10px;padding:10px 18px 8px;margin:22px 0 8px;background:#fff}
+.pool h4{margin:2px 0 4px}.pool p{margin:4px 0}.pool ul{margin:4px 0 6px;padding-left:20px}.pool li{margin:3px 0}
+.pool a{color:var(--c);font-weight:600}.pool li span{color:var(--mut);font-size:14px}
 </style>
 </head>
 <body>
@@ -186,7 +189,8 @@ ul.mc.gr label>span::before{content:counter(g,upper-alpha);font-weight:700;font-
 <li>Kommst du nicht weiter: zuerst <b>Ansatz</b> aufklappen (nur die Idee). Erst danach den <b>ClassPad-Weg</b> mit Ergebnis.</li>
 </ol>
 <p style="margin:8px 0 0"><b>Tag 1:</b> FA 1–4 &nbsp;·&nbsp; <b>Tag 2:</b> FA 5, FA 6, AN 1 &nbsp;·&nbsp; <b>Tag 3:</b> AN 2–4, dann alle Aufgaben wiederholen, die nicht grün sind. Dein Stand bleibt in diesem Browser gespeichert.</p>
-<p style="margin:8px 0 0">Die Aufgaben sind <b>eigene Übungsaufgaben nach dem Muster des offiziellen Aufgabenpools</b> (SRDP Mathematik AHS): geordnet nach denselben Grundkompetenzen (FA 1.1 bis AN 4.3), mit denselben Antwortformaten (2 aus 5, 1 aus 6, Lückentext, Zuordnung A–F, Zahl eingeben, Deutung in einem Satz). Die Aufgabenstellung steht wie bei der Matura in der Sie-Form, Ansatz und Lösungsweg bleiben beim Du.</p>
+<p style="margin:8px 0 0">Die Aufgaben sind <b>eigene Übungsaufgaben nach dem Muster des offiziellen Aufgabenpools</b> (SRDP Mathematik AHS): geordnet nach denselben Grundkompetenzen (FA 1.1 bis AN 4.3), mit denselben Antwortformaten (2 aus 5, 1 aus 5, Lückentext, Zuordnung, Zahl eingeben, Deutung in einem Satz). Die Aufgabenstellung steht wie bei der Matura in der Sie-Form, Ansatz und Lösungsweg bleiben beim Du.</p>
+<p style="margin:6px 0 0">Am Ende jedes Kapitels stehen <b>Originalaufgaben aus dem <a href="https://aufgabenpool.at/amn/index.php?id=M" target="_blank" rel="noopener">Aufgabenpool</a></b> als PDF mit Lösung. Ab der Matura im Mai 2027 gibt es statt „1 aus 6“ nur mehr „1 aus 5“ und statt der Zuordnung „4 zu 6“ die Zuordnung „2 zu 4“. Ältere Pool-Aufgaben und die Zuordnungen hier im Heft haben noch vier Zeilen – das Prinzip ist dasselbe.</p>
 <div class="leg"><span style="border-left-color:#2f6b4f">Formel</span><span style="border-left-color:#2f6b4f;background:#eef4f0">Merke = das Wichtigste</span><span style="border-left-color:#c9a227;background:#fbf3d6">Signalwort → Rechenschritt</span><span style="border-left-color:#c23b2a;background:#fdf0ec">Falle</span><span style="border-left-color:#3b7fc4;background:#eaf3fb">Ansatz</span><span style="border-left-color:#17352e;background:#f1f4f1">ClassPad-Weg</span><span style="border-left-color:#0f7b55;background:#eaf6f0">Ergebnis</span></div>
 </div>
 
@@ -275,7 +279,7 @@ ul.mc.gr label>span::before{content:counter(g,upper-alpha);font-weight:700;font-
 <li class="gkh"><b>FA 1.2</b><span>Formeln als Funktionen deuten und dem Funktionstyp zuordnen</span></li>
 <li class="task" id="fa12a" data-gk="FA 1.2" data-f="Lückentext" data-title="Zentripetalkraft">
 <div class="q"><p>Auf einen Körper der Masse $m$, der sich mit der Geschwindigkeit $v$ auf einer Kreisbahn mit dem Radius $r$ bewegt, wirkt die Kraft $F=\dfrac{m\cdot v^2}{r}$.</p>
-<p class="as">Ergänzen Sie die Textlücken so, dass eine richtige Aussage entsteht.</p></div>
+<p class="as">Ergänzen Sie die Textlücken durch Auswahl des jeweils zutreffenden Satzteils so, dass eine richtige Aussage entsteht.</p></div>
 <div class="in">Bei konstantem $m$ und $r$ ist $F$ in Abhängigkeit von $v$ eine <select data-a="quadratische"><option></option><option>lineare</option><option>quadratische</option><option>exponentielle</option></select> Funktion. Bei konstantem $m$ und $v$ ist $F$ <select data-a="indirekt proportional zu r"><option></option><option>direkt proportional zu r</option><option>indirekt proportional zu r</option><option>unabhängig von r</option></select>.</div>
 <details class="hint"><summary>Ansatz</summary><div><p>Alles, was konstant gehalten wird, ist nur eine Zahl. Übrig bleibt $F=\text{Zahl}\cdot v^2$ bzw. $F=\dfrac{\text{Zahl}}{r}$ – welcher Funktionstyp ist das jeweils?</p></div></details>
 <details class="cp"><summary>Lösung</summary><div><p class="res"><b>Ergebnis:</b> $F(v)=\frac{m}{r}\cdot v^2$ ist quadratisch (Typ $a\cdot x^2$). $F(r)=\frac{m\cdot v^2}{r}$ hat den Typ $\frac{a}{x}$, also indirekt proportional zu $r$.</p></div></details>
@@ -333,15 +337,14 @@ ul.mc.gr label>span::before{content:counter(g,upper-alpha);font-weight:700;font-
 </li>
 
 <li class="gkh"><b>FA 1.7</b><span>Funktionen als Modelle verstehen</span></li>
-<li class="task" id="fa17a" data-gk="FA 1.7" data-f="1 aus 6" data-title="Füllvorgang">
+<li class="task" id="fa17a" data-gk="FA 1.7" data-f="1 aus 5" data-title="Füllvorgang">
 <div class="q"><p>Ein leeres Gefäß hat die Form eines Kegels, der auf der Spitze steht (unten schmal, oben breit). Pro Sekunde fließt immer gleich viel Wasser zu. Die Funktion $h$ beschreibt die Füllhöhe in Abhängigkeit von der Zeit $t$.</p>
 <p class="as">Kreuzen Sie die Abbildung an, die den Graphen von $h$ zeigen kann.</p></div>
 <ul class="mc gr" data-n="1"><li><figure class="plot mini" data-r="0,6,0,4.6" data-o="nolab nogrid" data-yl="h(t)" data-xl="t" data-f="0.7*x"></figure></li>
 <li><figure class="plot mini" data-r="0,6,0,4.6" data-o="nolab nogrid" data-yl="h(t)" data-xl="t" data-f="0.11*x*x"></figure></li>
 <li data-c><figure class="plot mini" data-r="0,6,0,4.6" data-o="nolab nogrid" data-yl="h(t)" data-xl="t" data-f="2.2*cbrt(x)"></figure></li>
 <li><figure class="plot mini" data-r="0,6,0,4.6" data-o="nolab nogrid" data-yl="h(t)" data-xl="t" data-f="4/(1+exp(-1.5*(x-3)))"></figure></li>
-<li><figure class="plot mini" data-r="0,6,0,4.6" data-o="nolab nogrid" data-yl="h(t)" data-xl="t" data-f="2+0.074*(x-3)*(x-3)*(x-3)"></figure></li>
-<li><figure class="plot mini" data-r="0,6,0,4.6" data-o="nolab nogrid" data-yl="h(t)" data-xl="t" data-f="4-0.65*x"></figure></li></ul>
+<li><figure class="plot mini" data-r="0,6,0,4.6" data-o="nolab nogrid" data-yl="h(t)" data-xl="t" data-f="2+0.074*(x-3)*(x-3)*(x-3)"></figure></li></ul>
 <details class="hint"><summary>Ansatz</summary><div><p>Unten ist das Gefäß schmal: Wenig Wasser bringt viel Höhe, der Wasserstand steigt schnell. Oben ist es breit: Dieselbe Wassermenge bringt nur mehr wenig Höhe.</p></div></details>
 <details class="cp"><summary>Lösung</summary><div><p class="res"><b>Richtig ist C.</b> Der Graph steigt immer, zuerst steil und dann immer flacher. A würde zu einem Zylinder passen, B zu einem Gefäß, das nach oben schmäler wird.</p></div></details>
 </li>
@@ -362,7 +365,7 @@ ul.mc.gr label>span::before{content:counter(g,upper-alpha);font-weight:700;font-
 <li class="gkh"><b>FA 1.9</b><span>Überblick über die Funktionstypen</span></li>
 <li class="task" id="fa19a" data-gk="FA 1.9" data-f="Zuordnung" data-title="Typische Eigenschaften">
 <div class="q"><p>Gegeben sind vier Eigenschaften, die jeweils für alle $x$ gelten, und sechs Funktionsgleichungen ($a$, $b$, $k$, $d$ sind positive Konstanten, $b\ne1$).</p>
-<p class="as">Ordnen Sie den vier Eigenschaften jeweils die passende Funktionsgleichung (aus A bis F) zu.</p></div>
+<p class="as">Ordnen Sie den vier Eigenschaften jeweils die zutreffende Funktionsgleichung aus A bis F zu.</p></div>
 <div class="zu"><ul class="zl"><li data-a="C"><span>$f(x+1)=f(x)+k$</span></li><li data-a="E"><span>$f(x+1)=b\cdot f(x)$</span></li><li data-a="A"><span>$f(2\cdot x)=4\cdot f(x)$</span></li><li data-a="F"><span>Es gibt ein $p&gt;0$ mit $f(x+p)=f(x)$.</span></li></ul><ol class="zr"><li>$f(x)=a\cdot x^2$</li><li>$f(x)=\dfrac{a}{x}$</li><li>$f(x)=k\cdot x+d$</li><li>$f(x)=a\cdot\sqrt{x}$</li><li>$f(x)=a\cdot b^x$</li><li>$f(x)=a\cdot\sin(b\cdot x)$</li></ol></div>
 <details class="hint"><summary>Ansatz</summary><div><p>Linear: immer gleich viel dazu. Exponentiell: immer mal gleich viel. Sinus: wiederholt sich. Für die dritte Eigenschaft $2x$ einsetzen und vergleichen.</p></div></details>
 <details class="cp"><summary>Lösung</summary><div><p class="res"><b>Ergebnis: C, E, A, F.</b> Linear: pro Schritt $+k$. Exponentiell: pro Schritt $\cdot b$. Quadratisch: doppeltes $x$ gibt den $2^2=4$-fachen Wert. Sinus: periodisch mit $p=\frac{2\pi}{b}$.</p></div></details>
@@ -418,7 +421,7 @@ ul.mc.gr label>span::before{content:counter(g,upper-alpha);font-weight:700;font-
 <li class="gkh"><b>FA 2.3</b><span>Wirkung von k und d kennen und deuten</span></li>
 <li class="task" id="fa23a" data-gk="FA 2.3" data-f="Lückentext" data-title="Wassertank">
 <div class="q"><p>Der Wasserinhalt eines Tanks wird durch $V(t)=1200-80\cdot t$ beschrieben ($t$ in Minuten, $V(t)$ in Litern).</p>
-<p class="as">Ergänzen Sie die Textlücken so, dass eine richtige Aussage entsteht, und geben Sie an, nach wie vielen Minuten der Tank leer ist.</p></div>
+<p class="as">Ergänzen Sie die Textlücken durch Auswahl des jeweils zutreffenden Satzteils so, dass eine richtige Aussage entsteht, und geben Sie an, nach wie vielen Minuten der Tank leer ist.</p></div>
 <div class="in">Zu Beginn sind <select data-a="1200"><option></option><option>80</option><option>1200</option><option>15</option></select> Liter im Tank; pro Minute <select data-a="fließen 80 Liter ab"><option></option><option>fließen 80 Liter zu</option><option>fließen 80 Liter ab</option><option>fließen 1200 Liter ab</option></select>.<br><label>Tank leer nach <input type="text" data-a="15"> Minuten</label></div>
 <details class="hint"><summary>Ansatz</summary><div><p>Vergleiche mit $k\cdot x+d$: Der Startwert ist die Zahl ohne $t$, die Änderung pro Minute steht vor dem $t$ (Vorzeichen beachten). „Leer“ heißt $V(t)=0$.</p></div></details>
 <details class="cp"><summary>Lösungsweg ClassPad</summary><div>
@@ -428,13 +431,13 @@ ul.mc.gr label>span::before{content:counter(g,upper-alpha);font-weight:700;font-
 
 <li class="task" id="fa23b" data-gk="FA 2.3" data-f="Zuordnung" data-title="Vorzeichen von k und d">
 <div class="q"><p>Gegeben sind vier Bedingungen für die Parameter einer linearen Funktion $f$ mit $f(x)=k\cdot x+d$ und sechs Graphen.</p>
-<p class="as">Ordnen Sie den vier Bedingungen jeweils den passenden Graphen (aus A bis F) zu.</p></div>
+<p class="as">Ordnen Sie den vier Bedingungen jeweils den zutreffenden Graphen aus A bis F zu.</p></div>
 <div class="zu gr"><ul class="zl"><li data-a="C"><span>$k&lt;0$ und $d&gt;0$</span></li><li data-a="B"><span>$k&gt;0$ und $d&lt;0$</span></li><li data-a="E"><span>$k=0$ und $d&lt;0$</span></li><li data-a="F"><span>$k&gt;0$ und $d=0$</span></li></ul><ol class="zr"><li><figure class="plot mini" data-r="-3,3,-3,3" data-o="nolab" data-yl="f(x)" data-f="0.6*x+1.5"></figure></li><li><figure class="plot mini" data-r="-3,3,-3,3" data-o="nolab" data-yl="f(x)" data-f="0.8*x-1.5"></figure></li><li><figure class="plot mini" data-r="-3,3,-3,3" data-o="nolab" data-yl="f(x)" data-f="-0.7*x+1.5"></figure></li><li><figure class="plot mini" data-r="-3,3,-3,3" data-o="nolab" data-yl="f(x)" data-f="-0.6*x-1.2"></figure></li><li><figure class="plot mini" data-r="-3,3,-3,3" data-o="nolab" data-yl="f(x)" data-f="-1.5"></figure></li><li><figure class="plot mini" data-r="-3,3,-3,3" data-o="nolab" data-yl="f(x)" data-f="0.7*x"></figure></li></ol></div>
 <details class="hint"><summary>Ansatz</summary><div><p>$d$ sagt, wo die Gerade die $y$-Achse schneidet (oberhalb, unterhalb, im Ursprung). $k$ sagt, ob sie steigt, fällt oder waagrecht ist.</p></div></details>
 <details class="cp"><summary>Lösung</summary><div><p class="res"><b>Ergebnis: C, B, E, F.</b> C fällt und schneidet die $y$-Achse oben. B steigt und schneidet unten. E ist waagrecht unterhalb der $x$-Achse. F steigt durch den Ursprung.</p></div></details>
 </li>
 
-<li class="gkh"><b>FA 2.4</b><span>Charakteristische Eigenschaft f(x+1) = f(x) + k</span></li>
+<li class="gkh"><b>FA 2.4</b><span>Wichtige Eigenschaft f(x+1) = f(x) + k</span></li>
 <li class="task" id="fa24a" data-gk="FA 2.4" data-f="halboffen" data-title="Gleiche Schritte, gleiche Änderung">
 <div class="q"><p>Für eine lineare Funktion $f$ gilt $f(2)=5$ und $f(6)=17$.</p>
 <p class="as">Geben Sie die Werte der beiden Ausdrücke an.</p></div>
@@ -466,6 +469,7 @@ ul.mc.gr label>span::before{content:counter(g,upper-alpha);font-weight:700;font-
 </li>
 
 </ol>
+<div class="pool"><h4>Originalaufgaben aus dem Aufgabenpool</h4><p>Echte Matura-Aufgaben als PDF, die Lösung steht im selben PDF. Quelle: Bundesministerium für Bildung, aufgabenpool.at.</p><ul><li><a href="https://aufgabenpool.at/amn/Typ-1/993/1_1431_srdp_ma_Leistung%20von%20Windkraftanlagen_PT3_24.pdf" target="_blank" rel="noopener">Leistung von Windkraftanlagen</a> <span>· FA 1.8 · 2 aus 5</span></li><li><a href="https://aufgabenpool.at/amn/Typ-1/994/1_1432_srdp_ma_Eigenschaften%20von%20Funktionen_PT3_24.pdf" target="_blank" rel="noopener">Eigenschaften von Funktionen</a> <span>· FA 1.9 · Zuordnung</span></li><li><a href="https://aufgabenpool.at/amn/Typ-1/398/Kosten%20und%20Erl%C3%B6s.pdf" target="_blank" rel="noopener">Kosten und Erlös</a> <span>· FA 1.6 · offen</span></li><li><a href="https://aufgabenpool.at/amn/Typ-1/1119/1_1599_Lineare%20Funktion_PT1_26.pdf" target="_blank" rel="noopener">Lineare Funktion</a> <span>· FA 2.4 · 2 aus 5</span></li><li><a href="https://aufgabenpool.at/amn/Typ-1/1058/1_1551_srdp_ma_Direkte%20Proportionalit%C3%A4t_PT2_25.pdf" target="_blank" rel="noopener">Direkte Proportionalität</a> <span>· FA 2.6 · halboffen</span></li></ul><p class="cap">Alle Pool-Aufgaben dieses Kapitels samt Lösungen: <a href="https://aufgabenpool.at/amn/allFiles/FA1.pdf" target="_blank" rel="noopener">FA1.pdf</a>, <a href="https://aufgabenpool.at/amn/allFiles/FA2.pdf" target="_blank" rel="noopener">FA2.pdf</a> (große Dateien). Oder im <a href="https://aufgabenpool.at/amn/index.php?id=M" target="_blank" rel="noopener">Aufgabenpool</a> ins Feld „Grundkompetenz“ <code>FA1</code> eintippen – ohne Leerzeichen.</p></div>
 </section>
 
 <!-- ============================ FA 3 & 4 ============================ -->
@@ -514,7 +518,7 @@ ul.mc.gr label>span::before{content:counter(g,upper-alpha);font-weight:700;font-
 <li class="gkh"><b>FA 3.1</b><span>Potenzfunktionen erkennen, Darstellung wechseln</span></li>
 <li class="task" id="fa31a" data-gk="FA 3.1" data-f="Zuordnung" data-title="Graphen von Potenzfunktionen">
 <div class="q"><p>Gegeben sind vier Funktionsgleichungen und sechs Graphen.</p>
-<p class="as">Ordnen Sie den vier Funktionsgleichungen jeweils den passenden Graphen (aus A bis F) zu.</p></div>
+<p class="as">Ordnen Sie den vier Funktionsgleichungen jeweils den zutreffenden Graphen aus A bis F zu.</p></div>
 <div class="zu gr"><ul class="zl"><li data-a="D"><span>$f(x)=x^{-1}$</span></li><li data-a="B"><span>$f(x)=x^{-2}$</span></li><li data-a="E"><span>$f(x)=x^{3}$</span></li><li data-a="C"><span>$f(x)=x^{\frac12}$</span></li></ul><ol class="zr"><li><figure class="plot mini" data-r="-3,3,-3,3" data-o="nolab" data-yl="f(x)" data-f="x*x"></figure></li><li><figure class="plot mini" data-r="-3,3,-3,3" data-o="nolab" data-yl="f(x)" data-f="1/(x*x)"></figure></li><li><figure class="plot mini" data-r="-3,3,-3,3" data-o="nolab" data-yl="f(x)" data-f="sqrt(x)"></figure></li><li><figure class="plot mini" data-r="-3,3,-3,3" data-o="nolab" data-yl="f(x)" data-f="1/x"></figure></li><li><figure class="plot mini" data-r="-3,3,-3,3" data-o="nolab" data-yl="f(x)" data-f="x*x*x"></figure></li><li><figure class="plot mini" data-r="-3,3,-3,3" data-o="nolab" data-yl="f(x)" data-f="-1/x"></figure></li></ol></div>
 <details class="hint"><summary>Ansatz</summary><div><p>Negative Hochzahl heißt Bruch: $x^{-1}=\frac1x$, $x^{-2}=\frac{1}{x^2}$ – Lücke bei $x=0$. Bei $\frac{1}{x^2}$ ist alles positiv. $x^{\frac12}=\sqrt{x}$ gibt es nur für $x\ge0$.</p></div></details>
 <details class="cp"><summary>Lösung</summary><div><p class="res"><b>Ergebnis: D, B, E, C.</b> D: Hyperbel im 1. und 3. Quadranten. B: beide Äste oberhalb der $x$-Achse. E: geht durch den Ursprung, links negativ. C: beginnt im Ursprung und existiert nur rechts.</p></div></details>
@@ -584,7 +588,7 @@ ul.mc.gr label>span::before{content:counter(g,upper-alpha);font-weight:700;font-
 </li>
 
 <li class="gkh"><b>FA 4.2</b><span>Zwischen Tabelle und Graph wechseln</span></li>
-<li class="task" id="fa42a" data-gk="FA 4.2" data-f="1 aus 6" data-title="Tabelle und Graph">
+<li class="task" id="fa42a" data-gk="FA 4.2" data-f="1 aus 5" data-title="Tabelle und Graph">
 <div class="q"><p>Von einer Polynomfunktion $f$ kennt man die folgende Wertetabelle:</p>
 <table class="tb vt"><tr><th>$x$</th><td>$-2$</td><td>$-1$</td><td>$0$</td><td>$1$</td><td>$2$</td></tr><tr><th>$f(x)$</th><td>$3$</td><td>$0$</td><td>$-1$</td><td>$0$</td><td>$3$</td></tr></table>
 <p class="as">Kreuzen Sie den Graphen an, der zu dieser Wertetabelle passt.</p></div>
@@ -592,8 +596,7 @@ ul.mc.gr label>span::before{content:counter(g,upper-alpha);font-weight:700;font-
 <li><figure class="plot mini" data-r="-3,3,-3.5,4.5" data-yl="f(x)" data-f="0.25*x*x*x*x-1"></figure></li>
 <li><figure class="plot mini" data-r="-3,3,-3.5,4.5" data-yl="f(x)" data-f="0.5*x*x-1"></figure></li>
 <li data-c><figure class="plot mini" data-r="-3,3,-3.5,4.5" data-yl="f(x)" data-f="x*x-1"></figure></li>
-<li><figure class="plot mini" data-r="-3,3,-3.5,4.5" data-yl="f(x)" data-f="x*x+1"></figure></li>
-<li><figure class="plot mini" data-r="-3,3,-3.5,4.5" data-yl="f(x)" data-f="x*x-2*x"></figure></li></ul>
+<li><figure class="plot mini" data-r="-3,3,-3.5,4.5" data-yl="f(x)" data-f="x*x+1"></figure></li></ul>
 <details class="hint"><summary>Ansatz</summary><div><p>Prüfe die Punkte der Tabelle der Reihe nach an jedem Graphen. Am schnellsten scheidest du mit $(0\,|\,{-1})$ und $(1\,|\,0)$ aus.</p></div></details>
 <details class="cp"><summary>Lösung</summary><div><p class="res"><b>Richtig ist D</b> (das ist $f(x)=x^2-1$). B geht zwar durch $(\pm2\,|\,3)$ und $(0\,|\,{-1})$, aber nicht durch $(\pm1\,|\,0)$.</p></div></details>
 </li>
@@ -661,6 +664,7 @@ ul.mc.gr label>span::before{content:counter(g,upper-alpha);font-weight:700;font-
 </li>
 
 </ol>
+<div class="pool"><h4>Originalaufgaben aus dem Aufgabenpool</h4><p>Echte Matura-Aufgaben als PDF, die Lösung steht im selben PDF. Quelle: Bundesministerium für Bildung, aufgabenpool.at.</p><ul><li><a href="https://aufgabenpool.at/amn/Typ-1/1120/1_1600_Potenzfunktion_PT1_26.pdf" target="_blank" rel="noopener">Potenzfunktion</a> <span>· FA 3.1 · halboffen</span></li><li><a href="https://aufgabenpool.at/amn/Typ-1/872/1_1324_srdp_ma_Graph%20einer%20quadratischen%20Funktion_PT3_23.pdf" target="_blank" rel="noopener">Graph einer quadratischen Funktion</a> <span>· FA 3.3 · Graph skizzieren</span></li><li><a href="https://aufgabenpool.at/amn/Typ-1/749/1_1187_srdp_ma_Indirekte%20Proportionalit%C3%A4t_PT1_22.pdf" target="_blank" rel="noopener">Indirekte Proportionalität</a> <span>· FA 3.4 · 1 aus 6 (altes Format)</span></li><li><a href="https://aufgabenpool.at/amn/Typ-1/1061/1_1554_srdp_ma_Polynomfunktion%20vom%20Grad%20n_PT2_25.pdf" target="_blank" rel="noopener">Polynomfunktion vom Grad n</a> <span>· FA 4.4 · 2 aus 5</span></li><li><a href="https://aufgabenpool.at/amn/Typ-1/996/1_1434_srdp_ma_Nullstellen%20und%20Extremstellen%20von%20Polynomfunktionen_PT3_24.pdf" target="_blank" rel="noopener">Nullstellen und Extremstellen von Polynomfunktionen</a> <span>· FA 4.1 · Lückentext</span></li></ul><p class="cap">Alle Pool-Aufgaben dieses Kapitels samt Lösungen: <a href="https://aufgabenpool.at/amn/allFiles/FA3.pdf" target="_blank" rel="noopener">FA3.pdf</a>, <a href="https://aufgabenpool.at/amn/allFiles/FA4.pdf" target="_blank" rel="noopener">FA4.pdf</a> (große Dateien). Oder im <a href="https://aufgabenpool.at/amn/index.php?id=M" target="_blank" rel="noopener">Aufgabenpool</a> ins Feld „Grundkompetenz“ <code>FA3</code> eintippen – ohne Leerzeichen.</p></div>
 </section>
 
 <!-- ============================ FA 5 ============================ -->
@@ -697,7 +701,7 @@ ul.mc.gr label>span::before{content:counter(g,upper-alpha);font-weight:700;font-
 <li class="gkh"><b>FA 5.1</b><span>Exponentielle Zusammenhänge erkennen</span></li>
 <li class="task" id="fa51a" data-gk="FA 5.1" data-f="Lückentext" data-title="Zwei Städte">
 <div class="q"><p>Stadt A wächst jedes Jahr um 300 Einwohner, Stadt B jedes Jahr um 2 %.</p>
-<p class="as">Ergänzen Sie die Textlücken so, dass eine richtige Aussage entsteht.</p></div>
+<p class="as">Ergänzen Sie die Textlücken durch Auswahl des jeweils zutreffenden Satzteils so, dass eine richtige Aussage entsteht.</p></div>
 <div class="in">Die Einwohnerzahl von A wird durch eine <select data-a="lineare"><option></option><option>exponentielle</option><option>lineare</option><option>quadratische</option></select> Funktion beschrieben; bei B ist <select data-a="die relative Änderung pro Jahr"><option></option><option>die absolute Änderung pro Jahr</option><option>die relative Änderung pro Jahr</option><option>die Einwohnerzahl</option></select> konstant.</div>
 <details class="hint"><summary>Ansatz</summary><div><p>Gleicher <i>Betrag</i> pro Jahr oder gleicher <i>Prozentsatz</i> pro Jahr? „Relativ“ bedeutet: im Verhältnis zum aktuellen Wert, also in Prozent.</p></div></details>
 <details class="cp"><summary>Lösung (kein ClassPad nötig)</summary><div>
@@ -755,7 +759,7 @@ ul.mc.gr label>span::before{content:counter(g,upper-alpha);font-weight:700;font-
 
 <li class="task" id="fa53b" data-gk="FA 5.3" data-f="Zuordnung" data-title="Graphen von Exponentialfunktionen">
 <div class="q"><p>Gegeben sind vier Funktionsgleichungen und sechs Graphen von Exponentialfunktionen.</p>
-<p class="as">Ordnen Sie den vier Funktionsgleichungen jeweils den passenden Graphen (aus A bis F) zu.</p></div>
+<p class="as">Ordnen Sie den vier Funktionsgleichungen jeweils den zutreffenden Graphen aus A bis F zu.</p></div>
 <div class="zu gr"><ul class="zl"><li data-a="E"><span>$f(x)=2\cdot1{,}5^{x}$</span></li><li data-a="A"><span>$f(x)=4\cdot0{,}5^{x}$</span></li><li data-a="C"><span>$f(x)=2^{x}$</span></li><li data-a="F"><span>$f(x)=2\cdot0{,}5^{x}$</span></li></ul><ol class="zr"><li><figure class="plot mini" data-r="-3,3,-1,6.5" data-yl="f(x)" data-f="4*0.5**x"></figure></li><li><figure class="plot mini" data-r="-3,3,-1,6.5" data-yl="f(x)" data-f="4*1.2**x"></figure></li><li><figure class="plot mini" data-r="-3,3,-1,6.5" data-yl="f(x)" data-f="2**x"></figure></li><li><figure class="plot mini" data-r="-3,3,-1,6.5" data-yl="f(x)" data-f="0.75**x"></figure></li><li><figure class="plot mini" data-r="-3,3,-1,6.5" data-yl="f(x)" data-f="2*1.5**x"></figure></li><li><figure class="plot mini" data-r="-3,3,-1,6.5" data-yl="f(x)" data-f="2*0.5**x"></figure></li></ol></div>
 <details class="hint"><summary>Ansatz</summary><div><p>Zwei Dinge anschauen: Wo schneidet der Graph die $y$-Achse? Das ist $a$, denn $b^0=1$. Und: Steigt er ($b&gt;1$) oder fällt er ($b&lt;1$)?</p></div></details>
 <details class="cp"><summary>Lösung</summary><div><p class="res"><b>Ergebnis: E, A, C, F.</b> E: Start bei 2, steigend. A: Start bei 4, fallend. C: Start bei 1, steigend. F: Start bei 2, fallend.</p></div></details>
@@ -770,7 +774,7 @@ ul.mc.gr label>span::before{content:counter(g,upper-alpha);font-weight:700;font-
 <p class="res"><b>Ergebnis:</b> $b=e^{-0{,}223}\approx0{,}80$. Pro Jahr bleiben 80 %, die Größe nimmt also um etwa 20 % ab. Achtung: $\lambda=-0{,}223$ ist <b>nicht</b> der Prozentsatz.</p></div></details>
 </li>
 
-<li class="gkh"><b>FA 5.4</b><span>Charakteristische Eigenschaft f(x+1) = b · f(x)</span></li>
+<li class="gkh"><b>FA 5.4</b><span>Wichtige Eigenschaften f(x+1) = b · f(x) und [eˣ]′ = eˣ</span></li>
 <li class="task" id="fa54a" data-gk="FA 5.4" data-f="halboffen" data-title="Immer derselbe Faktor">
 <div class="q"><p>Für eine Exponentialfunktion $f$ gilt für alle $x$: $f(x+1)=1{,}2\cdot f(x)$.</p>
 <p class="as">Geben Sie an, um wie viel Prozent $f(x)$ zunimmt, wenn $x$ um 1 erhöht wird, und mit welchem Faktor $f(x)$ multipliziert wird, wenn $x$ um 2 erhöht wird.</p></div>
@@ -814,6 +818,7 @@ ul.mc.gr label>span::before{content:counter(g,upper-alpha);font-weight:700;font-
 </li>
 
 </ol>
+<div class="pool"><h4>Originalaufgaben aus dem Aufgabenpool</h4><p>Echte Matura-Aufgaben als PDF, die Lösung steht im selben PDF. Quelle: Bundesministerium für Bildung, aufgabenpool.at.</p><ul><li><a href="https://aufgabenpool.at/amn/Typ-1/1122/1_1602_Bakterienpopulation_PT1_26.pdf" target="_blank" rel="noopener">Bakterienpopulation</a> <span>· FA 5.3 · offen</span></li><li><a href="https://aufgabenpool.at/amn/Typ-1/1149/1_1774_Bakterienkulturen_PT2_26.pdf" target="_blank" rel="noopener">Bakterienkulturen</a> <span>· FA 5.1 · Zuordnung 2 zu 4 (neues Format)</span></li><li><a href="https://aufgabenpool.at/amn/Typ-1/168/EigenschaftenExponentialfunktion.pdf" target="_blank" rel="noopener">Eigenschaften einer Exponentialfunktion</a> <span>· FA 5.4 · 2 aus 5</span></li></ul><p class="cap">Alle Pool-Aufgaben dieses Kapitels samt Lösungen: <a href="https://aufgabenpool.at/amn/allFiles/FA5.pdf" target="_blank" rel="noopener">FA5.pdf</a> (große Dateien). Oder im <a href="https://aufgabenpool.at/amn/index.php?id=M" target="_blank" rel="noopener">Aufgabenpool</a> ins Feld „Grundkompetenz“ <code>FA5</code> eintippen – ohne Leerzeichen.</p></div>
 </section>
 
 <!-- ============================ FA 6 ============================ -->
@@ -860,7 +865,7 @@ ul.mc.gr label>span::before{content:counter(g,upper-alpha);font-weight:700;font-
 
 <li class="task" id="fa61b" data-gk="FA 6.1" data-f="Zuordnung" data-title="Gleichung und Graph">
 <div class="q"><p>Gegeben sind vier Funktionsgleichungen und sechs Graphen.</p>
-<p class="as">Ordnen Sie den vier Funktionsgleichungen jeweils den passenden Graphen (aus A bis F) zu.</p></div>
+<p class="as">Ordnen Sie den vier Funktionsgleichungen jeweils den zutreffenden Graphen aus A bis F zu.</p></div>
 <div class="zu gr"><ul class="zl"><li data-a="D"><span>$f(x)=2\cdot\sin(x)$</span></li><li data-a="A"><span>$f(x)=\sin(2\cdot x)$</span></li><li data-a="F"><span>$f(x)=\sin(0{,}5\cdot x)$</span></li><li data-a="B"><span>$f(x)=\cos(x)$</span></li></ul><ol class="zr"><li><figure class="plot mini" data-r="-0.4,6.9,-2.6,2.6" data-yl="f(x)" data-xt="pi1" data-f="sin(2*x)"></figure></li><li><figure class="plot mini" data-r="-0.4,6.9,-2.6,2.6" data-yl="f(x)" data-xt="pi1" data-f="cos(x)"></figure></li><li><figure class="plot mini" data-r="-0.4,6.9,-2.6,2.6" data-yl="f(x)" data-xt="pi1" data-f="sin(x)"></figure></li><li><figure class="plot mini" data-r="-0.4,6.9,-2.6,2.6" data-yl="f(x)" data-xt="pi1" data-f="2*sin(x)"></figure></li><li><figure class="plot mini" data-r="-0.4,6.9,-2.6,2.6" data-yl="f(x)" data-xt="pi1" data-f="2*sin(2*x)"></figure></li><li><figure class="plot mini" data-r="-0.4,6.9,-2.6,2.6" data-yl="f(x)" data-xt="pi1" data-f="sin(0.5*x)"></figure></li></ol></div>
 <details class="hint"><summary>Ansatz</summary><div><p>Zuerst die Höhe: 1 oder 2? Dann zählen, wie viele ganze Wellen zwischen 0 und $2\pi$ liegen – das ist $b$. Der Kosinus beginnt bei $x=0$ oben, der Sinus bei 0.</p></div></details>
 <details class="cp"><summary>Lösung</summary><div><p class="res"><b>Ergebnis: D, A, F, B.</b> D: Höhe 2, eine Welle. A: Höhe 1, zwei Wellen. F: Höhe 1, nur eine halbe Welle bis $2\pi$. B: beginnt bei 1.</p></div></details>
@@ -926,17 +931,16 @@ ul.mc.gr label>span::before{content:counter(g,upper-alpha);font-weight:700;font-
 </li>
 
 <li class="gkh"><b>FA 6.5</b><span>Zusammenhang von Sinus und Kosinus</span></li>
-<li class="task" id="fa65a" data-gk="FA 6.5" data-f="1 aus 6" data-title="Kosinus als verschobener Sinus">
+<li class="task" id="fa65a" data-gk="FA 6.5" data-f="1 aus 5" data-title="Kosinus als verschobener Sinus">
 <div class="q"><p>Gegeben sind sechs Terme.</p>
 <p class="as">Kreuzen Sie den Term an, der für alle $x\in\mathbb{R}$ gleich $\cos(x)$ ist.</p></div>
 <ul class="mc" data-n="1"><li>$\sin\!\left(x-\frac{\pi}{2}\right)$</li>
 <li>$\sin(x+\pi)$</li>
 <li data-c>$\sin\!\left(x+\frac{\pi}{2}\right)$</li>
 <li>$-\sin(x)$</li>
-<li>$\sin(x)+\frac{\pi}{2}$</li>
-<li>$\sin(2\cdot x)$</li></ul>
+<li>$\sin(x)+\frac{\pi}{2}$</li></ul>
 <details class="hint"><summary>Ansatz</summary><div><p>Mach die Probe bei $x=0$: $\cos(0)=1$. Welcher Term ergibt bei $x=0$ ebenfalls 1?</p></div></details>
-<details class="cp"><summary>Lösung</summary><div><p class="res"><b>Richtig ist der dritte Term:</b> $\cos(x)=\sin\!\left(x+\frac{\pi}{2}\right)$. Probe bei $x=0$: $\sin\frac{\pi}{2}=1$. Die anderen ergeben bei $x=0$ der Reihe nach $-1$, $0$, $0$, $\frac{\pi}{2}$, $0$.</p></div></details>
+<details class="cp"><summary>Lösung</summary><div><p class="res"><b>Richtig ist der dritte Term:</b> $\cos(x)=\sin\!\left(x+\frac{\pi}{2}\right)$. Probe bei $x=0$: $\sin\frac{\pi}{2}=1$. Die anderen ergeben bei $x=0$ der Reihe nach $-1$, $0$, $0$, $\frac{\pi}{2}$.</p></div></details>
 </li>
 
 <li class="gkh"><b>FA 6.6</b><span>Ableitungen von Sinus und Kosinus</span></li>
@@ -954,6 +958,7 @@ ul.mc.gr label>span::before{content:counter(g,upper-alpha);font-weight:700;font-
 </li>
 
 </ol>
+<div class="pool"><h4>Originalaufgaben aus dem Aufgabenpool</h4><p>Echte Matura-Aufgaben als PDF, die Lösung steht im selben PDF. Quelle: Bundesministerium für Bildung, aufgabenpool.at.</p><ul><li><a href="https://aufgabenpool.at/amn/Typ-1/1030/1_1460_srdp_ma_Allgemeine%20Sinusfunktionen_PT1_25.pdf" target="_blank" rel="noopener">Allgemeine Sinusfunktionen</a> <span>· FA 6.3 · Zuordnung</span></li><li><a href="https://aufgabenpool.at/amn/Typ-1/402/Winkelfunktionen.pdf" target="_blank" rel="noopener">Winkelfunktionen</a> <span>· FA 6.5 · offen</span></li></ul><p class="cap">Alle Pool-Aufgaben dieses Kapitels samt Lösungen: <a href="https://aufgabenpool.at/amn/allFiles/FA6.pdf" target="_blank" rel="noopener">FA6.pdf</a> (große Dateien). Oder im <a href="https://aufgabenpool.at/amn/index.php?id=M" target="_blank" rel="noopener">Aufgabenpool</a> ins Feld „Grundkompetenz“ <code>FA6</code> eintippen – ohne Leerzeichen.</p></div>
 </section>
 
 <!-- ============================ AN 1 ============================ -->
@@ -977,7 +982,8 @@ ul.mc.gr label>span::before{content:counter(g,upper-alpha);font-weight:700;font-
 <tr><td>„Durchschnittsgeschwindigkeit“ / „Momentangeschwindigkeit“</td><td>$\frac{s(b)-s(a)}{b-a}$ / $s'(t)$</td></tr>
 <tr><td>„um wie viel Prozent“</td><td>relative Änderung</td></tr>
 </table></div>
-<h3>Differenzengleichungen (AN 1.4)</h3>
+<h3>Differenzengleichungen (Zusatz)</h3>
+<p class="cap">Stehen nicht im aktuellen Grundkompetenzkatalog (AN 1 endet bei AN 1.3) – nur üben, wenn ihr sie im Unterricht gemacht habt.</p>
 <p>Eine Differenzengleichung ist ein Rezept, wie man vom aktuellen Wert $x_n$ zum nächsten Wert $x_{n+1}$ kommt.</p>
 <div class="tw"><table class="tb">
 <tr><th>Gleichung</th><th>In Worten</th><th>Beispiel</th></tr>
@@ -1031,7 +1037,7 @@ ul.mc.gr label>span::before{content:counter(g,upper-alpha);font-weight:700;font-
 <li class="gkh"><b>AN 1.2</b><span>Differenzenquotient und Differentialquotient</span></li>
 <li class="task" id="an12a" data-gk="AN 1.2" data-f="Lückentext" data-title="Von der Sekante zur Tangente">
 <div class="q"><p>Gegeben ist eine differenzierbare Funktion $f$ und zwei Stellen $a$ und $b$ mit $a&lt;b$.</p>
-<p class="as">Ergänzen Sie die Textlücken so, dass eine richtige Aussage entsteht.</p></div>
+<p class="as">Ergänzen Sie die Textlücken durch Auswahl des jeweils zutreffenden Satzteils so, dass eine richtige Aussage entsteht.</p></div>
 <div class="in">Der Ausdruck $\dfrac{f(b)-f(a)}{b-a}$ ist die Steigung der <select data-a="Sekante durch die Punkte an den Stellen a und b"><option></option><option>Tangente an der Stelle a</option><option>Sekante durch die Punkte an den Stellen a und b</option><option>Normalen an der Stelle a</option></select>. Lässt man $b$ gegen $a$ gehen, so erhält man <select data-a="die momentane Änderungsrate f′(a)"><option></option><option>die absolute Änderung von f</option><option>die relative Änderung von f</option><option>die momentane Änderungsrate f′(a)</option></select>.</div>
 <details class="hint"><summary>Ansatz</summary><div><p>Zwei Punkte → Gerade durch beide (Sekante), mittlere Änderungsrate. Rücken die Punkte zusammen, wird daraus die Tangente – die momentane Änderungsrate.</p></div></details>
 <details class="cp"><summary>Lösung</summary><div><p class="res"><b>Ergebnis:</b> Sekante; momentane Änderungsrate $f'(a)=\lim\limits_{b\to a}\frac{f(b)-f(a)}{b-a}$ (Differentialquotient).</p></div></details>
@@ -1077,7 +1083,7 @@ ul.mc.gr label>span::before{content:counter(g,upper-alpha);font-weight:700;font-
 
 <li class="task" id="an13d" data-gk="AN 1.3" data-f="Zuordnung" data-title="Bewegung deuten">
 <div class="q"><p>Die Funktion $s$ beschreibt den von einem Fahrzeug zurückgelegten Weg $s(t)$ (in m) in Abhängigkeit von der Zeit $t$ (in s).</p>
-<p class="as">Ordnen Sie den vier Ausdrücken jeweils die passende Deutung (aus A bis F) zu.</p></div>
+<p class="as">Ordnen Sie den vier Ausdrücken jeweils die zutreffende Deutung aus A bis F zu.</p></div>
 <div class="zu"><ul class="zl"><li data-a="B"><span>$s(4)-s(1)$</span></li><li data-a="E"><span>$\dfrac{s(4)-s(1)}{4-1}$</span></li><li data-a="A"><span>$s'(4)$</span></li><li data-a="D"><span>$s''(4)$</span></li></ul><ol class="zr"><li>Momentangeschwindigkeit zum Zeitpunkt $t=4$</li><li>im Zeitintervall $[1;4]$ zurückgelegter Weg</li><li>relative Änderung des Weges im Zeitintervall $[1;4]$</li><li>Beschleunigung zum Zeitpunkt $t=4$</li><li>mittlere Geschwindigkeit im Zeitintervall $[1;4]$</li><li>bis zum Zeitpunkt $t=4$ insgesamt zurückgelegter Weg</li></ol></div>
 <details class="hint"><summary>Ansatz</summary><div><p>Differenz zweier Wege = Wegstück. Wegstück durch Zeitspanne = mittlere Geschwindigkeit. Ein Strich = momentane Geschwindigkeit. Zwei Striche = wie schnell sich die Geschwindigkeit ändert.</p></div></details>
 <details class="cp"><summary>Lösung</summary><div><p class="res"><b>Ergebnis: B, E, A, D.</b> F wäre $s(4)$ und C wäre $\frac{s(4)-s(1)}{s(1)}$.</p></div></details>
@@ -1092,21 +1098,20 @@ ul.mc.gr label>span::before{content:counter(g,upper-alpha);font-weight:700;font-
 <details class="cp"><summary>Lösung</summary><div><p class="res"><b>Ergebnis:</b> $\frac{5-1}{4-0}=1$ und $\frac{5-2}{4-2}=1{,}5$. Im hinteren Teil ist der Graph steiler, daher die größere Änderungsrate.</p></div></details>
 </li>
 
-<li class="gkh"><b>AN 1.4</b><span>Differenzengleichungen</span></li>
-<li class="task" id="an14a" data-gk="AN 1.4" data-f="1 aus 6" data-title="Medikamentenspiegel">
+<li class="gkh"><b>Zusatz</b><span>Differenzengleichungen – stehen nicht im aktuellen Grundkompetenzkatalog</span></li>
+<li class="task" id="an14a" data-gk="Zusatz" data-f="1 aus 5" data-title="Medikamentenspiegel">
 <div class="q"><p>Eine Patientin nimmt jeden Morgen 50 mg eines Wirkstoffs ein. Bis zum nächsten Morgen baut der Körper jeweils 30 % der vorhandenen Wirkstoffmenge ab. $x_n$ ist die Wirkstoffmenge (in mg) im Körper unmittelbar nach der Einnahme am $n$-ten Tag.</p>
 <p class="as">Kreuzen Sie die Differenzengleichung an, die diesen Vorgang beschreibt.</p></div>
 <ul class="mc" data-n="1"><li>$x_{n+1}=0{,}3\cdot x_n+50$</li>
 <li>$x_{n+1}=0{,}7\cdot(x_n+50)$</li>
 <li data-c>$x_{n+1}=0{,}7\cdot x_n+50$</li>
 <li>$x_{n+1}=x_n-0{,}3+50$</li>
-<li>$x_{n+1}=1{,}3\cdot x_n-50$</li>
-<li>$x_{n+1}=x_n+0{,}7\cdot50$</li></ul>
+<li>$x_{n+1}=1{,}3\cdot x_n-50$</li></ul>
 <details class="hint"><summary>Ansatz</summary><div><p>Geh einen Tag in Gedanken durch: Zuerst wird abgebaut (30 % weg heißt, es <i>bleiben</i> 70 %), dann kommt die neue Dosis dazu.</p></div></details>
 <details class="cp"><summary>Lösung</summary><div><p class="res"><b>Richtig ist die dritte Gleichung.</b> Von $x_n$ bleiben $0{,}7\cdot x_n$, dann kommen 50 mg dazu. Die zweite Gleichung würde passen, wenn zuerst eingenommen und dann von allem 30 % abgebaut würde.</p></div></details>
 </li>
 
-<li class="task" id="an14b" data-gk="AN 1.4" data-f="halboffen" data-title="Medikamentenspiegel berechnen">
+<li class="task" id="an14b" data-gk="Zusatz" data-f="halboffen" data-title="Medikamentenspiegel berechnen">
 <div class="q"><p>Für eine Wirkstoffmenge gilt $x_{n+1}=0{,}7\cdot x_n+50$ mit $x_1=50$ (in mg).</p>
 <p class="as">Berechnen Sie $x_3$ und jenen Wert, dem sich die Wirkstoffmenge langfristig nähert (zwei Dezimalstellen).</p></div>
 <div class="in"><label>$x_3=$ <input type="text" data-a="109.5"> mg</label><label>langfristig ≈ <input type="text" data-a="166.67" data-tol="0.02"> mg</label></div>
@@ -1116,6 +1121,7 @@ ul.mc.gr label>span::before{content:counter(g,upper-alpha);font-weight:700;font-
 </li>
 
 </ol>
+<div class="pool"><h4>Originalaufgaben aus dem Aufgabenpool</h4><p>Echte Matura-Aufgaben als PDF, die Lösung steht im selben PDF. Quelle: Bundesministerium für Bildung, aufgabenpool.at.</p><ul><li><a href="https://aufgabenpool.at/amn/Typ-1/1123/1_1603_Radfahren_PT1_26.pdf" target="_blank" rel="noopener">Radfahren</a> <span>· AN 1.1 · halboffen</span></li><li><a href="https://aufgabenpool.at/amn/Typ-1/1124/1_1604_Differenzen-%20und%20Differenzialquotient_PT1_26.pdf" target="_blank" rel="noopener">Differenzen- und Differenzialquotient</a> <span>· AN 1.2 · Lückentext</span></li><li><a href="https://aufgabenpool.at/amn/Typ-1/763/1_1233_srdp_ma_Rueckgang%20einer%20Population_PT2_22.pdf" target="_blank" rel="noopener">Rückgang einer Population</a> <span>· AN 1.3 · 1 aus 5 (neues Format)</span></li></ul><p class="cap">Alle Pool-Aufgaben dieses Kapitels samt Lösungen: <a href="https://aufgabenpool.at/amn/allFiles/AN1.pdf" target="_blank" rel="noopener">AN1.pdf</a> (große Dateien). Oder im <a href="https://aufgabenpool.at/amn/index.php?id=M" target="_blank" rel="noopener">Aufgabenpool</a> ins Feld „Grundkompetenz“ <code>AN1</code> eintippen – ohne Leerzeichen.</p></div>
 </section>
 
 <!-- ============================ AN 2 & 3 ============================ -->
@@ -1196,7 +1202,7 @@ ul.mc.gr label>span::before{content:counter(g,upper-alpha);font-weight:700;font-
 
 <li class="task" id="an21d" data-gk="AN 2.1" data-f="Zuordnung" data-title="Funktion und Ableitung">
 <div class="q"><p>Gegeben sind vier Funktionen und sechs Ableitungsfunktionen.</p>
-<p class="as">Ordnen Sie den vier Funktionen jeweils ihre Ableitungsfunktion (aus A bis F) zu.</p></div>
+<p class="as">Ordnen Sie den vier Funktionen jeweils ihre Ableitungsfunktion aus A bis F zu.</p></div>
 <div class="zu"><ul class="zl"><li data-a="D"><span>$f(x)=x^4-2x$</span></li><li data-a="B"><span>$f(x)=e^{2x}$</span></li><li data-a="F"><span>$f(x)=\sin(2x)$</span></li><li data-a="A"><span>$f(x)=\dfrac1x$</span></li></ul><ol class="zr"><li>$f'(x)=-\dfrac{1}{x^2}$</li><li>$f'(x)=2\cdot e^{2x}$</li><li>$f'(x)=e^{2x}$</li><li>$f'(x)=4x^3-2$</li><li>$f'(x)=\cos(2x)$</li><li>$f'(x)=2\cdot\cos(2x)$</li></ol></div>
 <details class="hint"><summary>Ansatz</summary><div><p>Steht im Argument ein Faktor (wie die 2 in $e^{2x}$ oder $\sin(2x)$), kommt er beim Ableiten zusätzlich nach vorne. $\frac1x=x^{-1}$, dann Potenzregel.</p></div></details>
 <details class="cp"><summary>Lösungsweg ClassPad</summary><div><ol><li><code>Main</code>: <code>diff(e^(2x),x)</code> → $2\cdot e^{2x}$</li><li><code>diff(sin(2x),x)</code> → $2\cdot\cos(2x)$</li><li><code>diff(1/x,x)</code> → $-\frac{1}{x^2}$</li></ol>
@@ -1238,15 +1244,14 @@ ul.mc.gr label>span::before{content:counter(g,upper-alpha);font-weight:700;font-
 <details class="cp"><summary>Lösung</summary><div><p class="res"><b>Richtig sind 1 und 4.</b> $G'(x)=F'(x)=f(x)$, die 5 fällt weg – deshalb gibt es unendlich viele Stammfunktionen ($F+C$). Aber $H'(x)=5\cdot f(x)$.</p></div></details>
 </li>
 
-<li class="task" id="an31b" data-gk="AN 3.1" data-f="1 aus 6" data-title="Eine Stammfunktion finden">
+<li class="task" id="an31b" data-gk="AN 3.1" data-f="1 aus 5" data-title="Eine Stammfunktion finden">
 <div class="q"><p>Gegeben ist die Funktion $f$ mit $f(x)=6x^2-4$.</p>
 <p class="as">Kreuzen Sie die Funktion an, die eine Stammfunktion von $f$ ist.</p></div>
 <ul class="mc" data-n="1"><li>$F(x)=12x$</li>
 <li>$F(x)=2x^3-4$</li>
 <li>$F(x)=3x^3-4x$</li>
 <li>$F(x)=6x^3-4x$</li>
-<li data-c>$F(x)=2x^3-4x+7$</li>
-<li>$F(x)=2x^3-4x^2$</li></ul>
+<li data-c>$F(x)=2x^3-4x+7$</li></ul>
 <details class="hint"><summary>Ansatz</summary><div><p>Mach die Probe: Leite jede Kandidatin ab. Bei der richtigen kommt genau $6x^2-4$ heraus. Eine dazugezählte Zahl stört nicht.</p></div></details>
 <details class="cp"><summary>Lösungsweg ClassPad</summary><div><ol><li><code>Main</code> → <code>Math2</code> → <code>∫</code>-Schablone, die Kästchen für die Grenzen leer lassen: <code>6x^2-4</code>, <code>x</code> → $2x^3-4x$ (der Rechner lässt das $+C$ weg)</li></ol>
 <p class="res"><b>Richtig ist</b> $F(x)=2x^3-4x+7$, denn $F'(x)=6x^2-4$.</p></div></details>
@@ -1269,7 +1274,7 @@ ul.mc.gr label>span::before{content:counter(g,upper-alpha);font-weight:700;font-
 
 <li class="task" id="an32b" data-gk="AN 3.2" data-f="Zuordnung" data-title="Funktion und Ableitung zuordnen">
 <div class="q"><p>Die obere Reihe zeigt die Graphen von vier Funktionen, darunter sind sechs Graphen von Ableitungsfunktionen abgebildet.</p>
-<p class="as">Ordnen Sie den vier Funktionen jeweils den Graphen ihrer Ableitungsfunktion (aus A bis F) zu.</p></div>
+<p class="as">Ordnen Sie den vier Funktionen jeweils den Graphen ihrer Ableitungsfunktion aus A bis F zu.</p></div>
 <div class="zu gr"><ul class="zl"><li data-a="D"><span><figure class="plot mini" data-r="-3,3,-3,3" data-o="nolab" data-f="0.5*x*x-1"></figure></span></li><li data-a="A"><span><figure class="plot mini" data-r="-3,3,-3,3" data-o="nolab" data-f="-0.5*x*x+1"></figure></span></li><li data-a="B"><span><figure class="plot mini" data-r="-3,3,-3,3" data-o="nolab" data-f="x*x*x/3-x"></figure></span></li><li data-a="C"><span><figure class="plot mini" data-r="-3,3,-3,3" data-o="nolab" data-f="0.5*x+1"></figure></span></li></ul><ol class="zr"><li><figure class="plot mini" data-r="-3,3,-3,3" data-o="nolab" data-f="-x"></figure></li><li><figure class="plot mini" data-r="-3,3,-3,3" data-o="nolab" data-f="x*x-1"></figure></li><li><figure class="plot mini" data-r="-3,3,-3,3" data-o="nolab" data-f="0.5"></figure></li><li><figure class="plot mini" data-r="-3,3,-3,3" data-o="nolab" data-f="x"></figure></li><li><figure class="plot mini" data-r="-3,3,-3,3" data-o="nolab" data-f="-x*x+1"></figure></li><li><figure class="plot mini" data-r="-3,3,-3,3" data-o="nolab" data-f="-0.5"></figure></li></ol></div>
 <details class="hint"><summary>Ansatz</summary><div><p>Wo die Funktion einen Hoch- oder Tiefpunkt hat, schneidet die Ableitung die $x$-Achse. Wo die Funktion steigt, liegt die Ableitung über der Achse. Eine Gerade hat überall dieselbe Steigung.</p></div></details>
 <details class="cp"><summary>Lösung</summary><div><p class="res"><b>Ergebnis: D, A, B, C.</b> Parabel nach oben: links fallend, rechts steigend → steigende Gerade durch den Ursprung (D). Parabel nach unten → fallende Gerade (A). Kurve mit Hoch- und Tiefpunkt → Parabel mit zwei Nullstellen, außen positiv (B). Steigende Gerade → konstante positive Ableitung (C).</p></div></details>
@@ -1305,7 +1310,7 @@ ul.mc.gr label>span::before{content:counter(g,upper-alpha);font-weight:700;font-
 
 <li class="task" id="an33c" data-gk="AN 3.3" data-f="Lückentext" data-title="Vorzeichen der Ableitungen">
 <div class="q"><p>$f$ ist eine Polynomfunktion und $(a;b)$ ein Intervall.</p>
-<p class="as">Ergänzen Sie die Textlücken so, dass eine richtige Aussage entsteht.</p></div>
+<p class="as">Ergänzen Sie die Textlücken durch Auswahl des jeweils zutreffenden Satzteils so, dass eine richtige Aussage entsteht.</p></div>
 <div class="in">Gilt $f'(x)&lt;0$ für alle $x\in(a;b)$, so ist $f$ dort <select data-a="streng monoton fallend"><option></option><option>streng monoton steigend</option><option>streng monoton fallend</option><option>konstant</option></select>. Gilt $f''(x)&gt;0$ für alle $x\in(a;b)$, so ist der Graph von $f$ dort <select data-a="linksgekrümmt"><option></option><option>linksgekrümmt</option><option>rechtsgekrümmt</option><option>eine Gerade</option></select>.</div>
 <details class="hint"><summary>Ansatz</summary><div><p>$f'$ ist die Steigung: negativ heißt bergab. $f''$ sagt, wie sich die Steigung ändert: positiv heißt, die Steigung wird größer – der Graph biegt sich nach links wie ein Tal.</p></div></details>
 <details class="cp"><summary>Lösung</summary><div><p class="res"><b>Ergebnis:</b> streng monoton fallend; linksgekrümmt (positiv gekrümmt, Form ∪).</p></div></details>
@@ -1333,6 +1338,7 @@ ul.mc.gr label>span::before{content:counter(g,upper-alpha);font-weight:700;font-
 </li>
 
 </ol>
+<div class="pool"><h4>Originalaufgaben aus dem Aufgabenpool</h4><p>Echte Matura-Aufgaben als PDF, die Lösung steht im selben PDF. Quelle: Bundesministerium für Bildung, aufgabenpool.at.</p><ul><li><a href="https://aufgabenpool.at/amn/Typ-1/1064/1_1557_srdp_ma_Ableitungsfunktionen_PT2_25.pdf" target="_blank" rel="noopener">Ableitungsfunktionen</a> <span>· AN 2.1 · Zuordnung</span></li><li><a href="https://aufgabenpool.at/amn/Typ-1/1001/1_1439_srdp_ma_Differenzieren_PT3_24.pdf" target="_blank" rel="noopener">Differenzieren</a> <span>· AN 2.1 · offen</span></li><li><a href="https://aufgabenpool.at/amn/Typ-1/1168/1_1780_Zusammenhang%20zwischen%20Funktion%20und%20Ableitungsfunktion_PT2_26.pdf" target="_blank" rel="noopener">Zusammenhang zwischen Funktion und Ableitungsfunktion</a> <span>· AN 3.2 · 1 aus 5 (neues Format)</span></li><li><a href="https://aufgabenpool.at/amn/Typ-1/1065/1_1558_srdp_ma_Funktion%20und%20Stammfunktion_PT2_25.pdf" target="_blank" rel="noopener">Funktion und Stammfunktion</a> <span>· AN 3.1 · 2 aus 5</span></li><li><a href="https://aufgabenpool.at/amn/Typ-1/1033/1_1463_srdp_ma_Polynomfunktion%20dritten%20Grades_PT1_25.pdf" target="_blank" rel="noopener">Polynomfunktion dritten Grades</a> <span>· AN 3.3 · Graph skizzieren</span></li></ul><p class="cap">Alle Pool-Aufgaben dieses Kapitels samt Lösungen: <a href="https://aufgabenpool.at/amn/allFiles/AN2.pdf" target="_blank" rel="noopener">AN2.pdf</a>, <a href="https://aufgabenpool.at/amn/allFiles/AN3.pdf" target="_blank" rel="noopener">AN3.pdf</a> (große Dateien). Oder im <a href="https://aufgabenpool.at/amn/index.php?id=M" target="_blank" rel="noopener">Aufgabenpool</a> ins Feld „Grundkompetenz“ <code>AN2</code> eintippen – ohne Leerzeichen.</p></div>
 </section>
 
 <!-- ============================ AN 4 ============================ -->
@@ -1510,11 +1516,12 @@ ul.mc.gr label>span::before{content:counter(g,upper-alpha);font-weight:700;font-
 </li>
 
 </ol>
+<div class="pool"><h4>Originalaufgaben aus dem Aufgabenpool</h4><p>Echte Matura-Aufgaben als PDF, die Lösung steht im selben PDF. Quelle: Bundesministerium für Bildung, aufgabenpool.at.</p><ul><li><a href="https://aufgabenpool.at/amn/Typ-1/1127/1_1607_N%C3%A4herung%20eines%20bestimmten%20Integrals_PT1_26.pdf" target="_blank" rel="noopener">Näherung eines bestimmten Integrals</a> <span>· AN 4.1 · Lückentext</span></li><li><a href="https://aufgabenpool.at/amn/Typ-1/1097/1_1584_srdp_ma_Zur%C3%BCckgelegter%20Weg_PT3_25.pdf" target="_blank" rel="noopener">Zurückgelegter Weg</a> <span>· AN 4.3 · offen</span></li></ul><p class="cap">Alle Pool-Aufgaben dieses Kapitels samt Lösungen: <a href="https://aufgabenpool.at/amn/allFiles/AN4.pdf" target="_blank" rel="noopener">AN4.pdf</a> (große Dateien). Oder im <a href="https://aufgabenpool.at/amn/index.php?id=M" target="_blank" rel="noopener">Aufgabenpool</a> ins Feld „Grundkompetenz“ <code>AN4</code> eintippen – ohne Leerzeichen.</p></div>
 </section>
 
 <section style="--c:#6b5640">
 <h2 id="T2">Teil 2 <small>Kontextaufgaben mit mehreren Teilaufgaben</small></h2>
-<div class="pt"><p>Im zweiten Teil der Schularbeit hängen mehrere Teilaufgaben an einem gemeinsamen Sachzusammenhang. Jede Teilaufgabe wird einzeln bewertet – kommst du bei einer nicht weiter, mach einfach bei der nächsten weiter.</p></div>
+<div class="pt"><p>Im zweiten Teil hängen mehrere Teilaufgaben an einem gemeinsamen Sachzusammenhang. Bei der Matura sind das Aufgabe 25 (vier voneinander unabhängige Teilaufgaben) und die Aufgaben 26–28 (je mindestens zwei Teilaufgaben, die schwächste der drei zählt nicht). Jede Handlungsanweisung bringt bis zu einem Punkt – kommst du bei einer nicht weiter, mach einfach bei der nächsten weiter.</p></div>
 <ol class="tasks">
 <li class="ctx"><h3>Wirkstoffabbau</h3>
 <p>Die Menge eines Wirkstoffs im Blut (in mg) $t$ Stunden nach der Einnahme wird durch $m(t)=120\cdot e^{-0{,}2\cdot t}$ beschrieben.</p></li>
@@ -1586,6 +1593,7 @@ ul.mc.gr label>span::before{content:counter(g,upper-alpha);font-weight:700;font-
 </li>
 
 </ol>
+<div class="pool"><h4>Originalaufgaben aus dem Aufgabenpool</h4><p>Echte Matura-Aufgaben als PDF, die Lösung steht im selben PDF. Quelle: Bundesministerium für Bildung, aufgabenpool.at.</p><ul><li><a href="https://aufgabenpool.at/amn/Typ-2/1171/2_166_srdp_ma_Gitarre_PT2_26.pdf" target="_blank" rel="noopener">Gitarre (Herbsttermin 2026)</a> <span>· FA 5, AN 4.3 · Teil b ist Wahrscheinlichkeitsrechnung</span></li><li><a href="https://aufgabenpool.at/amn/Typ-2/1138/2_164_Pistazien_PT1_26.pdf" target="_blank" rel="noopener">Pistazien (Haupttermin 2026)</a> <span>· AN 3.3, FA 2.2</span></li></ul></div>
 </section>
 
 <p class="cap" style="margin-top:40px">Formeln mit KaTeX · Stand bleibt nur in diesem Browser gespeichert.</p>
